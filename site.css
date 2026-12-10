@@ -40,3 +40,19 @@ img{max-width:100%}
   [style*="padding: 22px 24px"],[style*="padding: 20px 24px"]{padding:18px!important}
   form[style*="padding: 32px"]{padding-top:24px!important;padding-bottom:24px!important}
 }
+
+/* Arşiv arama sonuçları */
+.makale{background:#fff;border:1px solid #D9CDB4;border-radius:8px;padding:20px 24px;display:flex;flex-wrap:wrap;gap:14px 24px;align-items:flex-start}
+.makale-bilgi{flex:999 1 340px;min-width:0;display:flex;flex-direction:column;gap:6px}
+.makale-ust{font-size:14px;color:#5B6770}
+.makale h2{margin:0;font-family:'Source Serif 4',Georgia,serif;font-size:22px;line-height:1.25}
+.makale mark{background:#F2C9A8;color:inherit;border-radius:2px;padding:0 1px}
+.yazar-link{align-self:flex-start;border:0;background:none;padding:0;font:inherit;font-weight:600;color:#1D4E6E;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.makale-dugme{flex:1 1 150px;display:flex}
+.makale-dugme a{flex:1;text-align:center;background:#1D4E6E;color:#fff;text-decoration:none;font-weight:700;padding:10px 14px;border-radius:6px}
+.bos{margin:0;padding:24px;background:#FBF7EE;border:1px dashed #C9BB9C;border-radius:8px;color:#5B6770}
+@media (max-width:640px){
+  .makale{padding:16px}
+  .makale h2{font-size:19px}
+  aside[aria-label="Süzgeçler"]{order:2}
+}

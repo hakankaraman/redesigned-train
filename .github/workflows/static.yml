@@ -23,6 +23,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Makale listesini kuyeta.org'dan çek
+        run: python3 scripts/makaleleri_cek.py makaleler.json
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

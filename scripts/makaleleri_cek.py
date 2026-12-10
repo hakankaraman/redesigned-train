@@ -38,10 +38,16 @@ def temiz(s):
 
 def yazarlar():
     s = al(SAYFA)
-    m = re.search(r'<select[^>]*id="selectedYazar"[^>]*>(.*?)</select>', s, re.S)
+    m = re.search(r'<select[^>]*id=["\']?selectedYazar["\']?[^>]*>(.*?)</select>', s, re.S | re.I)
     if not m:
         raise SystemExit("Yazar listesi bulunamadı")
-    return [html.unescape(v) for v in re.findall(r'<option value="([^"]*)"', m.group(1))]
+    adlar = []
+    for a, b, c in re.findall(r'<option[^>]*?value=(?:"([^"]*)"|\'([^\']*)\'|([^\s>]*))', m.group(1), re.I):
+        adlar.append(html.unescape(a or b or c).strip())
+    adlar = list(dict.fromkeys(adlar))
+    if len(adlar) < 10:
+        print(m.group(1)[:500])
+    return adlar
 
 
 def ayristir(s):

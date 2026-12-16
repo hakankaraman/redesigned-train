@@ -229,12 +229,73 @@
   }
 
   // ---- Ay takvimi (aylık ızgara) ----
+  // ---- Resmî tatiller (dinî bayramlar Diyanet takvimine göre; yalnız bilinen yıllar) ----
+  var SABIT = { '01-01': ['Yılbaşı', 'Yılbaşı'], '04-23': ['23 Nisan', 'Ulusal Egemenlik ve Çocuk Bayramı'], '05-01': ['1 Mayıs', 'Emek ve Dayanışma Günü'],
+    '05-19': ['19 Mayıs', 'Atatürk\'ü Anma, Gençlik ve Spor Bayramı'], '07-15': ['15 Temmuz', 'Demokrasi ve Millî Birlik Günü'],
+    '08-30': ['Zafer Bayramı', 'Zafer Bayramı'], '10-28': ['Arife', 'Cumhuriyet Bayramı arifesi (yarım gün)'], '10-29': ['Cumhuriyet Bayramı', 'Cumhuriyet Bayramı'] };
+  var DINI = {};
+  [['2026-03-19', 'Ramazan', 3], ['2026-05-26', 'Kurban', 4], ['2027-03-08', 'Ramazan', 3], ['2027-05-15', 'Kurban', 4]].forEach(function (b) {
+    var t = Date.parse(b[0] + 'T12:00:00Z');
+    DINI[b[0]] = ['Arife', b[1] + ' Bayramı arifesi (yarım gün)'];
+    for (var i = 1; i <= b[2]; i++) DINI[new Date(t + i * 86400000).toISOString().slice(0, 10)] = [b[1] + ' Bayramı', b[1] + ' Bayramı ' + i + '. gün'];
+  });
+  function tatil(y, a, g) { var k = iki(a + 1) + '-' + iki(g); return DINI[y + '-' + k] || SABIT[k] || null; }
+  var HAVA_AD = { 0: 'Açık', 1: 'Az bulutlu', 2: 'Parçalı bulutlu', 3: 'Kapalı', 45: 'Sisli', 48: 'Sisli', 51: 'Çisenti', 53: 'Çisenti', 55: 'Çisenti',
+    61: 'Hafif yağmur', 63: 'Yağmurlu', 65: 'Kuvvetli yağmur', 71: 'Hafif kar', 73: 'Karlı', 75: 'Yoğun kar', 80: 'Sağanak', 81: 'Sağanak', 82: 'Kuvvetli sağanak', 95: 'Gök gürültülü', 96: 'Dolu', 99: 'Dolu' };
+  function havaTur(k) { return k <= 1 ? 'gunesli' : k <= 3 ? 'bulutlu' : k <= 48 ? 'sisli' : (k >= 71 && k <= 77) || k === 85 || k === 86 ? 'karli' : 'yagmurlu'; }
+  function kucukHava(k) {
+    var g = 'stroke="currentColor" stroke-width="2" fill="none" stroke-linecap="round"', t = havaTur(k), ic;
+    if (t === 'gunesli') ic = '<circle cx="12" cy="12" r="4.5" ' + g + '/><path ' + g + ' d="M12 3v2M12 19v2M3 12h2M19 12h2"/>';
+    else if (t === 'bulutlu') ic = '<path ' + g + ' d="M7 18h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 11.5 3.3 3.3 0 0 0 7 18z"/>';
+    else if (t === 'sisli') ic = '<path ' + g + ' d="M4 9h16M3 13h18M5 17h14"/>';
+    else if (t === 'karli') ic = '<path ' + g + ' d="M7 14h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 7.5 3.3 3.3 0 0 0 7 14zM9 19h.01M12 21h.01M15 19h.01"/>';
+    else ic = '<path ' + g + ' d="M7 14h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 7.5 3.3 3.3 0 0 0 7 14zM9 17l-1 3M13 17l-1 3M17 17l-1 3"/>';
+    return '<svg class="hv hv-' + t + '" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true">' + ic + '</svg>';
+  }
+  var havaOnbellek = {};
+  // Geçmiş günlerin hava durumu (Open-Meteo; yakın geçmiş tahmin arşivinden, eskisi tarihsel arşivden)
+  function gecmisHava(yil, ay, bitti) {
+    var anahtar = yil + '-' + ay;
+    if (havaOnbellek[anahtar]) return bitti(havaOnbellek[anahtar]);
+    var bugun = yerel(Date.now()), bugunS = bugun.toISOString().slice(0, 10);
+    var bas = yil + '-' + iki(ay + 1) + '-01', son = new Date(Date.UTC(yil, ay + 1, 0)).toISOString().slice(0, 10);
+    if (bas > bugunS) return bitti({});
+    if (son > bugunS) son = bugunS;
+    var sinir = new Date(bugun.getTime() - 85 * 86400000).toISOString().slice(0, 10), istekler = [];
+    var ortak = '?latitude=' + ENLEM + '&longitude=' + BOYLAM + '&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum&timezone=Europe%2FIstanbul';
+    if (son >= sinir) istekler.push('https://api.open-meteo.com/v1/forecast' + ortak + '&start_date=' + (bas > sinir ? bas : sinir) + '&end_date=' + son);
+    if (bas < sinir) istekler.push('https://archive-api.open-meteo.com/v1/archive' + ortak + '&start_date=' + bas + '&end_date=' + (son < sinir ? son : sinir));
+    Promise.all(istekler.map(function (u) { return fetch(u).then(function (r) { return r.json(); }).catch(function () { return {}; }); })).then(function (lar) {
+      var o = {};
+      lar.forEach(function (j) {
+        var d = j.daily; if (!d || !d.time) return;
+        d.time.forEach(function (t, i) {
+          if (d.weather_code[i] == null || o[t]) return;
+          o[t] = { k: d.weather_code[i], mx: d.temperature_2m_max[i], mn: d.temperature_2m_min[i], y: d.precipitation_sum[i] };
+        });
+      });
+      havaOnbellek[anahtar] = o; bitti(o);
+    });
+  }
+  // Kuşadası fotoğrafları: fotograflar.json { "2027-01-05" ya da "01-05": { "img": "...", "aciklama": "..." } }
+  var fotolar = null;
+  function fotoYukle(bitti) {
+    if (fotolar) return bitti();
+    fetch(KOK + 'fotograflar.json').then(function (r) { return r.json(); }).then(function (j) { fotolar = j.fotograflar || {}; bitti(); })
+      .catch(function () { fotolar = {}; bitti(); });
+  }
+  function derece(x) { return String(Math.round(x)).replace('-', '−') + '°'; }
+
+  // ---- Ay takvimi (aylık ızgara + seçili gün) ----
   function takvim(kutu) {
-    var simdi = yerel(Date.now()), yil = simdi.getUTCFullYear(), ay = simdi.getUTCMonth();
+    var simdi = yerel(Date.now()), yil = simdi.getUTCFullYear(), ay = simdi.getUTCMonth(), secili = simdi.getUTCDate(), hava = {};
     kutu.innerHTML = '<div class="ay-ust"></div><div class="ay-bas"><button type="button" class="geri" aria-label="Önceki ay">‹</button>' +
       '<h3 aria-live="polite"></h3><span style="display:flex;gap:8px"><button type="button" class="bugune">Bugün</button>' +
       '<button type="button" class="ileri" aria-label="Sonraki ay">›</button></span></div><div class="ay-izgara"></div>' +
-      '<p class="ay-not">Günlük ay resimleri Kuşadası\'nda saat 21.00\'deki görünüştür. Evre saatleri Türkiye saatiyle, hesaplanarak verilmiştir; bir iki dakika sapabilir.</p>';
+      '<div class="ay-lejant"><span><i class="l-tatil"></i>Resmî tatil</span><span><i class="l-evre"></i>Ana ay evresi</span><span><i class="l-bugun"></i>Bugün</span>' +
+      '<span>' + kucukHava(0) + kucukHava(3) + kucukHava(61) + 'Geçmiş günlerin havası</span></div>' +
+      '<section class="ay-gun" aria-live="polite"></section>' +
+      '<p class="ay-not">Günlük ay resimleri Kuşadası\'nda saat 21.00\'deki görünüştür. Evre, gün doğumu ve batımı saatleri Türkiye saatiyle hesaplanmıştır; bir iki dakika sapabilir. Hava verisi: Open-Meteo.</p>';
     function ust() {
       var t = Date.now(), d = ayDurum(t), ad = evreAdi(d), yaklasan = evreler(t, t + 32 * 86400000).slice(0, 4);
       kutu.querySelector('.ay-ust').innerHTML = '<div class="buyuk-ay">' + aySvg(d, 112, ad) + '</div>' +
@@ -246,27 +307,65 @@
             '<span><b>' + e.ad + '</b><small>' + y.getUTCDate() + ' ' + AYLAR[y.getUTCMonth()] + ' · ' + saatYaz(e.t) + '</small></span></div>';
         }).join('') + '</div>';
     }
+    function gunBilgi(g) {
+      var d = ayDurum(Date.UTC(yil, ay, g, 21 - SAAT_FARKI)), gs = gunes(yil, ay, g), tt = tatil(yil, ay, g);
+      var bas = Date.UTC(yil, ay, g) - SAAT_FARKI * 3600000, e = evreler(bas, bas + 86400000)[0];
+      return { d: d, gs: gs, tt: tt, e: e, h: hava[yil + '-' + iki(ay + 1) + '-' + iki(g)] };
+    }
     function ciz() {
       kutu.querySelector('h3').textContent = AYLAR[ay] + ' ' + yil;
-      var bas = Date.UTC(yil, ay, 1) - SAAT_FARKI * 3600000, gunSay = new Date(Date.UTC(yil, ay + 1, 0)).getUTCDate();
-      var evre = {};
-      evreler(bas, bas + gunSay * 86400000).forEach(function (e) { evre[yerel(e.t).getUTCDate()] = e; });
+      var gunSay = new Date(Date.UTC(yil, ay + 1, 0)).getUTCDate();
       var bugun = yerel(Date.now()), bugunNo = bugun.getUTCFullYear() === yil && bugun.getUTCMonth() === ay ? bugun.getUTCDate() : 0;
       var ilk = (new Date(Date.UTC(yil, ay, 1)).getUTCDay() + 6) % 7, h = '';
       ['Pzt', 'Sal', 'Çar', 'Per', 'Cum', 'Cmt', 'Paz'].forEach(function (g) { h += '<div class="gn">' + g + '</div>'; });
       for (var i = 0; i < ilk; i++) h += '<div class="gun bos"></div>';
       for (var g = 1; g <= gunSay; g++) {
-        var d = ayDurum(Date.UTC(yil, ay, g, 21 - SAAT_FARKI)), e = evre[g];
-        var etiket = g + ' ' + AYLAR[ay] + ': ' + (e ? e.ad + ' ' + saatYaz(e.t) : evreAdi(d) + ', %' + Math.round(d.oran * 100));
-        h += '<div class="gun' + (g === bugunNo ? ' bugun' : '') + (e ? ' evre' : '') + '" title="' + etiket + '"><span class="no">' + g + '</span>' +
-          aySvg(d, 30, etiket) + (e ? '<small>' + e.ad + '<br>' + saatYaz(e.t) + '</small>' : '') + '</div>';
+        var b = gunBilgi(g), hafta = (ilk + g - 1) % 7 >= 5;
+        var etiket = g + ' ' + AYLAR[ay] + (b.tt ? ', ' + b.tt[1] : '') + ': ' + (b.e ? b.e.ad + ' ' + saatYaz(b.e.t) : evreAdi(b.d) + ', %' + Math.round(b.d.oran * 100));
+        h += '<button type="button" data-g="' + g + '" class="gun' + (g === bugunNo ? ' bugun' : '') + (b.e ? ' evre' : '') + (b.tt ? ' tatil' : '') +
+          (hafta ? ' hafta-sonu' : '') + (g === secili ? ' secili' : '') + '" aria-label="' + etiket + '">' +
+          '<span class="gun-ust"><span class="no">' + g + '</span>' +
+          (b.h ? '<span class="gh">' + kucukHava(b.h.k) + '<span class="gh-s"><b>' + derece(b.h.mx) + '</b> ' + derece(b.h.mn) + '</span></span>' : '') + '</span>' +
+          aySvg(b.d, 30, '') +
+          (b.tt ? '<small class="t-ad">' + b.tt[0] + '</small>' : b.e ? '<small>' + b.e.ad + '<span class="e-saat"> ' + saatYaz(b.e.t) + '</span></small>' : '') +
+          '<span class="gs">↑' + saatYaz(b.gs.dogus) + ' ↓' + saatYaz(b.gs.batis) + '</span></button>';
       }
       kutu.querySelector('.ay-izgara').innerHTML = h;
+      gunCiz();
     }
-    kutu.querySelector('.geri').addEventListener('click', function () { if (--ay < 0) { ay = 11; yil--; } ciz(); });
-    kutu.querySelector('.ileri').addEventListener('click', function () { if (++ay > 11) { ay = 0; yil++; } ciz(); });
-    kutu.querySelector('.bugune').addEventListener('click', function () { var s = yerel(Date.now()); yil = s.getUTCFullYear(); ay = s.getUTCMonth(); ciz(); });
-    ust(); ciz();
+    function gunCiz() {
+      var gunSay = new Date(Date.UTC(yil, ay + 1, 0)).getUTCDate();
+      if (secili > gunSay) secili = gunSay;
+      var g = secili, b = gunBilgi(g), uzun = Math.round((b.gs.batis - b.gs.dogus) / 60000);
+      var tarihS = yil + '-' + iki(ay + 1) + '-' + iki(g), gunAdi = GUNLER[new Date(Date.UTC(yil, ay, g)).getUTCDay()];
+      var f = fotolar && (fotolar[tarihS] || fotolar[tarihS.slice(5)]);
+      kutu.querySelector('.ay-gun').innerHTML =
+        '<div class="ay-gun-foto">' + (f ? '<img src="' + KOK + f.img + '" alt="' + (f.aciklama || '') + '" loading="lazy">' + (f.aciklama ? '<span>' + f.aciklama + '</span>' : '')
+          : '<span class="foto-yer">Bu güne ait Kuşadası fotoğrafı yakında</span>') + '</div>' +
+        '<div class="ay-gun-bilgi"><h4>' + g + ' ' + AYLAR[ay] + ' ' + yil + ' ' + gunAdi + '</h4>' +
+        (b.tt ? '<p class="t-ad">' + b.tt[1] + '</p>' : '') +
+        '<dl><div><dt>Ay</dt><dd>' + aySvg(b.d, 22, '') + (b.e ? b.e.ad + ', ' + saatYaz(b.e.t) : evreAdi(b.d) + ' · %' + Math.round(b.d.oran * 100) + ' aydınlık') + '</dd></div>' +
+        '<div><dt>Gün doğumu</dt><dd>' + saatYaz(b.gs.dogus) + '</dd></div><div><dt>Gün batımı</dt><dd>' + saatYaz(b.gs.batis) + '</dd></div>' +
+        '<div><dt>Gün uzunluğu</dt><dd>' + Math.floor(uzun / 60) + ' sa ' + (uzun % 60) + ' dk</dd></div>' +
+        (b.h ? '<div><dt>Hava</dt><dd>' + kucukHava(b.h.k) + (HAVA_AD[b.h.k] || '') + ' · en yüksek ' + derece(b.h.mx) + ', en düşük ' + derece(b.h.mn) +
+          (b.h.y > 0.1 ? ' · yağış ' + String(Math.round(b.h.y * 10) / 10).replace('.', ',') + ' mm' : '') + '</dd></div>' : '') +
+        '</dl></div>';
+    }
+    function yukle() {
+      hava = {}; ciz();
+      var y0 = yil, a0 = ay;
+      gecmisHava(yil, ay, function (o) { if (y0 === yil && a0 === ay) { hava = o; ciz(); } });
+    }
+    kutu.querySelector('.ay-izgara').addEventListener('click', function (e) {
+      var b = e.target.closest('.gun[data-g]'); if (!b) return;
+      secili = +b.getAttribute('data-g');
+      kutu.querySelectorAll('.gun.secili').forEach(function (x) { x.classList.remove('secili'); });
+      b.classList.add('secili'); gunCiz();
+    });
+    kutu.querySelector('.geri').addEventListener('click', function () { if (--ay < 0) { ay = 11; yil--; } secili = 1; yukle(); });
+    kutu.querySelector('.ileri').addEventListener('click', function () { if (++ay > 11) { ay = 0; yil++; } secili = 1; yukle(); });
+    kutu.querySelector('.bugune').addEventListener('click', function () { var s = yerel(Date.now()); yil = s.getUTCFullYear(); ay = s.getUTCMonth(); secili = s.getUTCDate(); yukle(); });
+    ust(); yukle(); fotoYukle(gunCiz);
     setInterval(ust, 60000);
   }
 

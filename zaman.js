@@ -142,6 +142,7 @@
     serit.className = 'zaman-serit';
     serit.innerHTML = '<div class="ic"><span class="tarih"></span><span class="saat" aria-label="Kuşadası saati"></span>' +
       '<a class="ay" href="' + KOK + 'takvim.html"></a>' +
+      '<span class="sayac" title="Sitenin okuyucu sayısı" hidden></span>' +
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');
     if (bant) bant.insertAdjacentElement('afterend', serit); else document.body.insertBefore(serit, document.body.firstChild);
@@ -181,12 +182,28 @@
     }
     tik();
     setInterval(tik, 1000);
+    sayac(serit.querySelector('.sayac'));
 
     // Banttaki hava durumu hakan'ın isteğiyle şimdilik kaldırıldı (17 Ara 2026); hava() ileride geri eklenebilir.
     var kutu = document.getElementById('ay-takvimi');
     if (kutu) takvim(kutu);
     var bg = document.querySelector('#bugun-gok .bg-icerik');
     if (bg) bugunGok(bg);
+  }
+
+  // ---- Okuyucu sayacı (Abacus: kayıtsız, anahtarsız, çerezsiz; bir tarayıcı oturumunda bir kez sayılır) ----
+  var SAYAC = 'https://abacus.jasoncameron.dev/';
+  function sayac(el) {
+    if (!el || !window.fetch) return;
+    var sayildi = false;
+    try { sayildi = sessionStorage.getItem('kuyeta-sayildi') === '1'; } catch (e) {}
+    fetch(SAYAC + (sayildi ? 'get' : 'hit') + '/kuyeta-org/okuyucu').then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
+      if (!j || typeof j.value !== 'number') return;
+      try { sessionStorage.setItem('kuyeta-sayildi', '1'); } catch (e) {}
+      el.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>' +
+        '<span>' + j.value.toLocaleString('tr-TR') + '<span class="sayac-ad"> okuyucu</span></span>';
+      el.hidden = false;
+    }).catch(function () {});
   }
 
   // ---- Kuşadası hava durumu (Open-Meteo, anahtarsız; 15 dakikada bir) ----

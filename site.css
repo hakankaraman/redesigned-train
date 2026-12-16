@@ -186,3 +186,46 @@ img{max-width:100%}
 .giris .giris-metin{text-align:justify;hyphens:auto;-webkit-hyphens:auto;max-width:0;min-width:100%}
 .giris .kahraman-ara{max-width:none}
 @media (min-width:901px){.giris .giris-baslik{white-space:nowrap}}
+
+/* Ana sayfa (bilgisayar): telefondaki yalın düzen, ortada tek sütun */
+@media (min-width:641px){
+  body.yalin{--sutun:760px}
+  body.yalin .zaman-serit .ic,
+  body.yalin header > div,
+  body.yalin section[style*="max-width: 1200px"],
+  body.yalin #videolar > div,
+  body.yalin #grup,
+  body.yalin .destekleyenler,
+  body.yalin footer > div:last-child{max-width:var(--sutun)!important}
+  body.yalin header > div{flex-wrap:nowrap!important}
+  body.yalin header nav{gap:16px!important;flex-wrap:nowrap!important}
+  body.yalin header nav a{white-space:nowrap}
+  body.yalin header nav a{font-size:14px}
+  /* giriş: metin bloğu, altında kapak + künye yan yana */
+  body.yalin section[style*="padding: 48px 32px 40px"]{flex-direction:column!important;align-items:stretch!important;gap:28px!important}
+  body.yalin .giris{max-width:none;flex:0 0 auto!important}
+  body.yalin .giris .giris-baslik{white-space:normal}
+  body.yalin #yeni-sayi{flex:0 0 auto!important;flex-direction:row!important;max-width:none!important;align-items:center;gap:20px!important}
+  body.yalin #yeni-sayi > a{flex:0 0 140px}
+  /* kartlar alt alta, kısa */
+  body.yalin .kart-serit{grid-template-columns:1fr!important;gap:12px!important;padding-top:28px!important;padding-bottom:28px!important}
+  body.yalin .kart-serit article{padding:18px 20px!important;gap:6px!important}
+  body.yalin .kart-serit h2{font-size:16px!important}
+  body.yalin .kart-serit article > p,body.yalin .bugun-gok .bg-foto{display:none}
+  /* son sayılar: tek sıra küçük kapaklar */
+  body.yalin .kapak-serit{grid-template-columns:repeat(6,minmax(0,1fr))!important;gap:14px!important}
+  body.yalin .kapak-serit strong,body.yalin .kapak-serit span{font-size:12px!important}
+  /* videolar: liste */
+  body.yalin .video-izgara{grid-template-columns:1fr!important;gap:16px!important}
+  body.yalin .video{display:grid!important;grid-template-columns:180px minmax(0,1fr);gap:4px 16px;align-items:start}
+  body.yalin .video .oynat,body.yalin .video iframe{grid-row:1 / span 3}
+  body.yalin .video strong{font-size:16px;line-height:1.35}
+  /* alt bilgi */
+  body.yalin #grup{grid-template-columns:1fr 1fr!important;gap:16px 24px!important;padding-top:32px!important;padding-bottom:20px!important}
+  body.yalin #grup > div:first-child{grid-column:1 / -1}
+  body.yalin .destekleyenler ul{display:grid!important;grid-template-columns:repeat(4,1fr);gap:8px 16px!important}
+  body.yalin .giris-metin{text-align:justify}
+}
+/* Giriş yazısı sayfanın geri kalanıyla orantılı */
+body.yalin .giris .giris-baslik{font-size:28px!important;line-height:1.2!important}
+body.yalin .giris .giris-metin{font-size:16px!important;line-height:1.6!important}

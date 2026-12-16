@@ -141,7 +141,7 @@
     var serit = document.createElement('div');
     serit.className = 'zaman-serit';
     serit.innerHTML = '<div class="ic"><span class="tarih"></span><span class="saat" aria-label="Kuşadası saati"></span>' +
-      '<a class="ay" href="' + KOK + 'index.html#ay-takvimi"></a><span class="gunes"></span><span class="bosluk"><span class="hava" aria-live="off"></span></span>' +
+      '<a class="ay" href="' + KOK + 'index.html#ay-takvimi"></a><span class="hava" aria-live="off"></span>' +
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');
     if (bant) bant.insertAdjacentElement('afterend', serit); else document.body.insertBefore(serit, document.body.firstChild);
@@ -158,23 +158,24 @@
     });
 
     var tarihEl = serit.querySelector('.tarih'), saatEl = serit.querySelector('.saat'),
-      ayEl = serit.querySelector('.ay'), gunesEl = serit.querySelector('.gunes'), sonDakika = -1, sonGun = '';
+      ayEl = serit.querySelector('.ay'), gunesYazi = '', sonDakika = -1, sonGun = '';
     function tik() {
       var t = Date.now(), y = yerel(t);
-      saatEl.textContent = iki(y.getUTCHours()) + ':' + iki(y.getUTCMinutes()) + ':' + iki(y.getUTCSeconds());
+      saatEl.textContent = iki(y.getUTCHours()) + ':' + iki(y.getUTCMinutes());
       var gun = y.getUTCDate() + ' ' + AYLAR[y.getUTCMonth()];
       if (gun !== sonGun) {
         sonGun = gun;
-        tarihEl.innerHTML = 'Kuşadası · ' + gun + '<span class="yil"> ' + y.getUTCFullYear() + '</span> ' + GUNLER[y.getUTCDay()];
+        tarihEl.innerHTML = gun + '<span class="gn"> ' + GUNLER[y.getUTCDay()] + '</span>';
+        tarihEl.title = 'Kuşadası, ' + gun + ' ' + y.getUTCFullYear() + ' ' + GUNLER[y.getUTCDay()];
         var g = gunes(y.getUTCFullYear(), y.getUTCMonth(), y.getUTCDate());
-        gunesEl.textContent = 'Gün doğumu ' + saatYaz(g.dogus) + ' · batımı ' + saatYaz(g.batis);
+        gunesYazi = 'Gün doğumu ' + saatYaz(g.dogus) + ', gün batımı ' + saatYaz(g.batis);
         document.querySelectorAll('[data-bugun]').forEach(function (el) { el.textContent = gun; });
       }
       if (y.getUTCMinutes() !== sonDakika) {
         sonDakika = y.getUTCMinutes();
         var d = ayDurum(t), ad = evreAdi(d);
-        ayEl.innerHTML = aySvg(d, 20, ad) + '<span>' + ad + ' · %' + Math.round(d.oran * 100) + '</span>';
-        ayEl.title = 'Ay takvimi';
+        ayEl.innerHTML = aySvg(d, 20, ad) + '<span>' + ad + '</span>';
+        ayEl.title = ad + ', ayın %' + Math.round(d.oran * 100) + '\'i aydınlık. ' + gunesYazi + '. Ay takvimi için tıklayın.';
         if (secim === 'oto' && html.getAttribute('data-tema') !== otoTema()) { temaUygula(); temaDugme(btn); }
       }
     }
@@ -217,10 +218,7 @@
         var ad = HAVA_KOD[c.weather_code] || '';
         var sayi = function (x) { return String(Math.round(x)).replace('-', '−'); };
         el.innerHTML = havaIkon(c.weather_code, c.is_day) +
-          '<b>' + sayi(c.temperature_2m) + '°</b><span class="hava-ad">' + ad + '</span>' +
-          '<span class="hava-ek">Hissedilen ' + sayi(c.apparent_temperature) + '°</span>' +
-          '<span>Nem %' + Math.round(c.relative_humidity_2m) + '</span>' +
-          '<span class="hava-ek">Rüzgâr ' + YONLER[Math.round(c.wind_direction_10m / 45) % 8] + ' ' + Math.round(c.wind_speed_10m) + ' km/s</span>';
+          '<b>' + sayi(c.temperature_2m) + '°</b>';
         el.title = 'Kuşadası: ' + ad + ', ' + sayi(c.temperature_2m) + '°, hissedilen ' + sayi(c.apparent_temperature) + '°, nem %' + Math.round(c.relative_humidity_2m) + ', rüzgâr ' + YONLER[Math.round(c.wind_direction_10m / 45) % 8] + ' ' + Math.round(c.wind_speed_10m) + ' km/s (Open-Meteo)';
       }).catch(function () {});
     }

@@ -221,7 +221,7 @@
           '<span class="hava-ek">Hissedilen ' + sayi(c.apparent_temperature) + '°</span>' +
           '<span>Nem %' + Math.round(c.relative_humidity_2m) + '</span>' +
           '<span class="hava-ek">Rüzgâr ' + YONLER[Math.round(c.wind_direction_10m / 45) % 8] + ' ' + Math.round(c.wind_speed_10m) + ' km/s</span>';
-        el.title = 'Kuşadası hava durumu · ' + ad + ' · kaynak: Open-Meteo';
+        el.title = 'Kuşadası: ' + ad + ', ' + sayi(c.temperature_2m) + '°, hissedilen ' + sayi(c.apparent_temperature) + '°, nem %' + Math.round(c.relative_humidity_2m) + ', rüzgâr ' + YONLER[Math.round(c.wind_direction_10m / 45) % 8] + ' ' + Math.round(c.wind_speed_10m) + ' km/s (Open-Meteo)';
       }).catch(function () {});
     }
     yukle();

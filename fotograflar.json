@@ -1,1 +1,8 @@
-{"not":"Ay takvimindeki günlük Kuşadası fotoğrafları. Anahtar YYYY-AA-GG (o güne özel) ya da AA-GG (her yıl). img: siteye göre yol, ör. fotograflar/2027-01-05.jpg","fotograflar":{}}
+{
+ "not": "Bu dosya gunun-resmi/ klasöründen otomatik üretilir (scripts/gunun_resmi.py). Elle düzenlemeyin; fotoğrafı klasöre tarih adıyla koyun.",
+ "fotograflar": {
+  "12-17": {
+   "img": "gunun-resmi/12-17.jpg"
+  }
+ }
+}

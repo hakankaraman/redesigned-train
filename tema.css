@@ -26,26 +26,13 @@ html[data-tema="gece"] input::placeholder{color:#AFB7BD}
 .zaman-serit .saat{font-variant-numeric:tabular-nums;font-weight:500;letter-spacing:.02em}
 .zaman-serit .ay{display:flex;align-items:center;gap:7px;color:var(--metin);text-decoration:none}
 .zaman-serit .ay:hover span{text-decoration:underline}
-.zaman-serit .gunes{color:var(--soluk)}
-.zaman-serit .bosluk{flex:1;display:flex;justify-content:flex-end;min-width:0;overflow:hidden}
 .zaman-serit .hava{display:flex;align-items:center;gap:6px 12px;flex-wrap:wrap;color:var(--metin)}
 .zaman-serit .hava svg{flex:0 0 auto;color:var(--vurgu)}
 .zaman-serit .hava b{font-weight:500}
 .zaman-serit .hava span{color:var(--metin2)}
-.zaman-serit .hava{flex-wrap:nowrap;white-space:nowrap}
-.zaman-serit .hava-ek{display:none}
-@media (max-width:1260px){.zaman-serit .hava-ad{display:none}}
-@media (max-width:1080px){.zaman-serit .gunes{display:none}}
-@media (max-width:900px){.zaman-serit .bosluk{order:5;flex-basis:100%;justify-content:flex-start}}
 .tema-btn{display:inline-flex;align-items:center;gap:6px;min-height:34px;padding:0 12px;border:1px solid var(--cizgi2);border-radius:99px;background:var(--yuzey);color:var(--metin);font:500 14px 'Source Sans 3',system-ui,sans-serif;cursor:pointer}
 .tema-btn:hover{border-color:var(--vurgu)}
 .tema-btn svg{width:16px;height:16px}
-@media (max-width:640px){
-  .zaman-serit .ic{padding:6px 18px;gap:2px 12px;font-size:14px}
-  .zaman-serit .gunes{display:none}
-  .zaman-serit .bosluk{order:5;flex-basis:100%;justify-content:flex-start}
-  .zaman-serit .hava-ad{display:none}
-}
 .ay-svg{display:block;flex:0 0 auto}
 
 /* Ay takvimi */
@@ -140,7 +127,37 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 .ay-izgara .gun-foto{width:100%;height:44px;object-fit:cover;border-radius:4px;margin-top:2px}
 .ay-izgara .gun:has(.gun-foto){min-height:132px}
 @media (max-width:640px){.ay-izgara .gun-foto{height:22px}.ay-izgara .gun:has(.gun-foto){min-height:96px}}
-/* Üst bant: dar ekranda hava durumu kendi satırında, ayrıntılarıyla */
-.tema-btn{margin-left:auto}
-@media (max-width:900px){.zaman-serit .hava .hava-ad,.zaman-serit .hava .hava-ek{display:inline}}
-@media (max-width:420px){.zaman-serit .hava .hava-ek{display:none}}
+/* Üst bant: sade, tek satır. Ayrıntılar (gün doğumu/batımı, nem, rüzgâr) üzerine gelince görünür */
+.zaman-serit .ic{flex-wrap:nowrap;white-space:nowrap;gap:16px}
+.zaman-serit .tarih,.zaman-serit .ay,.zaman-serit .hava{min-width:0;overflow:hidden;text-overflow:ellipsis}
+.zaman-serit .hava{display:flex;align-items:center;gap:6px}
+.zaman-serit .tema-btn{margin-left:auto;flex:0 0 auto}
+@media (max-width:640px){
+  .zaman-serit .ic{gap:12px;padding:6px 18px}
+  .zaman-serit .tema-ad,.zaman-serit .ay span{display:none}
+  .zaman-serit .tema-btn{padding:0 10px;min-height:32px}
+  header [style*="max-width: 1200px"]{flex-wrap:nowrap!important;align-items:center!important}
+  header a[href="index.html"]{flex:1 1 0;min-width:0}
+  header nav.acik{flex-basis:100%}
+  header [style*="max-width: 1200px"]:has(nav.acik){flex-wrap:wrap!important}
+}
+@media (max-width:340px){.zaman-serit .tarih .gn{display:none}}
+
+/* Telefon: ay kartı yan yana, videolar yatay kaydırmalı şerit */
+@media (max-width:640px){
+  .ay-ust{flex-wrap:wrap;gap:12px 16px;align-items:center}
+  .ay-ust .buyuk-ay svg{width:64px;height:64px}
+  .ay-ust .bilgi{flex:1 1 0;gap:2px}
+  .ay-ust .bilgi strong{font-size:20px}
+  .ay-ust .bilgi span{font-size:14px}
+  .ay-siradaki{gap:8px}
+  .ay-siradaki div{padding:8px;gap:8px}
+  .ay-gun{padding:14px}
+  .ay-gun img{max-height:180px;object-fit:cover;width:100%}
+  .video-izgara{grid-template-columns:1fr!important;gap:14px!important}
+  .video{display:grid!important;grid-template-columns:128px minmax(0,1fr);gap:2px 12px;align-items:start}
+  .video .oynat,.video iframe{grid-row:1 / span 3}
+  .video .oynat::after{width:40px;height:28px;margin:-14px 0 0 -20px;border-radius:8px;background-size:18px}
+  .video .sure{font-size:12px}
+  .video strong{font-size:14px;line-height:1.35}
+}

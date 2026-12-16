@@ -1,5 +1,12 @@
 // Sayı sayfası (ilk 13 sayı dışındakiler): kapak, içindekiler ve dergi bağlantısı.
 // Veriler sitenin kendi dosyalarından gelir: sayilar.json + makaleler.json.
+function kapakYazi(s) {
+  if (!s || !(s.on_kapak || s.arka_kapak)) return '';
+  var e = function (t) { return String(t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  return '<figcaption class="kapak-yazi">' + (s.on_kapak ? '<span><b>Ön kapak:</b> ' + e(s.on_kapak) + '</span>' : '') +
+    (s.arka_kapak ? '<span><b>Arka kapak:</b> ' + e(s.arka_kapak) + '</span>' : '') + '</figcaption>';
+}
+window.kapakYazi = kapakYazi;
 (function () {
   var p = new URLSearchParams(location.search), m = parseInt(p.get('m'), 10);
   if (m >= 3 && m <= 15) return; // ilk 13 sayı: tam metin okuyucu (ilk-sayilar.js)
@@ -31,7 +38,7 @@
       });
       var oku = s.pdf ? '<a class="sayi-dugme" href="' + esc(s.pdf) + '" target="_blank" rel="noopener">Dergiyi oku (PDF)</a>' : '';
       $('icindekiler').innerHTML = '<div class="sayi-ozet">' +
-        (s.kapak ? '<img class="sayi-kapak" src="' + esc(s.kapak) + '" alt="' + esc(ad(s)) + ' kapağı">' : '') +
+        (s.kapak ? '<figure class="sayi-kapak-kutu"><img class="sayi-kapak" src="' + esc(s.kapak) + '" alt="' + esc(ad(s)) + ' kapağı">' + kapakYazi(s) + '</figure>' : '') +
         '<div class="sayi-sag">' + oku +
         (mk.length ? '<section class="icindekiler"><h2>İçindekiler</h2><ol>' + mk.map(function (x) {
           var bu = s0 && String(x.sayfa).split(/[,\s]+/).some(function (n) { return parseInt(n, 10) === s0; });

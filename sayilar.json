@@ -4,17 +4,19 @@
   {
    "mag": 3,
    "yil": "2003",
-   "donem": "Ocak",
+   "donem": "Şubat",
    "sayi": "1",
    "pdf": "https://drive.google.com/file/d/1-OtLGw1pmdY_0lt1PJCBS_N9Wy53Ffjn/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/3.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2003-01.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2003-01.png",
+   "on_kapak": "Atatürk'ün Ölümünün 1. Yılı. 10 Kasım 1939 Mahmut Esat Bozkurt İlkokulunda anma günü.",
+   "arka_kapak": "Sağlık Caddesi"
   },
   {
    "mag": 4,
    "yil": "2003",
-   "donem": "Şubat",
+   "donem": "Nisan",
    "sayi": "2",
    "pdf": "https://drive.google.com/file/d/1vq12LcCWQagIWj59h7p6V7p4mE2pj5Cx/view?usp=sharing",
    "yumpu": "",
@@ -29,7 +31,9 @@
    "pdf": "https://drive.google.com/file/d/1j3wzEiTFIgPHQEjU0fXrHrnK7qeLO8DR/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/5.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-03-subat.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-03-subat.png",
+   "on_kapak": "Kalekapısı-Kahramanlar Caddesinden",
+   "arka_kapak": "Kutes Cafe Reklamı"
   },
   {
    "mag": 6,
@@ -39,7 +43,9 @@
    "pdf": "https://drive.google.com/file/d/1137Q9TqZY0bo_KbR2dkYMzGE70vk6Hoe/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/6.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-04-mart.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-04-mart.png",
+   "on_kapak": "Kuşadası Bandosu",
+   "arka_kapak": "Kutes Cafe Reklamı"
   },
   {
    "mag": 7,
@@ -49,7 +55,9 @@
    "pdf": "https://drive.google.com/file/d/1aPJlbzUcJhvrIg8KdKBKHVZ2jOHUWNuy/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/7.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-05-nisan.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-05-nisan.png",
+   "on_kapak": "Panoramik Kuşadası Kese Dağından",
+   "arka_kapak": "Kaleiçi Camii"
   },
   {
    "mag": 8,
@@ -59,7 +67,9 @@
    "pdf": "https://drive.google.com/file/d/1ZXIoJ3GtSSA89olKMlxh775TUue3aBcy/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/8.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-06-mayis.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-06-mayis.png",
+   "on_kapak": "İtalyan Askerleri İskeleyi Tamir Ederken",
+   "arka_kapak": "Balıkçı Barınağından Kuşadası -1963"
   },
   {
    "mag": 9,
@@ -69,7 +79,9 @@
    "pdf": "https://drive.google.com/file/d/1D2SWSHrnVjyemG5zMrGr7yAUKlu9Wn8-/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/9.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-07-haziran.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-07-haziran.png",
+   "on_kapak": "Mahmut Esat Bozkurt, Şükrü Saraçoğlu, İtalyan İşgal Kuvvetleri Komutanı Luca ile birlikte",
+   "arka_kapak": "Kaleiçi Camii Minaresinden Dağ Mahallesi"
   },
   {
    "mag": 10,
@@ -79,7 +91,9 @@
    "pdf": "https://drive.google.com/file/d/1zX-VKiirQYiViTB0YT1vt9_6KFLn5Ng-/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/10.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-08-temmuz.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-08-temmuz.png",
+   "on_kapak": "Mahmut Esat Bozkurt ve Şükrü Saraçoğlu",
+   "arka_kapak": "Kuşadası Sahili"
   },
   {
    "mag": 11,
@@ -89,7 +103,9 @@
    "pdf": "https://drive.google.com/file/d/1X6viKad54TSW9NHYehGCAr_WX3FgVU3T/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/11.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-09-agustos.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-09-agustos.png",
+   "on_kapak": "Kese Dağında Ortodoks Kilisesi",
+   "arka_kapak": "Gazi Beğendiden Kuşadası"
   },
   {
    "mag": 12,
@@ -99,7 +115,9 @@
    "pdf": "https://drive.google.com/file/d/1kleY86lPtdenNdhhH8pwVimRReAkXriO/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/12.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-10-eylul.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-10-eylul.png",
+   "on_kapak": "Kuşadalı Avcılar 7 Eylül 1942",
+   "arka_kapak": "Öküz Mehmet Paşa Kervansarayı İçi"
   },
   {
    "mag": 13,
@@ -109,7 +127,9 @@
    "pdf": "https://drive.google.com/file/d/1XQXz8O23m6fRSuk1q4Rm3AZc_bck6Vze/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/13.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-11-ekim.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-11-ekim.png",
+   "on_kapak": "Kuşadası Tayyaresi",
+   "arka_kapak": "Kuşadası Gravürü 1702"
   },
   {
    "mag": 14,
@@ -119,7 +139,9 @@
    "pdf": "https://drive.google.com/file/d/10l7xT4zqLl_D11oCM0UA_-1qay2bRN3B/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/14.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-12-kasim.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-12-kasim.png",
+   "on_kapak": "Geçmişten Geleceğe Kuşadası II Sempozyumu",
+   "arka_kapak": "Kese Dağından Kuşadası Panoramik"
   },
   {
    "mag": 15,
@@ -129,7 +151,9 @@
    "pdf": "https://drive.google.com/file/d/1_qRRBSCG44WPe-1gx27IGOqopINulfK5/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/15.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-13-aralik.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-13-aralik.png",
+   "on_kapak": "Mehmet Selam Yağhanesi",
+   "arka_kapak": "İskele 1962"
   },
   {
    "mag": 21,
@@ -139,7 +163,9 @@
    "pdf": "https://drive.google.com/file/d/1iucHCDfi0TIbN87VysXImU_k0TReTQbd/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/21.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-06-temmuz.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-06-temmuz.jpg",
+   "on_kapak": "Fikret Hakan Agora Meyhanesinde",
+   "arka_kapak": "PTT Müdürünün kızları Sandal Sefasında 1946"
   },
   {
    "mag": 22,
@@ -149,7 +175,9 @@
    "pdf": "https://drive.google.com/file/d/1pTQMLnocm2RyyXNBphcXiWFC-gb_LfrM/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/22.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-07-agustos.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-07-agustos.jpg",
+   "on_kapak": "Paşozadeler Evi",
+   "arka_kapak": "Akıncılar Sokak da Bisikletli Ali Veli"
   },
   {
    "mag": 23,
@@ -159,7 +187,9 @@
    "pdf": "https://drive.google.com/file/d/1-f_F3ak8M-_H78gkl_u_iNpmbKbq2BQV/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/23.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-08-eylul.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-08-eylul.png",
+   "on_kapak": "Korkut Efe Kuşadalı Efelerle",
+   "arka_kapak": "Çıfıt Tepesinden Kuşadası Sahili"
   },
   {
    "mag": 24,
@@ -169,7 +199,9 @@
    "pdf": "https://drive.google.com/file/d/1pj5zDa_PYof8W8IowRLSOUphpaSG2P3w/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/24.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-09-ekim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-09-ekim.jpg",
+   "on_kapak": "Milli Mücadele'de Kuşadası ve Söke",
+   "arka_kapak": "Akyar Koyu Kısmet Oteli Havadan 1967"
   },
   {
    "mag": 25,
@@ -179,7 +211,9 @@
    "pdf": "https://drive.google.com/file/d/11dJOw0O4lXT2OXwjUJsf4rgDcyVMZRBo/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/25.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-10-kasim.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-10-kasim.png",
+   "on_kapak": "Kuşadalı Aslan Yürekli Çam Mehmet",
+   "arka_kapak": "Kuşadası Körfezi- Richard Chandler 1750"
   },
   {
    "mag": 27,
@@ -189,7 +223,9 @@
    "pdf": "https://drive.google.com/file/d/1P_AM3bgpDjx9F40jlVIosc84FsRa93le/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/27.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-12-ocak.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-12-ocak.png",
+   "on_kapak": "Kuşadalı Steloni Hüseyin Bey (1875-1921)",
+   "arka_kapak": "Kemerönü Mevkii 1970"
   },
   {
    "mag": 28,
@@ -199,7 +235,9 @@
    "pdf": "https://drive.google.com/file/d/1QFcQMEcT9VXC-ptJ6NFQQptdl21RSQYe/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/28.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-13-subat.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-13-subat.png",
+   "on_kapak": "Kuşadası'nın ilk Profesyonel Futbolcusu, Mehmet Alkışlı ve Talebeleri",
+   "arka_kapak": "Cahit Leblebici, 1946 Model Ford Arabası ile (1954)"
   },
   {
    "mag": 29,
@@ -209,7 +247,9 @@
    "pdf": "https://drive.google.com/file/d/1Kr1PIw85f9ciiIWEt_vXag67S5ncSjy1/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/29.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-14-mart.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-14-mart.png",
+   "on_kapak": "İbramaki Sanat Galerisi Hizmete Giriyor",
+   "arka_kapak": "Fadıl Usta ve 1929 Model Ford Kamyoneti"
   },
   {
    "mag": 30,
@@ -219,7 +259,9 @@
    "pdf": "https://drive.google.com/file/d/1fD5BAXBBEN5RBvG14FVA2TQ_6YcJjhiD/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/30.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-15-nisan.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-15-nisan.png",
+   "on_kapak": "Atatürk Kuşadasına Kaç Kere Geldi?",
+   "arka_kapak": "Hacı Ağa Reşat Özçevik"
   },
   {
    "mag": 31,
@@ -229,7 +271,9 @@
    "pdf": "https://drive.google.com/file/d/1lSmKsjrmJgUxAcD4ax8zSu3GWLkPeBo4/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/31.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-16-mayis.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-16-mayis.png",
+   "on_kapak": "Alt Kale Kapısı",
+   "arka_kapak": "Kuşadası Hatırası - Küçükada"
   },
   {
    "mag": 32,
@@ -239,7 +283,9 @@
    "pdf": "https://drive.google.com/file/d/1fO_RAowEz9tN-AX4XFFvibcOzoPxx3Qr/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/32.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-17-haziran.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-17-haziran.png",
+   "on_kapak": "Şevki Hasırcı- Süleyman Aran",
+   "arka_kapak": "Bir Kahvehane (1850)"
   },
   {
    "mag": 33,
@@ -249,7 +295,9 @@
    "pdf": "https://drive.google.com/file/d/14LMU1p756RrzxMvU_d-SkeBhMU02-C3s/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/33.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-18-temmuz.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-18-temmuz.png",
+   "on_kapak": "Kadıkalesi Kazıları",
+   "arka_kapak": "Zeybekler"
   },
   {
    "mag": 34,
@@ -259,7 +307,9 @@
    "pdf": "https://drive.google.com/file/d/1ReJzhXNl3Na8ykA6PgAIQSTxkSNaCfQp/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/34.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-19-agustos.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-19-agustos.png",
+   "on_kapak": "Samos Vati Genel Görüntü",
+   "arka_kapak": "Kaya Aldoğan Orta Okulu İzci Oymağı 1956-57"
   },
   {
    "mag": 35,
@@ -269,7 +319,9 @@
    "pdf": "https://drive.google.com/file/d/1S78ZSH2-N0HXkQwfE7LLGdmCO-19tWUd/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/35.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-20-eylul.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-20-eylul.png",
+   "on_kapak": "Yunan İşgal Komutanı Karşılama Töreni",
+   "arka_kapak": "Kuşadası Gravürü- Renkli 1702"
   },
   {
    "mag": 36,
@@ -279,7 +331,9 @@
    "pdf": "https://drive.google.com/file/d/16H5Jsh7ozKqADVz8yTPYYv85OTonwdcr/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/36.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-21-ekim.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-21-ekim.png",
+   "on_kapak": "Aziz Yorgo Katedralı Yıkıntıları 1923",
+   "arka_kapak": "Fransız Tatil Köyü"
   },
   {
    "mag": 37,
@@ -289,7 +343,9 @@
    "pdf": "https://drive.google.com/file/d/1WW7Cvm7VALAR-7SUP9-F2bq1VdrNjsqQ/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/37.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-22-kasim.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-22-kasim.png",
+   "on_kapak": "Kuşadası Aya Yorgo Katedrali",
+   "arka_kapak": "Samos, Dar Boğaz, Bayrak Adası, Dipburun 1686 Alan Manesson Mallet Haritası"
   },
   {
    "mag": 38,
@@ -299,7 +355,9 @@
    "pdf": "https://drive.google.com/file/d/1XrKjl92kvgmS8nOF2QrgO5vJFGUPFGYi/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/38.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-23-aralik.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-23-aralik.png",
+   "on_kapak": "Anadolu Parsı",
+   "arka_kapak": "Kuşadası Kaymakamı İbrahim Saip Bey (1881-1889)"
   },
   {
    "mag": 39,
@@ -309,7 +367,9 @@
    "pdf": "https://drive.google.com/file/d/1GRPcQlJUL4Cc_RxAAl5O-tumh1TA4AXm/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/39.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-24-ocak.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-24-ocak.png",
+   "on_kapak": "Kuşadası Gravürü 1702",
+   "arka_kapak": "Kuşadası Limanı 1930'lu Yıllar"
   },
   {
    "mag": 40,
@@ -319,7 +379,9 @@
    "pdf": "https://drive.google.com/file/d/10ED-pybpu5-vd-WKChkMV86sEBMoE7nV/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/40.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-25-subat.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-25-subat.png",
+   "on_kapak": "Kalekapısı Altında Emine Kadın Çeşmesi",
+   "arka_kapak": "Gazi Beğendiden Kuşadası Renkli 1970"
   },
   {
    "mag": 41,
@@ -329,7 +391,9 @@
    "pdf": "https://drive.google.com/file/d/1J0CBTKBZePT4FhO-QmnB0cSPdEZjwNIr/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/41.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-26-mart.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-26-mart.png",
+   "on_kapak": "Turizmin Öncülerinden Bir Gurup",
+   "arka_kapak": "Osman Eskici"
   },
   {
    "mag": 42,
@@ -339,7 +403,9 @@
    "pdf": "https://drive.google.com/file/d/197vZsIbtbJN22zWlKAyW8GwpMpUviBYA/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/42.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-27-nisan.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-27-nisan.png",
+   "on_kapak": "Kandil Kokulu Evler- Paşozade Evi",
+   "arka_kapak": "Deniz Palas Oteli"
   },
   {
    "mag": 43,
@@ -349,7 +415,9 @@
    "pdf": "https://drive.google.com/file/d/1sy0k93XYOmWMh7WT_gYWrLUUkWNHSRdN/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/43.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-28-mayis.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-28-mayis.png",
+   "on_kapak": "Kuşadası İskelesi 1963",
+   "arka_kapak": "Kuyeta Web Sitesi Tanıtım Afişi"
   },
   {
    "mag": 44,
@@ -359,7 +427,9 @@
    "pdf": "https://drive.google.com/file/d/1bLO2aekYkEajRqGOo7UPONid-H-dcWyh/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/44.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-29-haziran.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-29-haziran.png",
+   "on_kapak": "Kadı Kalesi Kazı Sezonu Başladı",
+   "arka_kapak": "Kuyeta Web Sitesi Tanıtım Afişi"
   },
   {
    "mag": 45,
@@ -369,7 +439,9 @@
    "pdf": "https://drive.google.com/file/d/1h2jGh2pziH_-N1OQ_ygR1RKa2s46Th7x/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/45.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-30-temmuz.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-30-temmuz.png",
+   "on_kapak": "Tercümanlar Ailesi",
+   "arka_kapak": "Paşozade Evi Misafir Odası"
   },
   {
    "mag": 46,
@@ -379,7 +451,9 @@
    "pdf": "https://drive.google.com/file/d/1Ad6AXwVRRHSqrLWdDLL4XkRa0XPY15OP/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/46.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-31-agustos.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-31-agustos.png",
+   "on_kapak": "Kurşunlu Manastır",
+   "arka_kapak": "Orta Okul Açılış Töreni 27 Eylül 1949"
   },
   {
    "mag": 47,
@@ -389,7 +463,9 @@
    "pdf": "https://drive.google.com/file/d/1rtFF2u5bxqcOUSvzrckzolNvKvMxgQ4R/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/47.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-32-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-32-eylul.jpg",
+   "on_kapak": "Yunan İşgal Kuvvetlerini Karşılama Töreni",
+   "arka_kapak": "Kuşadalı Hacı Salih ve Arkadaşları"
   },
   {
    "mag": 48,
@@ -399,7 +475,9 @@
    "pdf": "https://drive.google.com/file/d/1ML0TFxg8sucabiLuLjyqeECZaVTa-YSy/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/48.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-33-ekim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-33-ekim.jpg",
+   "on_kapak": "Adalızade'nin Kabri",
+   "arka_kapak": "Kaya Aldoğan Orta Okulu Arkeoloji Müzesi Ziyareti 1966"
   },
   {
    "mag": 49,
@@ -409,7 +487,9 @@
    "pdf": "https://drive.google.com/file/d/1GRsDpMX5OFzTxyOsadVr7oN-eQ-PG0Gk/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/49.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-34-kasim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-34-kasim.jpg",
+   "on_kapak": "Sandıktan Çeyizler Sergisi",
+   "arka_kapak": "Ama Müezzin Evinin Yolunda (John Perry)"
   },
   {
    "mag": 50,
@@ -419,7 +499,9 @@
    "pdf": "https://drive.google.com/file/d/1BJH-GZu7NgMuZiNgooTe_e6eFJddZV1J/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/50.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-35-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-35-aralik.jpg",
+   "on_kapak": "Güzelçamlı",
+   "arka_kapak": "Kuşadası'nın İlk Şoförlerinden Burhan Önal"
   },
   {
    "mag": 51,
@@ -429,7 +511,9 @@
    "pdf": "https://drive.google.com/file/d/1qurxs64QLxYukpYeALxJAfSYYO4Hh7-2/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/51.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-36-ocak.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-36-ocak.jpg",
+   "on_kapak": "Kuşadası 1900",
+   "arka_kapak": "Kuşadası Merkez Öğretmenleri Bir Gezide 1936"
   },
   {
    "mag": 52,
@@ -439,7 +523,9 @@
    "pdf": "https://drive.google.com/file/d/1lZFHYfZOZVGPU_DwNQWzVoXw8wRqSo6q/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/52.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-37-subat.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-37-subat.jpg",
+   "on_kapak": "Yerel Tarih 5. Yaşında Kolaj Çalışması",
+   "arka_kapak": "Asker Uğurlama Töreni 1965"
   },
   {
    "mag": 53,
@@ -449,7 +535,9 @@
    "pdf": "https://drive.google.com/file/d/1L6KCUIILKn7xQ589SGhCUn-U2Np004kY/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/53.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-38-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-38-mart.jpg",
+   "on_kapak": "Aziz Yorgo Katedrali",
+   "arka_kapak": "Şoför Burhan ve Seyit Ali"
   },
   {
    "mag": 54,
@@ -459,7 +547,9 @@
    "pdf": "https://drive.google.com/file/d/1gU-Dj925N_DXsA-r4Nug0ehV6XdfZqmX/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/54.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-39-nisan.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-39-nisan.jpg",
+   "on_kapak": "Selçuk Tren İstasyonu",
+   "arka_kapak": "Kuşadası Sahilinde Fotoğraf Kayalıkları"
   },
   {
    "mag": 55,
@@ -469,7 +559,9 @@
    "pdf": "https://drive.google.com/file/d/1Gq6wSy_1uDk8FuzQ-b3TWCttW7zMIj9j/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/55.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-40-mayis.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-40-mayis.jpg",
+   "on_kapak": "Botanikçi Kuşadalı Hacı Mehmet Ali Paşa",
+   "arka_kapak": "Kuşadalı Avcıları Anadolu Parsı Hatırası"
   },
   {
    "mag": 56,
@@ -479,7 +571,9 @@
    "pdf": "https://drive.google.com/file/d/1RN_KBExuXqNhVVU_6Ij3oiAtlGd8Sfcc/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/56.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-41-haziran.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-41-haziran.png",
+   "on_kapak": "Şövalye Kaymakam Özer Türk",
+   "arka_kapak": "Kuşadalı Genç Demokratlar 1954"
   },
   {
    "mag": 57,
@@ -489,7 +583,9 @@
    "pdf": "https://drive.google.com/file/d/1wqo3mbuWzbzqGXQ56B13KOpGiGgThL8m/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/57.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-42-temmuz.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-42-temmuz.jpg",
+   "on_kapak": "Roma Ilıcası",
+   "arka_kapak": "Kuşadası'nda İzcilik Teşkilatı"
   },
   {
    "mag": 58,
@@ -499,7 +595,9 @@
    "pdf": "https://drive.google.com/file/d/1io4cW10yKbaIJXUWh7xNjjCF79O4IWDP/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/58.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-43-agustos.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-43-agustos.jpg",
+   "on_kapak": "Amiral York'u Kuşadasına Getiren HMS Alacrity Savaş Gemisi",
+   "arka_kapak": "Udi Şuayip Sorulmaz"
   },
   {
    "mag": 59,
@@ -509,7 +607,9 @@
    "pdf": "https://drive.google.com/file/d/18fdKQuXBYWhtsOd9EaRSkpAdK_zkxuB5/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/59.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-44-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-44-eylul.jpg",
+   "on_kapak": "İtalyan Askerleri Kuşadası'nda",
+   "arka_kapak": "Yavuz Zırhlısı Kuşadası Körfezinde"
   },
   {
    "mag": 60,
@@ -519,7 +619,9 @@
    "pdf": "https://drive.google.com/file/d/1OqoHJYjedz5OwK5Aw-XDjrQLU2cdGp_I/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/60.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-45-ekim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-45-ekim.jpg",
+   "on_kapak": "Artemis Nerede Doğdu?",
+   "arka_kapak": "Kuştur Tatil Köyü"
   },
   {
    "mag": 61,
@@ -529,7 +631,9 @@
    "pdf": "https://drive.google.com/file/d/1n8Ua6WqH6rXkC-H59lbK1s7voazh0crZ/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/61.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-46-kasim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-46-kasim.jpg",
+   "on_kapak": "Adalızade'de Bir Mahzun Mezar",
+   "arka_kapak": "1963 Yılı Marangozluk Kursuna Giden Kuşadalılar"
   },
   {
    "mag": 62,
@@ -539,7 +643,9 @@
    "pdf": "https://drive.google.com/file/d/1bqR2OIrs5Dx7ADNa_KQegFhI-23tF8AA/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/62.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-47-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-47-aralik.jpg",
+   "on_kapak": "Charles Texier'in Küçük Asya Kitap Kapağı",
+   "arka_kapak": "Barbaros Bulvarı 1965"
   },
   {
    "mag": 63,
@@ -549,7 +655,9 @@
    "pdf": "https://drive.google.com/file/d/143E1ysyPDSOREcHX0399UARzUbxCjBx9/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/63.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-48-ocak.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-48-ocak.jpg",
+   "on_kapak": "Reşat Şevki Cenaze Töreni",
+   "arka_kapak": "Kuşadası Ekici Tütün Piyasası Açılışı"
   },
   {
    "mag": 64,
@@ -559,7 +667,9 @@
    "pdf": "https://drive.google.com/file/d/1GZTuFYcHj1nehx3ioJjh_FojzYRxAhr9/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/64.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-49-subat.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-49-subat.jpg",
+   "on_kapak": "Atatürk'ün Kuşadasına Gelişinin 89. Yılı",
+   "arka_kapak": "Kuşadası Sahili 1970"
   },
   {
    "mag": 65,
@@ -569,7 +679,9 @@
    "pdf": "https://drive.google.com/file/d/1H3TSEVkkIq2iVNuyuo9LS6r8fZZsuw79/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/65.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-50-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-50-mart.jpg",
+   "on_kapak": "Çanakkale Zaferinin 98. Yılını Kutladık",
+   "arka_kapak": "Kuşadası 1960'lı Yıllar"
   },
   {
    "mag": 66,
@@ -579,7 +691,9 @@
    "pdf": "https://drive.google.com/file/d/1GmqJ0hzXkFsMDRhW3O3zftMsO-QeKWeA/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/66.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-51-nisan.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-51-nisan.jpg",
+   "on_kapak": "Tabakhane Binaları Restore Edildi",
+   "arka_kapak": "Kuşadası Balıkçı Barınağı 1960"
   },
   {
    "mag": 67,
@@ -589,7 +703,9 @@
    "pdf": "https://drive.google.com/file/d/1xkLvOP5UQMNqI1v5YkRkHalcJeZmRJcG/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/67.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-52-ozel.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-52-ozel.jpg",
+   "on_kapak": "Son Debbağ Tuğrul Kutucu",
+   "arka_kapak": "Tuğrul Kutucu Aile Albümünden"
   },
   {
    "mag": 68,
@@ -599,7 +715,9 @@
    "pdf": "https://drive.google.com/file/d/1yd7z6ONIYefbG_FwCpcR_1ESi80Vk_3w/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/68.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-53-mayis.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-53-mayis.png",
+   "on_kapak": "Poseidon Heykeli",
+   "arka_kapak": "Atatürk Meydanı 1960'lı yıllar"
   },
   {
    "mag": 69,
@@ -609,7 +727,9 @@
    "pdf": "https://drive.google.com/file/d/1OlemRr-xY2OJQQN3PjmAcoHs-nUZ8zoI/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/69.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-54-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-54-haziran.jpg",
+   "on_kapak": "Efes Kazıları",
+   "arka_kapak": "M.E.B 1954-1955 4. Sınıf Efes Kültür Gezisi"
   },
   {
    "mag": 70,
@@ -619,7 +739,9 @@
    "pdf": "https://drive.google.com/file/d/1OOMQYa5ltdwKN_ekyrT3SoI1BgRzPPR4/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/70.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-55-temmuz.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-55-temmuz.jpg",
+   "on_kapak": "Meryemana Evi-1900",
+   "arka_kapak": "Efes Müzesi 1890"
   },
   {
    "mag": 71,
@@ -629,7 +751,9 @@
    "pdf": "https://drive.google.com/file/d/1WdvAP42800btfSIVVFXrXkQKgBFNJaQs/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/71.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-56-agustos.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-56-agustos.jpg",
+   "on_kapak": "Güzelçamlı Kültür Evi Açıldı",
+   "arka_kapak": "İşgal Dönemi Kuşadası Fotoğrafları Sergi Afişi"
   },
   {
    "mag": 72,
@@ -639,7 +763,9 @@
    "pdf": "https://drive.google.com/file/d/1Q_1FLksh-PtcqWMHeVaFaX20qPD2xYyt/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/72.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-57-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-57-eylul.jpg",
+   "on_kapak": "İşgal Döneminde İtalyan Mezarlığı",
+   "arka_kapak": "1. Kuşadası Kermesi Deniz Yarışları 28 Eylül 1938"
   },
   {
    "mag": 73,
@@ -649,7 +775,9 @@
    "pdf": "https://drive.google.com/file/d/13SlVv-uRg4uLiwlrX0nxWbx48O3MjkU5/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/73.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-58-ekim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-58-ekim.jpg",
+   "on_kapak": "Cumhuriyetin 10. Yılı Kutlama Töreni",
+   "arka_kapak": "Kuşadası Bandosu-1947"
   },
   {
    "mag": 74,
@@ -659,7 +787,9 @@
    "pdf": "https://drive.google.com/file/d/1ELdHhQlmGDmMENLCFox2KAVPmI29_rIS/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/74.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-59-kasim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-59-kasim.jpg",
+   "on_kapak": "Kuşadası-Scalanova 1890",
+   "arka_kapak": "Fransız Tatil Köyü Plajı"
   },
   {
    "mag": 75,
@@ -669,7 +799,9 @@
    "pdf": "https://drive.google.com/file/d/1DBLMYJwhscXk0YR0ZItz0bDB0uUrUgi-/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/75.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-60-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-60-aralik.jpg",
+   "on_kapak": "Panagia Kurşuniatissa- Kurşunlu Manastırı 1900",
+   "arka_kapak": "Kuşadasında Tan Vakti- Yağlıboya"
   },
   {
    "mag": 76,
@@ -679,7 +811,9 @@
    "pdf": "https://drive.google.com/file/d/1OOtN8rgRLza9y1pa-_iT1K0hLtoMtfyZ/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/76.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-61-ocak.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-61-ocak.jpg",
+   "on_kapak": "Kervansaray önünde Faytonlar",
+   "arka_kapak": "Kervansaray içi restorasyon öncesi-1950"
   },
   {
    "mag": 77,
@@ -689,7 +823,9 @@
    "pdf": "https://drive.google.com/file/d/1rBbt0Vi6fPEdswm71atIMUneuObJiRDR/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/77.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-62-subat.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-62-subat.png",
+   "on_kapak": "Atatürk Selçuk'tan Hareket ediyor",
+   "arka_kapak": "Atatürk'ün beğendiği yıllarda Gazi Beğendi."
   },
   {
    "mag": 78,
@@ -699,7 +835,9 @@
    "pdf": "https://drive.google.com/file/d/1458-4vcHzrv73beG3X7F2vtK89eoBjs_/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/78.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-63-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-63-mart.jpg",
+   "on_kapak": "Çanakkale Zaferi ve Şehitler Günü Kutlama Töreni",
+   "arka_kapak": "Kuşadası Orta Okulu Talebe Gurubu-19551958"
   },
   {
    "mag": 79,
@@ -709,7 +847,9 @@
    "pdf": "https://drive.google.com/file/d/1oJSWiM2IAhBsGU-dqGqx-HqIMF6oXa4m/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/79.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-64-nisan.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-64-nisan.jpg",
+   "on_kapak": "Doğanbey Köyü",
+   "arka_kapak": "Kadınlar Denizi 1960"
   },
   {
    "mag": 80,
@@ -719,7 +859,9 @@
    "pdf": "https://drive.google.com/file/d/1EZ_SJp9q8Edwm9njYdTj8ISP_0Czm-pv/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/80.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-65-mayis.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-65-mayis.jpg",
+   "on_kapak": "France Transatlantiği",
+   "arka_kapak": "Kralı'ın yeri açıldı"
   },
   {
    "mag": 81,
@@ -729,7 +871,9 @@
    "pdf": "https://drive.google.com/file/d/1QeuFPOsfX6WglLvlvHAyzh11zCIqSAvH/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/81.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-66-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-66-haziran.jpg",
+   "on_kapak": "Kuşadası Prestij Kitabı",
+   "arka_kapak": "Kaya Aldoğan Lisesi İlk Mezunları 1975-1976"
   },
   {
    "mag": 82,
@@ -739,7 +883,9 @@
    "pdf": "https://drive.google.com/file/d/1KDpeRDpDOxPJD_CcPwXl8fpZO1ktMNlX/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/82.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-67-temmuz.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-67-temmuz.png",
+   "on_kapak": "Şayka Teknesi",
+   "arka_kapak": "Kuran Kursu öğrencileri"
   },
   {
    "mag": 83,
@@ -749,7 +895,9 @@
    "pdf": "https://drive.google.com/file/d/1W2DwlrfyVgHVujoIWjEK7X_tmSP_-zy0/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/83.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-68-agustos.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-68-agustos.jpg",
+   "on_kapak": "Kocatepe Muhribi",
+   "arka_kapak": "CHP Yerel Şeçim Broşürü 1977"
   },
   {
    "mag": 84,
@@ -759,7 +907,9 @@
    "pdf": "https://drive.google.com/file/d/1AJU1nNggMsGoozFgk3re3XEhZTmL0UGJ/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/84.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-69-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-69-eylul.jpg",
+   "on_kapak": "On İki Ada Valisinin Kuşadası Ziyareti 1919",
+   "arka_kapak": "AP Yerel Şeçim Broşürü 1977"
   },
   {
    "mag": 85,
@@ -769,7 +919,9 @@
    "pdf": "https://drive.google.com/file/d/1azy08_-m98K3YrMuubOlXuSztHRuviel/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/85.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-70-ekim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-70-ekim.jpg",
+   "on_kapak": "Gönderildiği Yere 92 Yıl Sonra Geri Dönen Kartpostal",
+   "arka_kapak": "Akşam Kıza Sanat Okulu Küçükada Motor Gezisi"
   },
   {
    "mag": 86,
@@ -779,7 +931,9 @@
    "pdf": "https://drive.google.com/file/d/1hTzjSev5j6EP-SVOOJOMpuJuAz79a71i/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/86.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-71-kasim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-71-kasim.jpg",
+   "on_kapak": "Roma Ilıcası Araştırma Kazısı",
+   "arka_kapak": "Kuşadası Sahili 1938"
   },
   {
    "mag": 87,
@@ -789,7 +943,9 @@
    "pdf": "https://drive.google.com/file/d/1FRFVI9Cac_eed4wAsS-UsrGUPPGsvFpQ/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/87.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-72-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-72-aralik.jpg",
+   "on_kapak": "Skalite ödül töreni",
+   "arka_kapak": "Kuşadası Sahili 1935"
   },
   {
    "mag": 88,
@@ -799,7 +955,9 @@
    "pdf": "https://drive.google.com/file/d/1xBvCXLydpRoYZVHqT6_f70nUk9nTBHLh/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/88.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-73-ocak.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-73-ocak.jpg",
+   "on_kapak": "Kuşadası İdmanyurdu Sporcuları 1933",
+   "arka_kapak": "Ada Kulübü'nün Açılış Töreni 1935"
   },
   {
    "mag": 89,
@@ -809,7 +967,9 @@
    "pdf": "https://drive.google.com/file/d/15kPE1H3YzXN0cWFWGktXNb6rTvBiWqbU/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/89.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-74-subat.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-74-subat.jpg",
+   "on_kapak": "Timurlenk Kuşadası'na Geldi mi?",
+   "arka_kapak": "Top Sahasında Müslüman Mezarlığı( 1930'a kadar)"
   },
   {
    "mag": 90,
@@ -819,7 +979,9 @@
    "pdf": "https://drive.google.com/file/d/1wUjfuLcAu7gBUW6_uedmMOJD7-YqO6OJ/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/90.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-75-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-75-mart.jpg",
+   "on_kapak": "Kuşadalı Ali Rıza Efendi",
+   "arka_kapak": "Kuşadasına kar yağdı (Mart 1982)"
   },
   {
    "mag": 91,
@@ -829,7 +991,9 @@
    "pdf": "https://drive.google.com/file/d/1t2EkPMQiTtCapZiUITR3la1goXZhTrHM/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/91.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-76-nisan.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-76-nisan.jpg",
+   "on_kapak": "Börklüce Sakızlı Dede Mi?",
+   "arka_kapak": "Kuşadası Top Sahasında İlk Maçlar 50'li yıllar"
   },
   {
    "mag": 92,
@@ -839,7 +1003,9 @@
    "pdf": "https://drive.google.com/file/d/1gm6lZs3kLi0ja8ANUOizDRm9ccpeN9R8/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/92.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-77-mayis.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-77-mayis.png",
+   "on_kapak": "Kuşadası'nda Çekilen Filmlerin Afişleri",
+   "arka_kapak": "Tarihi Görünümleri ve Belgeleriyle Kuşadası Kitap Kapağı"
   },
   {
    "mag": 93,
@@ -849,7 +1015,9 @@
    "pdf": "https://drive.google.com/file/d/1jqfPVhFjRBKGEoD1O7meNiCNSapKLo_K/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/93.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-78-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-78-haziran.jpg",
+   "on_kapak": "Hırka-i Şerif 700 Yıl Kuşadası'nda Muhafaza Edildi",
+   "arka_kapak": "Doralona'nın Kuşadası Grafik Çalışması (2013)"
   },
   {
    "mag": 94,
@@ -859,7 +1027,9 @@
    "pdf": "https://drive.google.com/file/d/1dAc8CS4g044Z5aVEuBSdH4tpJN5H4kra/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/94.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-79-temmuz.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-79-temmuz.jpg",
+   "on_kapak": "Okuyucu Reşide Hanım",
+   "arka_kapak": "Bryan Roberts 2009 - Kuşadası"
   },
   {
    "mag": 95,
@@ -869,7 +1039,9 @@
    "pdf": "https://drive.google.com/file/d/11BqCwMwQ1vUg8ZSnbeMrVhjn7sHWJgB2/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/95.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-80-agustos.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-80-agustos.jpg",
+   "on_kapak": "Kuşadası'nda Mısır İşgali 1831-1835",
+   "arka_kapak": "Tim Wilmot- Kuşadası Limanı 2013"
   },
   {
    "mag": 96,
@@ -879,7 +1051,9 @@
    "pdf": "https://drive.google.com/file/d/11uVPgx0VC2pFMNb1GfJQae4DPx-H9eeI/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/96.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-81-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-81-eylul.jpg",
+   "on_kapak": "KUAKMER Açıldı",
+   "arka_kapak": "Akşam Kız Sanat Okulu Öğrencileri Küçükada Önlerinde 1957"
   },
   {
    "mag": 97,
@@ -889,7 +1063,9 @@
    "pdf": "https://drive.google.com/file/d/1L5XDSq18EFT8pJanJURZY_MFkdYgh3e0/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/97.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-82-ekim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-82-ekim.jpg",
+   "on_kapak": "Geçmişten Günümüze Girit ''Tarih, Toplum,Kültür'' Sempozyum Afişi",
+   "arka_kapak": "Sahilde Dolmuş Fayton 1970-1980"
   },
   {
    "mag": 98,
@@ -899,7 +1075,9 @@
    "pdf": "https://drive.google.com/file/d/15CRvKZrgdmiXqEyGOMqgKpxPcZBGRO-a/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/98.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-83-kasim.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-83-kasim.jpg",
+   "on_kapak": "Kuşadası Ma'rifî Dergahı-Ali Ferdi Baba'nın Mezarı",
+   "arka_kapak": "Tim Wilmot -Kuşadası Balıkçı Barınağından Dağlara Bakış-2013"
   },
   {
    "mag": 99,
@@ -909,7 +1087,9 @@
    "pdf": "https://drive.google.com/file/d/1MKTAuK7TTQy52XkdSM8nqKHNbjPBvXtn/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/99.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-84-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-84-aralik.jpg",
+   "on_kapak": "Kuşadası Çarşıları",
+   "arka_kapak": ""
   },
   {
    "mag": 100,
@@ -919,7 +1099,9 @@
    "pdf": "https://drive.google.com/file/d/1DuD5_lU9a2UF9AIsZlc9Z-_dFHvNLCwh/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/100.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-85-ocak.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-85-ocak.jpg",
+   "on_kapak": "Büyük Bir Sevdadır At",
+   "arka_kapak": "Owen Stanley-Efes-Kuşadası Yolu Üzerinde Bir Kahvehane 1834"
   },
   {
    "mag": 101,
@@ -929,7 +1111,9 @@
    "pdf": "https://drive.google.com/file/d/1Rhmq24hKKFpu_Y_W4s9ACHZc18gANKoh/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/101.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-86-subat.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-86-subat.jpg",
+   "on_kapak": "Bir Yangının Ardından-Yıldız Sokak",
+   "arka_kapak": "Jan Christian Kamsetzer-Kuşadası 1777"
   },
   {
    "mag": 102,
@@ -939,7 +1123,9 @@
    "pdf": "https://drive.google.com/file/d/1fwiIGj1jhuHpD7vkAliz5fbXctNONUUG/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/102.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-87-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-87-mart.jpg",
+   "on_kapak": "Girit Muhacirleri Kuşadası'nda",
+   "arka_kapak": "Kuşadası-Selçuk Yolu 1906-Avusturya Arkeoloji Enstitüsü"
   },
   {
    "mag": 103,
@@ -949,7 +1135,9 @@
    "pdf": "https://drive.google.com/file/d/1mfSK-X5grZ_4YHZzP-ZNrzNa8CmeEMSs/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/103.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-100-nisan.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-100-nisan.png",
+   "on_kapak": "100. Sayı Logosu",
+   "arka_kapak": "Aydın Muallimlerinin Efes harabelerini Ziyareti-19 Ağustos 1926"
   },
   {
    "mag": 104,
@@ -959,7 +1147,9 @@
    "pdf": "https://drive.google.com/file/d/1L5xOVLD0dWL646patp8gqjmooEj_QZa9/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/104.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-101-mayis.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-101-mayis.jpg",
+   "on_kapak": "Yerel Tarih 8.Yayın Yılı ve 100. Sayıyı Kutladı",
+   "arka_kapak": "Yılancı Burnu 1906"
   },
   {
    "mag": 105,
@@ -969,7 +1159,9 @@
    "pdf": "https://drive.google.com/file/d/1UbSmzcAh-4-BlUrHscJAithDV4iVmXZb/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/105.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-102-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-102-haziran.jpg",
+   "on_kapak": "Kuşadası'nın Adil Amcası",
+   "arka_kapak": "Ken Biggs-Kuşadası'nda Bir Sokak 2016"
   },
   {
    "mag": 106,
@@ -979,7 +1171,9 @@
    "pdf": "https://drive.google.com/file/d/1f0SOqd6GHxYZPV5Fna4cYmGN1iIqXEVb/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/106.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-103-104-temmuz-agustos.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-103-104-temmuz-agustos.jpg",
+   "on_kapak": "Kuşadası Şile Bezi İle Moda Dünyası'nın Yıldızı Oldu",
+   "arka_kapak": "Kuşadası Körfezi ve Sisam Boğazı Piri Reis 16.Yüzyıl"
   },
   {
    "mag": 107,
@@ -989,7 +1183,9 @@
    "pdf": "https://drive.google.com/file/d/1vcEXPVo68BZuqmSzxJ2GvblB2MpddWQb/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/107.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-105-106-eylul-ekim.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-105-106-eylul-ekim.png",
+   "on_kapak": "Kuşadası Tarihinden Semboller",
+   "arka_kapak": "İstanbul'da Kasaplar"
   },
   {
    "mag": 108,
@@ -999,7 +1195,9 @@
    "pdf": "https://drive.google.com/file/d/1tDSfE6IR6u73wnMuYfyt0JfO_UfRRs5T/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/108.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-107-108-kasim-aralik.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-107-108-kasim-aralik.png",
+   "on_kapak": "Gayret Süleyman ve Demiroğlu Aile Tarihi- Burhan Anık'ı Kaybettik",
+   "arka_kapak": "Herman Weber-Kuşadası-2012"
   },
   {
    "mag": 109,
@@ -1009,7 +1207,9 @@
    "pdf": "https://drive.google.com/file/d/17HwBuGfizwKS612uSBFbfwaNh0f-HZN4/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/109.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-109-110-ocak-subat.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-109-110-ocak-subat.png",
+   "on_kapak": "Mehmet Emin Çetin-Namıdiğer Birinci Hoca",
+   "arka_kapak": "Herman Weber-Kuşadası-2012"
   },
   {
    "mag": 110,
@@ -1019,7 +1219,9 @@
    "pdf": "https://drive.google.com/file/d/1ddw-5HOR34jYapcwFL-6_cVAmMD3GxLC/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/110.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-111-112-mart-nisan.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-111-112-mart-nisan.png",
+   "on_kapak": "Ege Plajları",
+   "arka_kapak": "Herman Weber-Kuşadası-2012"
   },
   {
    "mag": 111,
@@ -1029,7 +1231,9 @@
    "pdf": "https://drive.google.com/file/d/14-tg85h07plcFy-GRkvHTF-SgkGOyWiM/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/111.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-113-114-mayis-haziran.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-113-114-mayis-haziran.png",
+   "on_kapak": "İzzet Plajı-Söke'de İtalyan İşgali",
+   "arka_kapak": "Herman Weber-Küçükada'dan Kuşadası-2012"
   },
   {
    "mag": 112,
@@ -1039,7 +1243,9 @@
    "pdf": "https://drive.google.com/file/d/1MNjj-DI2mFBbeL09VAsu9RGbnhUSX1Kz/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/112.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-115-116-temmuz-agustos.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-115-116-temmuz-agustos.png",
+   "on_kapak": "500 Yıllık Soyağacı",
+   "arka_kapak": "Herman Weber-Küçükada Önünde Balıkçılar-2012"
   },
   {
    "mag": 113,
@@ -1049,7 +1255,9 @@
    "pdf": "https://drive.google.com/file/d/1XBbgSsKOKBFugsgUlOSqmI2yi7spy8RE/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/113.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-117-118-eylul-ekim.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-117-118-eylul-ekim.png",
+   "on_kapak": "Zamanda Yolculuk-Kuşadası İskele Meydanı'nın 50 Yılı",
+   "arka_kapak": "Ali Ergül-Kuşadası'nda Gün Batımı"
   },
   {
    "mag": 114,
@@ -1059,7 +1267,9 @@
    "pdf": "https://drive.google.com/file/d/1aJdXwXcy1hP9s_ADO7N37HEuAfXLFFFe/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/114.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-119-120-kasim-aralik.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-119-120-kasim-aralik.png",
+   "on_kapak": "Kuşadası Yeni Hollywood Olabilir",
+   "arka_kapak": "Mahmood Samandarian-Kuşadası Kaleiçi-2016"
   },
   {
    "mag": 115,
@@ -1069,7 +1279,9 @@
    "pdf": "https://drive.google.com/file/d/1-h9JPwlmrIzMCxu5-QbZe6cYFcvY2Fxj/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/115.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-121-122-ocak-subat.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-121-122-ocak-subat.png",
+   "on_kapak": "Nice 10 Yıllara-10. Yıl Logosu",
+   "arka_kapak": "Cindy Wagner-Kuşadası Limanı-2007"
   },
   {
    "mag": 116,
@@ -1079,7 +1291,9 @@
    "pdf": "https://drive.google.com/file/d/181pm_8kzHmO6rRnknSrWFVZTkA6wKpmm/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/116.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-123-124-mart-nisan.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-123-124-mart-nisan.png",
+   "on_kapak": "Mısır Prensesi Fevziye",
+   "arka_kapak": "Lucy Dickens-Kuşadası Limanı-2013"
   },
   {
    "mag": 117,
@@ -1089,7 +1303,9 @@
    "pdf": "https://drive.google.com/file/d/1i21K-fir4UMj_okkD4bXB3JX9ss4nTZ1/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/117.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-ozel-dr-ali-alkis.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-ozel-dr-ali-alkis.png",
+   "on_kapak": "Dr.Ali Alkış",
+   "arka_kapak": "Dr.Ali Alkış Objektifinden"
   },
   {
    "mag": 118,
@@ -1099,7 +1315,9 @@
    "pdf": "https://drive.google.com/file/d/166li5Nv3VNnzvZxPV8HwC6c9VuVMhCrb/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/118.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-ozel-mustafa-veli.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-ozel-mustafa-veli.png",
+   "on_kapak": "Mavi İnsan Mustafa Veli",
+   "arka_kapak": "Mustafa Veli Özgün çalışması"
   },
   {
    "mag": 119,
@@ -1109,7 +1327,9 @@
    "pdf": "https://drive.google.com/file/d/14dCofZiHgrBPmPr6t5gUg2_BFZWsE9GQ/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/119.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-125-126-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-125-126-mayis-haziran.jpg",
+   "on_kapak": "Osmanlı Padişahı Kuşadası Önlerinde",
+   "arka_kapak": "Küçükada Deniz Feneri"
   },
   {
    "mag": 120,
@@ -1119,7 +1339,9 @@
    "pdf": "https://drive.google.com/file/d/1FxGlki71yLwM2-qRrZZ5_-gv-GQ6Jgg3/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/120.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-127-128-129-temmuz-agustos-eylul.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-127-128-129-temmuz-agustos-eylul.png",
+   "on_kapak": "Deniz Emekçileri, İz Bırakan Kuşadalı Balıkçılar",
+   "arka_kapak": "Dr.Şükrü Güngör-Balıkçı Barınağı"
   },
   {
    "mag": 121,
@@ -1129,7 +1351,9 @@
    "pdf": "https://drive.google.com/file/d/1g5w0tobeGj-ZQwkhYCR3rgOR1mfR0EQp/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/121.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-130-131-132-ekim-kasim-aralik.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-130-131-132-ekim-kasim-aralik.png",
+   "on_kapak": "Kuşadası Siyaseti",
+   "arka_kapak": "Dr.Şükrü Güngör-Kese Dağı"
   },
   {
    "mag": 122,
@@ -1139,7 +1363,9 @@
    "pdf": "https://drive.google.com/file/d/1AYVFxHmiuQ7G2VIPql2sfbhL1BuIheD3/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/122.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-133-134-135-ocak-subat-mart.png"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-133-134-135-ocak-subat-mart.png",
+   "on_kapak": "Kuşadası'nda Turizm",
+   "arka_kapak": "Kuşadası 1990"
   },
   {
    "mag": 123,
@@ -1149,7 +1375,9 @@
    "pdf": "https://drive.google.com/file/d/10qtP0NRTby3LWjpbRb410axtdgqyx0Rk/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/123.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-136-137-138-nisan-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-136-137-138-nisan-mayis-haziran.jpg",
+   "on_kapak": "Ayla Filminin Mesut Üsteğmeni Kuşadalı kadir Nurlu Albayımız",
+   "arka_kapak": "Hiroshi Shimazaki-Sunset Over Kusadasi Harbour, Turkey-1993"
   },
   {
    "mag": 124,
@@ -1159,7 +1387,9 @@
    "pdf": "https://drive.google.com/file/d/1wsle4soMCr__fogo_4mnszWnXVBY6wJw/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/124.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-139-140-141-temmuz-agustos-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-139-140-141-temmuz-agustos-eylul.jpg",
+   "on_kapak": "Şehir Efsanesi Değil Gerçek-Mahmut Esat Bozkurt İlkokulu Bozkurt Ailesinin Bağışıdır",
+   "arka_kapak": "1794-1796 Scala Nova-John B. S. Morritt tablosu"
   },
   {
    "mag": 125,
@@ -1169,7 +1399,9 @@
    "pdf": "https://drive.google.com/file/d/1qZmfAgeIOiaSUm6aAlJYp5pr7QAJg4di/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/125.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-142-143-144-ekim-kasim-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-142-143-144-ekim-kasim-aralik.jpg",
+   "on_kapak": "Atatürk Heykelinin Hikayesi",
+   "arka_kapak": "Cemal Tahsin Özenmiş-Kuşadası tablosu"
   },
   {
    "mag": 126,
@@ -1179,7 +1411,9 @@
    "pdf": "https://drive.google.com/file/d/1KJhbeO4i53PjUiUKpYVx3FreNDx02uYQ/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/126.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-145-146-147-ocak-subat-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-145-146-147-ocak-subat-mart.jpg",
+   "on_kapak": "Müjgan Şavkay'ın Ardından",
+   "arka_kapak": "1794-1796 Mycale'deki Bir Mağaradan Görünüm-John B. S. Morritt tablosu"
   },
   {
    "mag": 127,
@@ -1189,7 +1423,9 @@
    "pdf": "https://drive.google.com/file/d/1dBHPqyU2yMFJV11OIx3qQzwJPmIpliUg/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/127.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-1-ocak.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-1-ocak.jpg",
+   "on_kapak": "1930'lu Yıllarda Cumhuriyet Bayramı Kutlaması",
+   "arka_kapak": "İskelede Dolgu Çalışmaları"
   },
   {
    "mag": 128,
@@ -1199,7 +1435,9 @@
    "pdf": "https://drive.google.com/file/d/1b5xwTIOPY1s5TM0q_8k2vO7PmteGbI9V/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/128.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-2-subat.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-2-subat.jpg",
+   "on_kapak": "Kuşadası Esnafından Bir Görüntü",
+   "arka_kapak": "Kesedağı'na Fidan Dikme Töreni- 1968"
   },
   {
    "mag": 129,
@@ -1209,7 +1447,9 @@
    "pdf": "https://drive.google.com/file/d/1A3S6v3kwFjQUDd-3U2NN6LDz0ttby3cT/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/129.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-3-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-3-mart.jpg",
+   "on_kapak": "1963 Kuşadası Belediye Meclis Üyeleri",
+   "arka_kapak": "Selami Çetin Koleksiyonundan Tayyare Caddesi"
   },
   {
    "mag": 130,
@@ -1219,7 +1459,9 @@
    "pdf": "https://drive.google.com/file/d/17GcoJJKgHiKFm4fg0ALAed8nR17cV9Sr/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/130.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-4-nisan.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-4-nisan.jpg",
+   "on_kapak": "Kuşadalı Güzel Zehra",
+   "arka_kapak": "Tayyare( Barbaros ) Caddesi"
   },
   {
    "mag": 131,
@@ -1229,7 +1471,9 @@
    "pdf": "https://drive.google.com/file/d/17ylMAWS33oJwRDt7GR1038WlIgDRo_z9/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/131.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-5-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-5-mayis-haziran.jpg",
+   "on_kapak": "M. Lütfi Suyolcu",
+   "arka_kapak": "Selami Çetin Koleksiyonundan Kuşadası Plajı"
   },
   {
    "mag": 132,
@@ -1239,7 +1483,9 @@
    "pdf": "https://drive.google.com/file/d/1TTDBcuoI0DZy-LzC0R14zGXuIdxlYnVc/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/132.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-11-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-11-aralik.jpg",
+   "on_kapak": "Kuşadalı Kuvayi Milliyeciler",
+   "arka_kapak": "Kuşadasında Kervan Konaklama Yeri - Richard Chandler 1750"
   },
   {
    "mag": 133,
@@ -1249,7 +1495,9 @@
    "pdf": "https://drive.google.com/file/d/1cy4CjzOjOwiyU3v_rmd-hjrMLmUA1Jh1/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/133.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-148-149-150-nisan-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-148-149-150-nisan-mayis-haziran.jpg",
+   "on_kapak": "M.Lütfi Suyolcu 2020 Yılı Ödülü",
+   "arka_kapak": "Hermann Weber-Kuşadası Çarşısı Tablosu"
   },
   {
    "mag": 134,
@@ -1259,7 +1507,9 @@
    "pdf": "https://drive.google.com/file/d/1mAEom6ZuWq2kU1cG32sWmV1-LAnWcIpT/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/134.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-151-152-153-temmuz-agustos-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-151-152-153-temmuz-agustos-eylul.jpg",
+   "on_kapak": "Kahramanlar Parkı Törenle Açıldı",
+   "arka_kapak": "Hermann Weber-Kuşadası Tablosu"
   },
   {
    "mag": 135,
@@ -1269,7 +1519,9 @@
    "pdf": "https://drive.google.com/file/d/1Z6wldPKz-DDx_VcWY1Z59CkXSfxBj7p_/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/135.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-154-155-156-ekim-kasim-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-154-155-156-ekim-kasim-aralik.jpg",
+   "on_kapak": "Dekovil Hattı",
+   "arka_kapak": "Murat Beşbudak-Kuşadası'nda Gün Batımı tablosu"
   },
   {
    "mag": 136,
@@ -1279,7 +1531,9 @@
    "pdf": "https://drive.google.com/file/d/1joKFzIfiebpFUUyO_cuYlOGWKEVOuRCu/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/136.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-157-158-159-ocak-subat-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-157-158-159-ocak-subat-mart.jpg",
+   "on_kapak": "Kuşadası Rumlarının tarihi",
+   "arka_kapak": "1914 Yılında Rum Mahallesinin Denizden Görünümü- Zsigmond Fejes"
   },
   {
    "mag": 137,
@@ -1289,7 +1543,9 @@
    "pdf": "https://drive.google.com/file/d/1S3lyC7UbU93GsOzNoUskJ-EiQMD-xKyO/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/137.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-160-161-162-nisan-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-160-161-162-nisan-mayis-haziran.jpg",
+   "on_kapak": "Kuşadalı Gençlere İngilizceyi Sevdiren Afro-Türk-Neriman Öğretmen",
+   "arka_kapak": "Sir William Geil-Efes'te-1824"
   },
   {
    "mag": 138,
@@ -1299,7 +1555,9 @@
    "pdf": "https://drive.google.com/file/d/1-5LpqsVU7Y8Wz7o75KpOYS-aqzkspzPH/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/138.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-163-164-165-temmuz-agustos-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-163-164-165-temmuz-agustos-eylul.jpg",
+   "on_kapak": "Hasan Reis ve Ailesi",
+   "arka_kapak": "Kuşadası El Heykeli"
   },
   {
    "mag": 139,
@@ -1309,7 +1567,9 @@
    "pdf": "https://drive.google.com/file/d/1T8W3J_Yem02rvDRpjc53-b-NLJofOP5b/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/139.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-166-167-168-ekim-kasim-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-166-167-168-ekim-kasim-aralik.jpg",
+   "on_kapak": "Atilla Aslan Anısına Saygıyla",
+   "arka_kapak": "Stüdyo AC reklamı Afişi"
   },
   {
    "mag": 141,
@@ -1319,7 +1579,9 @@
    "pdf": "https://drive.google.com/file/d/1KDm4UYC_876nlcveweMLZ_RraIqTVN1-/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/141.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-169-170-171-ocak-subat-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-169-170-171-ocak-subat-mart.jpg",
+   "on_kapak": "Yerelden Evrenselliğe Kuşadalı Sanatçı Ümran Akten Ayhan",
+   "arka_kapak": "Ümran Akten Ayhan Tablosu-Dünya Bir Yana Kuşadası Bir Yana Tablosu"
   },
   {
    "mag": 142,
@@ -1329,7 +1591,9 @@
    "pdf": "https://drive.google.com/file/d/1LE6YVyydB7OFAsqDjiws879fHhY4iuiU/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/142.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-172-173-174-nisan-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-172-173-174-nisan-mayis-haziran.jpg",
+   "on_kapak": "Şehit Kaya Aldoğan Lisesi Halk Dansları Gurubu",
+   "arka_kapak": "Ümran Akten Ayhan Tablosu-Efe'nin eytin Ağacı İle Dansı Tablosu"
   },
   {
    "mag": 143,
@@ -1339,7 +1603,9 @@
    "pdf": "https://drive.google.com/file/d/1NuQmX-aGjvvt4R6EzFXbcrK7e3rMRNo-/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/143.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-175-176-177-temmuz-agustos-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-175-176-177-temmuz-agustos-eylul.jpg",
+   "on_kapak": "Çömlekçi Köyü",
+   "arka_kapak": "Ümran Akten Ayhan Tablosu"
   },
   {
    "mag": 144,
@@ -1349,7 +1615,9 @@
    "pdf": "https://drive.google.com/file/d/18gGXAv_FZt27Lzi7DYce4a9x1fxb-Ymf/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/144.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-178-179-180-ekim-kasim-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-178-179-180-ekim-kasim-aralik.jpg",
+   "on_kapak": "Değirmendere Manastırı",
+   "arka_kapak": "Murat Beşbudak-Anıt Sokak-Beyler Sokağı"
   },
   {
    "mag": 145,
@@ -1359,7 +1627,9 @@
    "pdf": "https://drive.google.com/file/d/1B9L_E5O2-5oxjN0BlHK664ntRWkX06eD/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/145.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2023-181-182-183-ocak-subat-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2023-181-182-183-ocak-subat-mart.jpg",
+   "on_kapak": "Şehit Kaya Aldoğan Anadolu Lisesi Boru Trampet Takımı",
+   "arka_kapak": "Murat Beşbudak-Değirmen Sokak"
   },
   {
    "mag": 146,
@@ -1369,7 +1639,9 @@
    "pdf": "https://drive.google.com/file/d/1T5MVihiXabbWr3SQcaqtlkffAVvHo2aX/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/146.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2023-184-185-186-nisan-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2023-184-185-186-nisan-mayis-haziran.jpg",
+   "on_kapak": "Kuşadası Kentsel Sit Alanının Geliştirilmesi Üzerine Düşünceler",
+   "arka_kapak": "İşgalci İtalyan Askerleri Atları İle Kuşadası Sahilinde"
   },
   {
    "mag": 147,
@@ -1379,7 +1651,9 @@
    "pdf": "https://drive.google.com/file/d/1fE1Oljqs_Ee1mDH1UMev6TjUbAUqnjir/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/147.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/mustafa_dincoglu.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/mustafa_dincoglu.jpg",
+   "on_kapak": "Mustafa Dinçoğlu Özel Sayısı",
+   "arka_kapak": "Dinçoğlu Ailesi KUAKMER Mahalle Şenliğinde"
   },
   {
    "mag": 148,
@@ -1389,7 +1663,9 @@
    "pdf": "https://drive.google.com/file/d/1JhfpxdfUHthhRKdfr0ZPsxCb9qbcmqla/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/148.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-187-188-189-nisan-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-187-188-189-nisan-mayis-haziran.jpg",
+   "on_kapak": "İtalyan Arşiv Belgelerinde Kuşadası",
+   "arka_kapak": "Yusuf Aslan-Setur Marina'dan Kuşadası'na Bakış"
   },
   {
    "mag": 149,
@@ -1399,7 +1675,9 @@
    "pdf": "https://drive.google.com/file/d/1Cpb6dZkFmZACRvA3ETYGJ9WYrmgYEeRc/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/149.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-190-191-192-temmuz-agustos-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-190-191-192-temmuz-agustos-eylul.jpg",
+   "on_kapak": "Antika Tutkusu- Meral Orhan",
+   "arka_kapak": "Kuşadası İskelesini Tamir Eden İtalyan Askerleri ve Kuşadalılar-1919"
   },
   {
    "mag": 151,
@@ -1409,7 +1687,9 @@
    "pdf": "https://drive.google.com/file/d/1zCFipTJBEVfawe4GpTTU3IHHXKIQGysk/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/151.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-193-194-195-ekim-kasim-aralik.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-193-194-195-ekim-kasim-aralik.jpg",
+   "on_kapak": "Dilek Yarımadasında İki Antik Yerleşim Dryoussa-Karion",
+   "arka_kapak": "Jelena Djokic-Tekneler tablosu"
   },
   {
    "mag": 152,
@@ -1419,7 +1699,9 @@
    "pdf": "https://drive.google.com/file/d/1OjXaIOT-LGcuzGP6E90v2wItGVTT3vYf/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/152.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2025-ozel-ali-ata-sakrak.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2025-ozel-ali-ata-sakrak.jpg",
+   "on_kapak": "Ali Ata Şakrak Özel Sayısı",
+   "arka_kapak": "Kuşadası Spor Kulübü Başkanı Şefik Şakrak"
   },
   {
    "mag": 155,
@@ -1429,7 +1711,9 @@
    "pdf": "https://drive.google.com/file/d/15COVuGIWAVMi0nPSGIlmOqPr6emV8ry8/view?usp=sharing",
    "yumpu": "",
    "kapak": "kapaklar/155.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2025-197-198-199-ocak-subat-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2025-197-198-199-ocak-subat-mart.jpg",
+   "on_kapak": "Batonnet litografisi-Isole del Arcipelago kitabından",
+   "arka_kapak": "Lamberti'nin Kuşadası Demirleme Yerleri litografisi"
   },
   {
    "mag": 156,
@@ -1439,7 +1723,9 @@
    "pdf": "",
    "yumpu": "JW4hXbYOpr7LkvIM",
    "kapak": "kapaklar/156.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-200-ocak-subat-mart.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-200-ocak-subat-mart.jpg",
+   "on_kapak": "200. Özel Sayı Kompozisyon",
+   "arka_kapak": "Kazım Zaim-Kuşadası'nda Renklerin Senfonisi"
   },
   {
    "mag": 157,
@@ -1449,7 +1735,9 @@
    "pdf": "",
    "yumpu": "fCJThOX7D98najHr",
    "kapak": "kapaklar/157.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-201-202-203-nisan-mayis-haziran.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-201-202-203-nisan-mayis-haziran.jpg",
+   "on_kapak": "200. Sayının Ardından Kompozisyon",
+   "arka_kapak": "Yılmaz Topçu-Zeus Mağarası"
   },
   {
    "mag": 158,
@@ -1459,7 +1747,9 @@
    "pdf": "",
    "yumpu": "TMozvplSO09dGrJw",
    "kapak": "kapaklar/158.jpg",
-   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-204-205-206-temmuz-agustos-eylul.jpg"
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-204-205-206-temmuz-agustos-eylul.jpg",
+   "on_kapak": "İzmir fuarı Kompozisyon",
+   "arka_kapak": "Gürcan Akten-Bir Zamanlar Dağlarından Yağ, Ovalarından Bal Akan, Efeler Diyarı Kuşadası Tablosu"
   }
  ]
 }

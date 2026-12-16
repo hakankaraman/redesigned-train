@@ -131,7 +131,7 @@
   var AY_IKON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="currentColor"/></svg>';
   function temaDugme(b) {
     var su = html.getAttribute('data-tema');
-    b.innerHTML = (su === 'gece' ? AY_IKON : GUNES_IKON) + (secim === 'oto' ? 'Otomatik' : su === 'gece' ? 'Gece' : 'Gündüz');
+    b.innerHTML = (su === 'gece' ? AY_IKON : GUNES_IKON) + '<span class="tema-ad">' + (secim === 'oto' ? 'Otomatik' : su === 'gece' ? 'Gece' : 'Gündüz') + '</span>';
     b.title = secim === 'oto' ? 'Kuşadası\'nda güneş doğunca gündüz, batınca gece görünümü. Değiştirmek için tıklayın.' : 'Görünümü değiştir';
     b.setAttribute('aria-label', 'Görünüm: ' + b.textContent);
   }
@@ -141,7 +141,7 @@
     var serit = document.createElement('div');
     serit.className = 'zaman-serit';
     serit.innerHTML = '<div class="ic"><span class="tarih"></span><span class="saat" aria-label="Kuşadası saati"></span>' +
-      '<a class="ay" href="' + KOK + 'index.html#ay-takvimi"></a><span class="gunes"></span><span class="bosluk"><span class="hava" aria-live="off"></span></span>' +
+      '<a class="ay" href="' + KOK + 'takvim.html"></a>' +
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');
     if (bant) bant.insertAdjacentElement('afterend', serit); else document.body.insertBefore(serit, document.body.firstChild);
@@ -158,32 +158,35 @@
     });
 
     var tarihEl = serit.querySelector('.tarih'), saatEl = serit.querySelector('.saat'),
-      ayEl = serit.querySelector('.ay'), gunesEl = serit.querySelector('.gunes'), sonDakika = -1, sonGun = '';
+      ayEl = serit.querySelector('.ay'), gunesYazi = '', sonDakika = -1, sonGun = '';
     function tik() {
       var t = Date.now(), y = yerel(t);
-      saatEl.textContent = iki(y.getUTCHours()) + ':' + iki(y.getUTCMinutes()) + ':' + iki(y.getUTCSeconds());
+      saatEl.textContent = iki(y.getUTCHours()) + ':' + iki(y.getUTCMinutes());
       var gun = y.getUTCDate() + ' ' + AYLAR[y.getUTCMonth()];
       if (gun !== sonGun) {
         sonGun = gun;
-        tarihEl.textContent = 'Kuşadası · ' + gun + ' ' + y.getUTCFullYear() + ' ' + GUNLER[y.getUTCDay()];
+        tarihEl.innerHTML = gun + '<span class="gn"> ' + GUNLER[y.getUTCDay()] + '</span>';
+        tarihEl.title = 'Kuşadası, ' + gun + ' ' + y.getUTCFullYear() + ' ' + GUNLER[y.getUTCDay()];
         var g = gunes(y.getUTCFullYear(), y.getUTCMonth(), y.getUTCDate());
-        gunesEl.textContent = 'Gün doğumu ' + saatYaz(g.dogus) + ' · batımı ' + saatYaz(g.batis);
+        gunesYazi = 'Gün doğumu ' + saatYaz(g.dogus) + ', gün batımı ' + saatYaz(g.batis);
         document.querySelectorAll('[data-bugun]').forEach(function (el) { el.textContent = gun; });
       }
       if (y.getUTCMinutes() !== sonDakika) {
         sonDakika = y.getUTCMinutes();
         var d = ayDurum(t), ad = evreAdi(d);
-        ayEl.innerHTML = aySvg(d, 20, ad) + '<span>' + ad + ' · %' + Math.round(d.oran * 100) + '</span>';
-        ayEl.title = 'Ay takvimi';
+        ayEl.innerHTML = aySvg(d, 20, ad) + '<span>' + ad + '</span>';
+        ayEl.title = ad + ', ayın %' + Math.round(d.oran * 100) + '\'i aydınlık. ' + gunesYazi + '. Ay takvimi için tıklayın.';
         if (secim === 'oto' && html.getAttribute('data-tema') !== otoTema()) { temaUygula(); temaDugme(btn); }
       }
     }
     tik();
     setInterval(tik, 1000);
 
-    hava(serit.querySelector('.hava'));
+    // Banttaki hava durumu hakan'ın isteğiyle şimdilik kaldırıldı (17 Ara 2026); hava() ileride geri eklenebilir.
     var kutu = document.getElementById('ay-takvimi');
     if (kutu) takvim(kutu);
+    var bg = document.querySelector('#bugun-gok .bg-icerik');
+    if (bg) bugunGok(bg);
   }
 
   // ---- Kuşadası hava durumu (Open-Meteo, anahtarsız; 15 dakikada bir) ----
@@ -217,10 +220,7 @@
         var ad = HAVA_KOD[c.weather_code] || '';
         var sayi = function (x) { return String(Math.round(x)).replace('-', '−'); };
         el.innerHTML = havaIkon(c.weather_code, c.is_day) +
-          '<b>' + sayi(c.temperature_2m) + '°</b><span class="hava-ad">' + ad + '</span>' +
-          '<span class="hava-ek">Hissedilen ' + sayi(c.apparent_temperature) + '°</span>' +
-          '<span>Nem %' + Math.round(c.relative_humidity_2m) + '</span>' +
-          '<span class="hava-ek">Rüzgâr ' + YONLER[Math.round(c.wind_direction_10m / 45) % 8] + ' ' + Math.round(c.wind_speed_10m) + ' km/s</span>';
+          '<b>' + sayi(c.temperature_2m) + '°</b>';
         el.title = 'Kuşadası: ' + ad + ', ' + sayi(c.temperature_2m) + '°, hissedilen ' + sayi(c.apparent_temperature) + '°, nem %' + Math.round(c.relative_humidity_2m) + ', rüzgâr ' + YONLER[Math.round(c.wind_direction_10m / 45) % 8] + ' ' + Math.round(c.wind_speed_10m) + ' km/s (Open-Meteo)';
       }).catch(function () {});
     }
@@ -376,6 +376,18 @@
     kutu.querySelector('.bugune').addEventListener('click', function () { var s = yerel(Date.now()); yil = s.getUTCFullYear(); ay = s.getUTCMonth(); secili = s.getUTCDate(); yukle(); });
     ust(); yukle(); fotoYukle(ciz);
     setInterval(ust, 60000);
+  }
+
+  // ---- Ana sayfa: bugünün gökyüzü kartı (ay, gün doğumu/batımı, günün resmi) ----
+  function bugunGok(el) {
+    var t = Date.now(), y = yerel(t), d = ayDurum(t), ad = evreAdi(d), g = gunes(y.getUTCFullYear(), y.getUTCMonth(), y.getUTCDate());
+    var ts = y.getUTCFullYear() + '-' + iki(y.getUTCMonth() + 1) + '-' + iki(y.getUTCDate());
+    el.innerHTML = '<div class="bg-ay">' + aySvg(d, 48, ad) + '<span><b>' + ad + '</b><br>Ayın %' + Math.round(d.oran * 100) + '\'i aydınlık</span></div>' +
+      '<p class="bg-gunes">Gün doğumu ' + saatYaz(g.dogus) + ' · batımı ' + saatYaz(g.batis) + '</p>';
+    fotoYukle(function () {
+      var f = fotolar && (fotolar[ts] || fotolar[ts.slice(5)]);
+      if (f) el.insertAdjacentHTML('afterbegin', '<a href="' + KOK + 'takvim.html" class="bg-foto"><img src="' + fotoYol(f.kucuk || f.img) + '" alt="' + String(f.aciklama || 'Günün resmi').replace(/"/g, '&quot;') + '" loading="lazy"></a>');
+    });
   }
 
   window.kuyetaAy = { ayDurum: ayDurum, evreler: evreler, gunes: gunes };

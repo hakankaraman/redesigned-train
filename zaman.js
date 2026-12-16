@@ -131,7 +131,7 @@
   var AY_IKON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="currentColor"/></svg>';
   function temaDugme(b) {
     var su = html.getAttribute('data-tema');
-    b.innerHTML = (su === 'gece' ? AY_IKON : GUNES_IKON) + (secim === 'oto' ? 'Otomatik' : su === 'gece' ? 'Gece' : 'Gündüz');
+    b.innerHTML = (su === 'gece' ? AY_IKON : GUNES_IKON) + '<span class="tema-ad">' + (secim === 'oto' ? 'Otomatik' : su === 'gece' ? 'Gece' : 'Gündüz') + '</span>';
     b.title = secim === 'oto' ? 'Kuşadası\'nda güneş doğunca gündüz, batınca gece görünümü. Değiştirmek için tıklayın.' : 'Görünümü değiştir';
     b.setAttribute('aria-label', 'Görünüm: ' + b.textContent);
   }
@@ -165,7 +165,7 @@
       var gun = y.getUTCDate() + ' ' + AYLAR[y.getUTCMonth()];
       if (gun !== sonGun) {
         sonGun = gun;
-        tarihEl.textContent = 'Kuşadası · ' + gun + ' ' + y.getUTCFullYear() + ' ' + GUNLER[y.getUTCDay()];
+        tarihEl.innerHTML = 'Kuşadası · ' + gun + '<span class="yil"> ' + y.getUTCFullYear() + '</span> ' + GUNLER[y.getUTCDay()];
         var g = gunes(y.getUTCFullYear(), y.getUTCMonth(), y.getUTCDate());
         gunesEl.textContent = 'Gün doğumu ' + saatYaz(g.dogus) + ' · batımı ' + saatYaz(g.batis);
         document.querySelectorAll('[data-bugun]').forEach(function (el) { el.textContent = gun; });

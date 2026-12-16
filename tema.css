@@ -144,3 +144,20 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 .tema-btn{margin-left:auto}
 @media (max-width:900px){.zaman-serit .hava .hava-ad,.zaman-serit .hava .hava-ek{display:inline}}
 @media (max-width:420px){.zaman-serit .hava .hava-ek{display:none}}
+
+/* Telefon: üst bant iki düzenli satır, başlık ile aynı sol hizada */
+@media (max-width:640px){
+  .zaman-serit .ic{display:grid;grid-template-columns:auto 1fr auto;align-items:center;gap:6px 12px;padding:8px 18px}
+  .zaman-serit .tarih{grid-column:1 / 3;grid-row:1}
+  .zaman-serit .saat{grid-column:3;grid-row:1;justify-self:end}
+  .zaman-serit .ay{grid-column:1;grid-row:2}
+  .zaman-serit .bosluk{grid-column:2;grid-row:2;order:0;flex-basis:auto;justify-content:flex-start}
+  .zaman-serit .tema-btn{grid-column:3;grid-row:2;margin:0;padding:0 10px;min-height:32px}
+  .zaman-serit .gunes,.zaman-serit .yil,.zaman-serit .tema-ad,.zaman-serit .hava .hava-ad,.zaman-serit .hava .hava-ek{display:none}
+  .zaman-serit .ay span{white-space:nowrap}
+  header [style*="max-width: 1200px"]{flex-wrap:nowrap!important;align-items:center!important}
+  header a[href="index.html"]{flex:1 1 0;min-width:0}
+  header nav.acik{flex-basis:100%}
+  header [style*="max-width: 1200px"]:has(nav.acik){flex-wrap:wrap!important}
+}
+@media (max-width:360px){.zaman-serit .ay span{display:none}}

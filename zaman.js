@@ -141,7 +141,7 @@
     var serit = document.createElement('div');
     serit.className = 'zaman-serit';
     serit.innerHTML = '<div class="ic"><span class="tarih"></span><span class="saat" aria-label="Kuşadası saati"></span>' +
-      '<a class="ay" href="' + KOK + 'index.html#ay-takvimi"></a><span class="hava" aria-live="off"></span>' +
+      '<a class="ay" href="' + KOK + 'index.html#ay-takvimi"></a>' +
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');
     if (bant) bant.insertAdjacentElement('afterend', serit); else document.body.insertBefore(serit, document.body.firstChild);
@@ -182,7 +182,7 @@
     tik();
     setInterval(tik, 1000);
 
-    hava(serit.querySelector('.hava'));
+    // Banttaki hava durumu hakan'ın isteğiyle şimdilik kaldırıldı (17 Ara 2026); hava() ileride geri eklenebilir.
     var kutu = document.getElementById('ay-takvimi');
     if (kutu) takvim(kutu);
   }

@@ -141,7 +141,7 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
   header nav.acik{flex-basis:100%}
   header [style*="max-width: 1200px"]:has(nav.acik){flex-wrap:wrap!important}
 }
-@media (max-width:360px){.zaman-serit .tarih .gn{display:none}}
+@media (max-width:340px){.zaman-serit .tarih .gn{display:none}}
 
 /* Telefon: ay kartı yan yana, videolar yatay kaydırmalı şerit */
 @media (max-width:640px){

@@ -79,6 +79,10 @@
       '<p style="margin:0;display:flex;gap:16px;flex-wrap:wrap;font-weight:500">' +
       (onceki ? '<a href="sayi.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
       (sonraki ? '<a href="sayi.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '<a href="sayi.html?m=127">2009 sayıları →</a>') + '</p>';
+    if (window.fetch && window.kapakYazi) fetch('sayilar.json').then(function (r) { return r.json(); }).then(function (d) {
+      var k = d.sayilar.filter(function (x) { return x.mag === s.mag; })[0], y = window.kapakYazi(k);
+      if (y) $('baslik').insertAdjacentHTML('beforeend', y.replace('figcaption', 'p').replace('</figcaption>', '</p>'));
+    }).catch(function () {});
     // Dergi sayfa numarasından fotoğraf sırasına (sayfa başlığından okunan numaralarla tahmin)
     function foto(no) {
       var en = 1, fark = no - 1;

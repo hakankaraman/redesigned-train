@@ -89,3 +89,7 @@ img{max-width:100%}
   .sayfa figure{position:static}
   .metin{max-height:none}
 }
+.metin h3{margin:1.2em 0 .5em;font-size:20px;line-height:1.3}
+.metin h3:first-child{margin-top:0}
+.okunamadi{background:#F6D8D0;color:#8A2E14;font-family:'Source Sans 3',sans-serif;font-size:14px;font-weight:700;padding:0 4px;border-radius:3px}
+.kaynak-not{margin:0 0 10px;font-size:13px;color:#5B6770}

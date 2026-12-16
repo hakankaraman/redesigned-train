@@ -43,7 +43,7 @@
     var parcalar = [];
     sayilar.forEach(function (s) {
       s.sayfalar.forEach(function (p) {
-        p.metin.forEach(function (t) { parcalar.push({ s: s, p: p.n, t: t, a: sade(t) }); });
+        p.metin.forEach(function (t) { t = t.replace(/^# /, ''); parcalar.push({ s: s, p: p.n, t: t, a: sade(t) }); });
       });
     });
 
@@ -91,11 +91,16 @@
     }).join('') + '</ol></section>' : '';
     $('sayfa-nav').innerHTML = s.sayfalar.map(function (x) { return '<a href="#s' + x.n + '" aria-label="Fotoğraf ' + x.n + '">' + x.n + '</a>'; }).join('');
     $('sayfalar').innerHTML = s.sayfalar.map(function (x) {
-      var metin = x.metin.length ? x.metin.map(function (t) { return '<p>' + vurgula(t, k) + '</p>'; }).join('')
+      var metin = x.metin.length ? x.metin.map(function (t) {
+          var h = t.indexOf('# ') === 0;
+          var ic = vurgula(h ? t.slice(2) : t, k).replace(/\[okunamadı\]/g, '<span class="okunamadi">[okunamadı]</span>');
+          return h ? '<h3>' + ic + '</h3>' : '<p>' + ic + '</p>';
+        }).join('')
         : '<p style="color:#5B6770">Bu sayfada okunabilir metin bulunamadı (fotoğraf ya da görsel ağırlıklı sayfa).</p>';
       return '<section class="sayfa" id="s' + x.n + '">' +
         '<figure><img loading="lazy" src="' + esc(x.img) + '" alt="Sayı ' + esc(s.sayi) + ', fotoğraf ' + x.n + '"></figure>' +
         '<div><h2><span>Fotoğraf ' + x.n + (x.dergi ? ' <small style="font:400 15px \'Source Sans 3\',sans-serif;color:#5B6770">· dergi sayfa ' + x.dergi + '</small>' : '') + '</span>' + (x.metin.length ? ' <button type="button" data-kopya="' + x.n + '">Metni kopyala</button>' : '') + '</h2>' +
+        '<p class="kaynak-not">' + (x.duzeltildi ? 'Metin sayfa fotoğrafından okunarak düzeltildi.' : 'Otomatik OCR metni; harf hataları olabilir.') + '</p>' +
         '<div class="metin">' + metin + '</div></div></section>';
     }).join('');
     var hedefId = location.hash || (parseInt(p.get('s'), 10) ? '#s' + foto(parseInt(p.get('s'), 10)) : '');
@@ -104,7 +109,7 @@
     $('sayfalar').addEventListener('click', function (e) {
       var b = e.target.closest('[data-kopya]');
       if (b) {
-        var t = s.sayfalar[+b.dataset.kopya - 1].metin.join('\n\n');
+        var t = s.sayfalar[+b.dataset.kopya - 1].metin.map(function (x) { return x.replace(/^# /, ''); }).join('\n\n');
         navigator.clipboard.writeText(t).then(function () { b.textContent = 'Kopyalandı'; }, function () { b.textContent = 'Kopyalanamadı'; });
         return;
       }

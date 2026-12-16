@@ -23,9 +23,11 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Makale listesini kuyeta.org'dan çek
+      - name: Makale listesini kuyeta.org'dan güncelle (eski site yoksa depodaki liste kullanılır)
+        continue-on-error: true
         run: python3 scripts/makaleleri_cek.py makaleler.json
       - name: Video listesini YouTube'dan güncelle
+        continue-on-error: true
         run: python3 scripts/videolari_cek.py videolar.json
       - name: Setup Pages
         uses: actions/configure-pages@v5

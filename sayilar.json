@@ -1,0 +1,1465 @@
+{
+ "not": "Kaynak: kuyeta.org/onceki-sayilar/?magID=N (16 Aralık 2026'da alındı). Kapaklar kapaklar/ klasörüne kopyalandı; PDF bağlantıları Google Drive, son sayılar yumpu.",
+ "sayilar": [
+  {
+   "mag": 3,
+   "yil": "2003",
+   "donem": "Ocak",
+   "sayi": "1",
+   "pdf": "https://drive.google.com/file/d/1-OtLGw1pmdY_0lt1PJCBS_N9Wy53Ffjn/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/3.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2003-01.png"
+  },
+  {
+   "mag": 4,
+   "yil": "2003",
+   "donem": "Şubat",
+   "sayi": "2",
+   "pdf": "https://drive.google.com/file/d/1vq12LcCWQagIWj59h7p6V7p4mE2pj5Cx/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/4.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2003-02.png"
+  },
+  {
+   "mag": 5,
+   "yil": "2008",
+   "donem": "Şubat",
+   "sayi": "3",
+   "pdf": "https://drive.google.com/file/d/1j3wzEiTFIgPHQEjU0fXrHrnK7qeLO8DR/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/5.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-03-subat.png"
+  },
+  {
+   "mag": 6,
+   "yil": "2008",
+   "donem": "Mart",
+   "sayi": "4",
+   "pdf": "https://drive.google.com/file/d/1137Q9TqZY0bo_KbR2dkYMzGE70vk6Hoe/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/6.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-04-mart.png"
+  },
+  {
+   "mag": 7,
+   "yil": "2008",
+   "donem": "Nisan",
+   "sayi": "5",
+   "pdf": "https://drive.google.com/file/d/1aPJlbzUcJhvrIg8KdKBKHVZ2jOHUWNuy/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/7.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-05-nisan.png"
+  },
+  {
+   "mag": 8,
+   "yil": "2008",
+   "donem": "Mayıs",
+   "sayi": "6",
+   "pdf": "https://drive.google.com/file/d/1ZXIoJ3GtSSA89olKMlxh775TUue3aBcy/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/8.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-06-mayis.png"
+  },
+  {
+   "mag": 9,
+   "yil": "2008",
+   "donem": "Haziran",
+   "sayi": "7",
+   "pdf": "https://drive.google.com/file/d/1D2SWSHrnVjyemG5zMrGr7yAUKlu9Wn8-/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/9.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-07-haziran.png"
+  },
+  {
+   "mag": 10,
+   "yil": "2008",
+   "donem": "Temmuz",
+   "sayi": "8",
+   "pdf": "https://drive.google.com/file/d/1zX-VKiirQYiViTB0YT1vt9_6KFLn5Ng-/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/10.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-08-temmuz.png"
+  },
+  {
+   "mag": 11,
+   "yil": "2008",
+   "donem": "Ağustos",
+   "sayi": "9",
+   "pdf": "https://drive.google.com/file/d/1X6viKad54TSW9NHYehGCAr_WX3FgVU3T/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/11.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-09-agustos.png"
+  },
+  {
+   "mag": 12,
+   "yil": "2008",
+   "donem": "Eylül",
+   "sayi": "10",
+   "pdf": "https://drive.google.com/file/d/1kleY86lPtdenNdhhH8pwVimRReAkXriO/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/12.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-10-eylul.png"
+  },
+  {
+   "mag": 13,
+   "yil": "2008",
+   "donem": "Ekim",
+   "sayi": "11",
+   "pdf": "https://drive.google.com/file/d/1XQXz8O23m6fRSuk1q4Rm3AZc_bck6Vze/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/13.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-11-ekim.png"
+  },
+  {
+   "mag": 14,
+   "yil": "2008",
+   "donem": "Kasım",
+   "sayi": "12",
+   "pdf": "https://drive.google.com/file/d/10l7xT4zqLl_D11oCM0UA_-1qay2bRN3B/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/14.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-12-kasim.png"
+  },
+  {
+   "mag": 15,
+   "yil": "2008",
+   "donem": "Aralık",
+   "sayi": "13",
+   "pdf": "https://drive.google.com/file/d/1_qRRBSCG44WPe-1gx27IGOqopINulfK5/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/15.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2008-13-aralik.png"
+  },
+  {
+   "mag": 21,
+   "yil": "2009",
+   "donem": "Temmuz",
+   "sayi": "6",
+   "pdf": "https://drive.google.com/file/d/1iucHCDfi0TIbN87VysXImU_k0TReTQbd/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/21.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-06-temmuz.jpg"
+  },
+  {
+   "mag": 22,
+   "yil": "2009",
+   "donem": "Ağustos",
+   "sayi": "7",
+   "pdf": "https://drive.google.com/file/d/1pTQMLnocm2RyyXNBphcXiWFC-gb_LfrM/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/22.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-07-agustos.jpg"
+  },
+  {
+   "mag": 23,
+   "yil": "2009",
+   "donem": "Eylül",
+   "sayi": "8",
+   "pdf": "https://drive.google.com/file/d/1-f_F3ak8M-_H78gkl_u_iNpmbKbq2BQV/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/23.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-08-eylul.png"
+  },
+  {
+   "mag": 24,
+   "yil": "2009",
+   "donem": "Ekim",
+   "sayi": "9",
+   "pdf": "https://drive.google.com/file/d/1pj5zDa_PYof8W8IowRLSOUphpaSG2P3w/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/24.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-09-ekim.jpg"
+  },
+  {
+   "mag": 25,
+   "yil": "2009",
+   "donem": "Kasım",
+   "sayi": "10",
+   "pdf": "https://drive.google.com/file/d/11dJOw0O4lXT2OXwjUJsf4rgDcyVMZRBo/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/25.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-10-kasim.png"
+  },
+  {
+   "mag": 27,
+   "yil": "2010",
+   "donem": "Ocak",
+   "sayi": "12",
+   "pdf": "https://drive.google.com/file/d/1P_AM3bgpDjx9F40jlVIosc84FsRa93le/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/27.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-12-ocak.png"
+  },
+  {
+   "mag": 28,
+   "yil": "2010",
+   "donem": "Şubat",
+   "sayi": "13",
+   "pdf": "https://drive.google.com/file/d/1QFcQMEcT9VXC-ptJ6NFQQptdl21RSQYe/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/28.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-13-subat.png"
+  },
+  {
+   "mag": 29,
+   "yil": "2010",
+   "donem": "Mart",
+   "sayi": "14",
+   "pdf": "https://drive.google.com/file/d/1Kr1PIw85f9ciiIWEt_vXag67S5ncSjy1/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/29.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-14-mart.png"
+  },
+  {
+   "mag": 30,
+   "yil": "2010",
+   "donem": "Nisan",
+   "sayi": "15",
+   "pdf": "https://drive.google.com/file/d/1fD5BAXBBEN5RBvG14FVA2TQ_6YcJjhiD/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/30.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-15-nisan.png"
+  },
+  {
+   "mag": 31,
+   "yil": "2010",
+   "donem": "Mayıs",
+   "sayi": "16",
+   "pdf": "https://drive.google.com/file/d/1lSmKsjrmJgUxAcD4ax8zSu3GWLkPeBo4/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/31.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-16-mayis.png"
+  },
+  {
+   "mag": 32,
+   "yil": "2010",
+   "donem": "Haziran",
+   "sayi": "17",
+   "pdf": "https://drive.google.com/file/d/1fO_RAowEz9tN-AX4XFFvibcOzoPxx3Qr/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/32.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-17-haziran.png"
+  },
+  {
+   "mag": 33,
+   "yil": "2010",
+   "donem": "Temmuz",
+   "sayi": "18",
+   "pdf": "https://drive.google.com/file/d/14LMU1p756RrzxMvU_d-SkeBhMU02-C3s/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/33.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-18-temmuz.png"
+  },
+  {
+   "mag": 34,
+   "yil": "2010",
+   "donem": "Ağustos",
+   "sayi": "19",
+   "pdf": "https://drive.google.com/file/d/1ReJzhXNl3Na8ykA6PgAIQSTxkSNaCfQp/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/34.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-19-agustos.png"
+  },
+  {
+   "mag": 35,
+   "yil": "2010",
+   "donem": "Eylül",
+   "sayi": "20",
+   "pdf": "https://drive.google.com/file/d/1S78ZSH2-N0HXkQwfE7LLGdmCO-19tWUd/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/35.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-20-eylul.png"
+  },
+  {
+   "mag": 36,
+   "yil": "2010",
+   "donem": "Ekim",
+   "sayi": "21",
+   "pdf": "https://drive.google.com/file/d/16H5Jsh7ozKqADVz8yTPYYv85OTonwdcr/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/36.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-21-ekim.png"
+  },
+  {
+   "mag": 37,
+   "yil": "2010",
+   "donem": "Kasım",
+   "sayi": "22",
+   "pdf": "https://drive.google.com/file/d/1WW7Cvm7VALAR-7SUP9-F2bq1VdrNjsqQ/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/37.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-22-kasim.png"
+  },
+  {
+   "mag": 38,
+   "yil": "2010",
+   "donem": "Aralık",
+   "sayi": "23",
+   "pdf": "https://drive.google.com/file/d/1XrKjl92kvgmS8nOF2QrgO5vJFGUPFGYi/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/38.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2010-23-aralik.png"
+  },
+  {
+   "mag": 39,
+   "yil": "2011",
+   "donem": "Ocak",
+   "sayi": "24",
+   "pdf": "https://drive.google.com/file/d/1GRPcQlJUL4Cc_RxAAl5O-tumh1TA4AXm/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/39.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-24-ocak.png"
+  },
+  {
+   "mag": 40,
+   "yil": "2011",
+   "donem": "Şubat",
+   "sayi": "25",
+   "pdf": "https://drive.google.com/file/d/10ED-pybpu5-vd-WKChkMV86sEBMoE7nV/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/40.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-25-subat.png"
+  },
+  {
+   "mag": 41,
+   "yil": "2011",
+   "donem": "Mart",
+   "sayi": "26",
+   "pdf": "https://drive.google.com/file/d/1J0CBTKBZePT4FhO-QmnB0cSPdEZjwNIr/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/41.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-26-mart.png"
+  },
+  {
+   "mag": 42,
+   "yil": "2011",
+   "donem": "Nisan",
+   "sayi": "27",
+   "pdf": "https://drive.google.com/file/d/197vZsIbtbJN22zWlKAyW8GwpMpUviBYA/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/42.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-27-nisan.png"
+  },
+  {
+   "mag": 43,
+   "yil": "2011",
+   "donem": "Mayıs",
+   "sayi": "28",
+   "pdf": "https://drive.google.com/file/d/1sy0k93XYOmWMh7WT_gYWrLUUkWNHSRdN/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/43.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-28-mayis.png"
+  },
+  {
+   "mag": 44,
+   "yil": "2011",
+   "donem": "Haziran",
+   "sayi": "29",
+   "pdf": "https://drive.google.com/file/d/1bLO2aekYkEajRqGOo7UPONid-H-dcWyh/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/44.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-29-haziran.png"
+  },
+  {
+   "mag": 45,
+   "yil": "2011",
+   "donem": "Temmuz",
+   "sayi": "30",
+   "pdf": "https://drive.google.com/file/d/1h2jGh2pziH_-N1OQ_ygR1RKa2s46Th7x/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/45.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-30-temmuz.png"
+  },
+  {
+   "mag": 46,
+   "yil": "2011",
+   "donem": "Ağustos",
+   "sayi": "31",
+   "pdf": "https://drive.google.com/file/d/1Ad6AXwVRRHSqrLWdDLL4XkRa0XPY15OP/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/46.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-31-agustos.png"
+  },
+  {
+   "mag": 47,
+   "yil": "2011",
+   "donem": "Eylül",
+   "sayi": "32",
+   "pdf": "https://drive.google.com/file/d/1rtFF2u5bxqcOUSvzrckzolNvKvMxgQ4R/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/47.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-32-eylul.jpg"
+  },
+  {
+   "mag": 48,
+   "yil": "2011",
+   "donem": "Ekim",
+   "sayi": "33",
+   "pdf": "https://drive.google.com/file/d/1ML0TFxg8sucabiLuLjyqeECZaVTa-YSy/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/48.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-33-ekim.jpg"
+  },
+  {
+   "mag": 49,
+   "yil": "2011",
+   "donem": "Kasım",
+   "sayi": "34",
+   "pdf": "https://drive.google.com/file/d/1GRsDpMX5OFzTxyOsadVr7oN-eQ-PG0Gk/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/49.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-34-kasim.jpg"
+  },
+  {
+   "mag": 50,
+   "yil": "2011",
+   "donem": "Aralık",
+   "sayi": "35",
+   "pdf": "https://drive.google.com/file/d/1BJH-GZu7NgMuZiNgooTe_e6eFJddZV1J/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/50.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2011-35-aralik.jpg"
+  },
+  {
+   "mag": 51,
+   "yil": "2012",
+   "donem": "Ocak",
+   "sayi": "36",
+   "pdf": "https://drive.google.com/file/d/1qurxs64QLxYukpYeALxJAfSYYO4Hh7-2/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/51.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-36-ocak.jpg"
+  },
+  {
+   "mag": 52,
+   "yil": "2012",
+   "donem": "Şubat",
+   "sayi": "37",
+   "pdf": "https://drive.google.com/file/d/1lZFHYfZOZVGPU_DwNQWzVoXw8wRqSo6q/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/52.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-37-subat.jpg"
+  },
+  {
+   "mag": 53,
+   "yil": "2012",
+   "donem": "Mart",
+   "sayi": "38",
+   "pdf": "https://drive.google.com/file/d/1L6KCUIILKn7xQ589SGhCUn-U2Np004kY/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/53.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-38-mart.jpg"
+  },
+  {
+   "mag": 54,
+   "yil": "2012",
+   "donem": "Nisan",
+   "sayi": "39",
+   "pdf": "https://drive.google.com/file/d/1gU-Dj925N_DXsA-r4Nug0ehV6XdfZqmX/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/54.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-39-nisan.jpg"
+  },
+  {
+   "mag": 55,
+   "yil": "2012",
+   "donem": "Mayıs",
+   "sayi": "40",
+   "pdf": "https://drive.google.com/file/d/1Gq6wSy_1uDk8FuzQ-b3TWCttW7zMIj9j/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/55.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-40-mayis.jpg"
+  },
+  {
+   "mag": 56,
+   "yil": "2012",
+   "donem": "Haziran",
+   "sayi": "41",
+   "pdf": "https://drive.google.com/file/d/1RN_KBExuXqNhVVU_6Ij3oiAtlGd8Sfcc/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/56.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-41-haziran.png"
+  },
+  {
+   "mag": 57,
+   "yil": "2012",
+   "donem": "Temmuz",
+   "sayi": "42",
+   "pdf": "https://drive.google.com/file/d/1wqo3mbuWzbzqGXQ56B13KOpGiGgThL8m/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/57.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-42-temmuz.jpg"
+  },
+  {
+   "mag": 58,
+   "yil": "2012",
+   "donem": "Ağustos",
+   "sayi": "43",
+   "pdf": "https://drive.google.com/file/d/1io4cW10yKbaIJXUWh7xNjjCF79O4IWDP/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/58.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-43-agustos.jpg"
+  },
+  {
+   "mag": 59,
+   "yil": "2012",
+   "donem": "Eylül",
+   "sayi": "44",
+   "pdf": "https://drive.google.com/file/d/18fdKQuXBYWhtsOd9EaRSkpAdK_zkxuB5/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/59.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-44-eylul.jpg"
+  },
+  {
+   "mag": 60,
+   "yil": "2012",
+   "donem": "Ekim",
+   "sayi": "45",
+   "pdf": "https://drive.google.com/file/d/1OqoHJYjedz5OwK5Aw-XDjrQLU2cdGp_I/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/60.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-45-ekim.jpg"
+  },
+  {
+   "mag": 61,
+   "yil": "2012",
+   "donem": "Kasım",
+   "sayi": "46",
+   "pdf": "https://drive.google.com/file/d/1n8Ua6WqH6rXkC-H59lbK1s7voazh0crZ/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/61.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-46-kasim.jpg"
+  },
+  {
+   "mag": 62,
+   "yil": "2012",
+   "donem": "Aralık",
+   "sayi": "47",
+   "pdf": "https://drive.google.com/file/d/1bqR2OIrs5Dx7ADNa_KQegFhI-23tF8AA/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/62.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2012-47-aralik.jpg"
+  },
+  {
+   "mag": 63,
+   "yil": "2013",
+   "donem": "Ocak",
+   "sayi": "48",
+   "pdf": "https://drive.google.com/file/d/143E1ysyPDSOREcHX0399UARzUbxCjBx9/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/63.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-48-ocak.jpg"
+  },
+  {
+   "mag": 64,
+   "yil": "2013",
+   "donem": "Şubat",
+   "sayi": "49",
+   "pdf": "https://drive.google.com/file/d/1GZTuFYcHj1nehx3ioJjh_FojzYRxAhr9/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/64.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-49-subat.jpg"
+  },
+  {
+   "mag": 65,
+   "yil": "2013",
+   "donem": "Mart",
+   "sayi": "50",
+   "pdf": "https://drive.google.com/file/d/1H3TSEVkkIq2iVNuyuo9LS6r8fZZsuw79/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/65.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-50-mart.jpg"
+  },
+  {
+   "mag": 66,
+   "yil": "2013",
+   "donem": "Nisan",
+   "sayi": "51",
+   "pdf": "https://drive.google.com/file/d/1GmqJ0hzXkFsMDRhW3O3zftMsO-QeKWeA/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/66.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-51-nisan.jpg"
+  },
+  {
+   "mag": 67,
+   "yil": "2013",
+   "donem": "Tuğrul Kutucu Anısına",
+   "sayi": "52",
+   "pdf": "https://drive.google.com/file/d/1xkLvOP5UQMNqI1v5YkRkHalcJeZmRJcG/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/67.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-52-ozel.jpg"
+  },
+  {
+   "mag": 68,
+   "yil": "2013",
+   "donem": "Mayıs",
+   "sayi": "53",
+   "pdf": "https://drive.google.com/file/d/1yd7z6ONIYefbG_FwCpcR_1ESi80Vk_3w/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/68.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-53-mayis.png"
+  },
+  {
+   "mag": 69,
+   "yil": "2013",
+   "donem": "Haziran",
+   "sayi": "54",
+   "pdf": "https://drive.google.com/file/d/1OlemRr-xY2OJQQN3PjmAcoHs-nUZ8zoI/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/69.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-54-haziran.jpg"
+  },
+  {
+   "mag": 70,
+   "yil": "2013",
+   "donem": "Temmuz",
+   "sayi": "55",
+   "pdf": "https://drive.google.com/file/d/1OOMQYa5ltdwKN_ekyrT3SoI1BgRzPPR4/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/70.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-55-temmuz.jpg"
+  },
+  {
+   "mag": 71,
+   "yil": "2013",
+   "donem": "Ağustos",
+   "sayi": "56",
+   "pdf": "https://drive.google.com/file/d/1WdvAP42800btfSIVVFXrXkQKgBFNJaQs/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/71.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-56-agustos.jpg"
+  },
+  {
+   "mag": 72,
+   "yil": "2013",
+   "donem": "Eylül",
+   "sayi": "57",
+   "pdf": "https://drive.google.com/file/d/1Q_1FLksh-PtcqWMHeVaFaX20qPD2xYyt/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/72.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-57-eylul.jpg"
+  },
+  {
+   "mag": 73,
+   "yil": "2013",
+   "donem": "Ekim",
+   "sayi": "58",
+   "pdf": "https://drive.google.com/file/d/13SlVv-uRg4uLiwlrX0nxWbx48O3MjkU5/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/73.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-58-ekim.jpg"
+  },
+  {
+   "mag": 74,
+   "yil": "2013",
+   "donem": "Kasım",
+   "sayi": "59",
+   "pdf": "https://drive.google.com/file/d/1ELdHhQlmGDmMENLCFox2KAVPmI29_rIS/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/74.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-59-kasim.jpg"
+  },
+  {
+   "mag": 75,
+   "yil": "2013",
+   "donem": "Aralık",
+   "sayi": "60",
+   "pdf": "https://drive.google.com/file/d/1DBLMYJwhscXk0YR0ZItz0bDB0uUrUgi-/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/75.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2013-60-aralik.jpg"
+  },
+  {
+   "mag": 76,
+   "yil": "2014",
+   "donem": "Ocak",
+   "sayi": "61",
+   "pdf": "https://drive.google.com/file/d/1OOtN8rgRLza9y1pa-_iT1K0hLtoMtfyZ/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/76.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-61-ocak.jpg"
+  },
+  {
+   "mag": 77,
+   "yil": "2014",
+   "donem": "Şubat",
+   "sayi": "62",
+   "pdf": "https://drive.google.com/file/d/1rBbt0Vi6fPEdswm71atIMUneuObJiRDR/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/77.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-62-subat.png"
+  },
+  {
+   "mag": 78,
+   "yil": "2014",
+   "donem": "Mart",
+   "sayi": "63",
+   "pdf": "https://drive.google.com/file/d/1458-4vcHzrv73beG3X7F2vtK89eoBjs_/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/78.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-63-mart.jpg"
+  },
+  {
+   "mag": 79,
+   "yil": "2014",
+   "donem": "Nisan",
+   "sayi": "64",
+   "pdf": "https://drive.google.com/file/d/1oJSWiM2IAhBsGU-dqGqx-HqIMF6oXa4m/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/79.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-64-nisan.jpg"
+  },
+  {
+   "mag": 80,
+   "yil": "2014",
+   "donem": "Mayıs",
+   "sayi": "65",
+   "pdf": "https://drive.google.com/file/d/1EZ_SJp9q8Edwm9njYdTj8ISP_0Czm-pv/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/80.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-65-mayis.jpg"
+  },
+  {
+   "mag": 81,
+   "yil": "2014",
+   "donem": "Haziran",
+   "sayi": "66",
+   "pdf": "https://drive.google.com/file/d/1QeuFPOsfX6WglLvlvHAyzh11zCIqSAvH/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/81.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-66-haziran.jpg"
+  },
+  {
+   "mag": 82,
+   "yil": "2014",
+   "donem": "Temmuz",
+   "sayi": "67",
+   "pdf": "https://drive.google.com/file/d/1KDpeRDpDOxPJD_CcPwXl8fpZO1ktMNlX/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/82.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-67-temmuz.png"
+  },
+  {
+   "mag": 83,
+   "yil": "2014",
+   "donem": "Ağustos",
+   "sayi": "68",
+   "pdf": "https://drive.google.com/file/d/1W2DwlrfyVgHVujoIWjEK7X_tmSP_-zy0/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/83.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-68-agustos.jpg"
+  },
+  {
+   "mag": 84,
+   "yil": "2014",
+   "donem": "Eylül",
+   "sayi": "69",
+   "pdf": "https://drive.google.com/file/d/1AJU1nNggMsGoozFgk3re3XEhZTmL0UGJ/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/84.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-69-eylul.jpg"
+  },
+  {
+   "mag": 85,
+   "yil": "2014",
+   "donem": "Ekim",
+   "sayi": "70",
+   "pdf": "https://drive.google.com/file/d/1azy08_-m98K3YrMuubOlXuSztHRuviel/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/85.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-70-ekim.jpg"
+  },
+  {
+   "mag": 86,
+   "yil": "2014",
+   "donem": "Kasım",
+   "sayi": "71",
+   "pdf": "https://drive.google.com/file/d/1hTzjSev5j6EP-SVOOJOMpuJuAz79a71i/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/86.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-71-kasim.jpg"
+  },
+  {
+   "mag": 87,
+   "yil": "2014",
+   "donem": "Aralık",
+   "sayi": "72",
+   "pdf": "https://drive.google.com/file/d/1FRFVI9Cac_eed4wAsS-UsrGUPPGsvFpQ/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/87.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2014-72-aralik.jpg"
+  },
+  {
+   "mag": 88,
+   "yil": "2015",
+   "donem": "Ocak",
+   "sayi": "73",
+   "pdf": "https://drive.google.com/file/d/1xBvCXLydpRoYZVHqT6_f70nUk9nTBHLh/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/88.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-73-ocak.jpg"
+  },
+  {
+   "mag": 89,
+   "yil": "2015",
+   "donem": "Şubat",
+   "sayi": "74",
+   "pdf": "https://drive.google.com/file/d/15kPE1H3YzXN0cWFWGktXNb6rTvBiWqbU/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/89.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-74-subat.jpg"
+  },
+  {
+   "mag": 90,
+   "yil": "2015",
+   "donem": "Mart",
+   "sayi": "75",
+   "pdf": "https://drive.google.com/file/d/1wUjfuLcAu7gBUW6_uedmMOJD7-YqO6OJ/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/90.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-75-mart.jpg"
+  },
+  {
+   "mag": 91,
+   "yil": "2015",
+   "donem": "Nisan",
+   "sayi": "76",
+   "pdf": "https://drive.google.com/file/d/1t2EkPMQiTtCapZiUITR3la1goXZhTrHM/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/91.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-76-nisan.jpg"
+  },
+  {
+   "mag": 92,
+   "yil": "2015",
+   "donem": "Mayıs",
+   "sayi": "77",
+   "pdf": "https://drive.google.com/file/d/1gm6lZs3kLi0ja8ANUOizDRm9ccpeN9R8/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/92.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-77-mayis.png"
+  },
+  {
+   "mag": 93,
+   "yil": "2015",
+   "donem": "Haziran",
+   "sayi": "78",
+   "pdf": "https://drive.google.com/file/d/1jqfPVhFjRBKGEoD1O7meNiCNSapKLo_K/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/93.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-78-haziran.jpg"
+  },
+  {
+   "mag": 94,
+   "yil": "2015",
+   "donem": "Temmuz",
+   "sayi": "79",
+   "pdf": "https://drive.google.com/file/d/1dAc8CS4g044Z5aVEuBSdH4tpJN5H4kra/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/94.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-79-temmuz.jpg"
+  },
+  {
+   "mag": 95,
+   "yil": "2015",
+   "donem": "Ağustos",
+   "sayi": "80",
+   "pdf": "https://drive.google.com/file/d/11BqCwMwQ1vUg8ZSnbeMrVhjn7sHWJgB2/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/95.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-80-agustos.jpg"
+  },
+  {
+   "mag": 96,
+   "yil": "2015",
+   "donem": "Eylül",
+   "sayi": "81",
+   "pdf": "https://drive.google.com/file/d/11uVPgx0VC2pFMNb1GfJQae4DPx-H9eeI/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/96.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-81-eylul.jpg"
+  },
+  {
+   "mag": 97,
+   "yil": "2015",
+   "donem": "Ekim",
+   "sayi": "82",
+   "pdf": "https://drive.google.com/file/d/1L5XDSq18EFT8pJanJURZY_MFkdYgh3e0/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/97.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-82-ekim.jpg"
+  },
+  {
+   "mag": 98,
+   "yil": "2015",
+   "donem": "Kasım",
+   "sayi": "83",
+   "pdf": "https://drive.google.com/file/d/15CRvKZrgdmiXqEyGOMqgKpxPcZBGRO-a/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/98.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-83-kasim.jpg"
+  },
+  {
+   "mag": 99,
+   "yil": "2015",
+   "donem": "Aralık",
+   "sayi": "84",
+   "pdf": "https://drive.google.com/file/d/1MKTAuK7TTQy52XkdSM8nqKHNbjPBvXtn/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/99.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2015-84-aralik.jpg"
+  },
+  {
+   "mag": 100,
+   "yil": "2016",
+   "donem": "Ocak",
+   "sayi": "85",
+   "pdf": "https://drive.google.com/file/d/1DuD5_lU9a2UF9AIsZlc9Z-_dFHvNLCwh/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/100.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-85-ocak.jpg"
+  },
+  {
+   "mag": 101,
+   "yil": "2016",
+   "donem": "Şubat",
+   "sayi": "86",
+   "pdf": "https://drive.google.com/file/d/1Rhmq24hKKFpu_Y_W4s9ACHZc18gANKoh/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/101.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-86-subat.jpg"
+  },
+  {
+   "mag": 102,
+   "yil": "2016",
+   "donem": "Mart",
+   "sayi": "87",
+   "pdf": "https://drive.google.com/file/d/1fwiIGj1jhuHpD7vkAliz5fbXctNONUUG/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/102.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-87-mart.jpg"
+  },
+  {
+   "mag": 103,
+   "yil": "2016",
+   "donem": "Nisan",
+   "sayi": "100",
+   "pdf": "https://drive.google.com/file/d/1mfSK-X5grZ_4YHZzP-ZNrzNa8CmeEMSs/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/103.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-100-nisan.png"
+  },
+  {
+   "mag": 104,
+   "yil": "2016",
+   "donem": "Mayıs",
+   "sayi": "101",
+   "pdf": "https://drive.google.com/file/d/1L5xOVLD0dWL646patp8gqjmooEj_QZa9/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/104.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-101-mayis.jpg"
+  },
+  {
+   "mag": 105,
+   "yil": "2016",
+   "donem": "Haziran",
+   "sayi": "102",
+   "pdf": "https://drive.google.com/file/d/1UbSmzcAh-4-BlUrHscJAithDV4iVmXZb/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/105.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-102-haziran.jpg"
+  },
+  {
+   "mag": 106,
+   "yil": "2016",
+   "donem": "Temmuz - Ağustos",
+   "sayi": "103-104",
+   "pdf": "https://drive.google.com/file/d/1f0SOqd6GHxYZPV5Fna4cYmGN1iIqXEVb/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/106.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-103-104-temmuz-agustos.jpg"
+  },
+  {
+   "mag": 107,
+   "yil": "2016",
+   "donem": "Eylül - Ekim",
+   "sayi": "105-106",
+   "pdf": "https://drive.google.com/file/d/1vcEXPVo68BZuqmSzxJ2GvblB2MpddWQb/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/107.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-105-106-eylul-ekim.png"
+  },
+  {
+   "mag": 108,
+   "yil": "2016",
+   "donem": "Kasım - Aralık",
+   "sayi": "107-108",
+   "pdf": "https://drive.google.com/file/d/1tDSfE6IR6u73wnMuYfyt0JfO_UfRRs5T/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/108.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2016-107-108-kasim-aralik.png"
+  },
+  {
+   "mag": 109,
+   "yil": "2017",
+   "donem": "Ocak - Şubat",
+   "sayi": "109-110",
+   "pdf": "https://drive.google.com/file/d/17HwBuGfizwKS612uSBFbfwaNh0f-HZN4/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/109.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-109-110-ocak-subat.png"
+  },
+  {
+   "mag": 110,
+   "yil": "2017",
+   "donem": "Mart - Nisan",
+   "sayi": "111-112",
+   "pdf": "https://drive.google.com/file/d/1ddw-5HOR34jYapcwFL-6_cVAmMD3GxLC/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/110.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-111-112-mart-nisan.png"
+  },
+  {
+   "mag": 111,
+   "yil": "2017",
+   "donem": "Mayıs - Haziran",
+   "sayi": "113-114",
+   "pdf": "https://drive.google.com/file/d/14-tg85h07plcFy-GRkvHTF-SgkGOyWiM/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/111.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-113-114-mayis-haziran.png"
+  },
+  {
+   "mag": 112,
+   "yil": "2017",
+   "donem": "Temmuz - Ağustos",
+   "sayi": "115-116",
+   "pdf": "https://drive.google.com/file/d/1MNjj-DI2mFBbeL09VAsu9RGbnhUSX1Kz/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/112.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-115-116-temmuz-agustos.png"
+  },
+  {
+   "mag": 113,
+   "yil": "2017",
+   "donem": "Eylül - Ekim",
+   "sayi": "117-118",
+   "pdf": "https://drive.google.com/file/d/1XBbgSsKOKBFugsgUlOSqmI2yi7spy8RE/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/113.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-117-118-eylul-ekim.png"
+  },
+  {
+   "mag": 114,
+   "yil": "2017",
+   "donem": "Kasım - Aralık",
+   "sayi": "119-120",
+   "pdf": "https://drive.google.com/file/d/1aJdXwXcy1hP9s_ADO7N37HEuAfXLFFFe/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/114.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2017-119-120-kasim-aralik.png"
+  },
+  {
+   "mag": 115,
+   "yil": "2018",
+   "donem": "Ocak - Şubat",
+   "sayi": "121-122",
+   "pdf": "https://drive.google.com/file/d/1-h9JPwlmrIzMCxu5-QbZe6cYFcvY2Fxj/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/115.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-121-122-ocak-subat.png"
+  },
+  {
+   "mag": 116,
+   "yil": "2018",
+   "donem": "Mart - Nisan",
+   "sayi": "123-124",
+   "pdf": "https://drive.google.com/file/d/181pm_8kzHmO6rRnknSrWFVZTkA6wKpmm/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/116.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-123-124-mart-nisan.png"
+  },
+  {
+   "mag": 117,
+   "yil": "2018",
+   "donem": "Dr. Ali Alkış Özel Sayı",
+   "sayi": "",
+   "pdf": "https://drive.google.com/file/d/1i21K-fir4UMj_okkD4bXB3JX9ss4nTZ1/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/117.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-ozel-dr-ali-alkis.png"
+  },
+  {
+   "mag": 118,
+   "yil": "2018",
+   "donem": "Mustafa Veli Özel Sayı",
+   "sayi": "",
+   "pdf": "https://drive.google.com/file/d/166li5Nv3VNnzvZxPV8HwC6c9VuVMhCrb/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/118.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-ozel-mustafa-veli.png"
+  },
+  {
+   "mag": 119,
+   "yil": "2018",
+   "donem": "Mayıs - Haziran",
+   "sayi": "125-126",
+   "pdf": "https://drive.google.com/file/d/14dCofZiHgrBPmPr6t5gUg2_BFZWsE9GQ/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/119.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-125-126-mayis-haziran.jpg"
+  },
+  {
+   "mag": 120,
+   "yil": "2018",
+   "donem": "Temmuz - Ağustos - Eylül",
+   "sayi": "127-128-129",
+   "pdf": "https://drive.google.com/file/d/1FxGlki71yLwM2-qRrZZ5_-gv-GQ6Jgg3/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/120.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-127-128-129-temmuz-agustos-eylul.png"
+  },
+  {
+   "mag": 121,
+   "yil": "2018",
+   "donem": "Ekim - Kasım - Aralık",
+   "sayi": "130-131-132",
+   "pdf": "https://drive.google.com/file/d/1g5w0tobeGj-ZQwkhYCR3rgOR1mfR0EQp/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/121.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2018-130-131-132-ekim-kasim-aralik.png"
+  },
+  {
+   "mag": 122,
+   "yil": "2019",
+   "donem": "Ocak - Şubat - Mart",
+   "sayi": "133-134-135",
+   "pdf": "https://drive.google.com/file/d/1AYVFxHmiuQ7G2VIPql2sfbhL1BuIheD3/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/122.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-133-134-135-ocak-subat-mart.png"
+  },
+  {
+   "mag": 123,
+   "yil": "2019",
+   "donem": "Nisan - Mayıs - Haziran",
+   "sayi": "136-137-138",
+   "pdf": "https://drive.google.com/file/d/10qtP0NRTby3LWjpbRb410axtdgqyx0Rk/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/123.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-136-137-138-nisan-mayis-haziran.jpg"
+  },
+  {
+   "mag": 124,
+   "yil": "2019",
+   "donem": "Temmuz - Ağustos - Eylül",
+   "sayi": "139-140-141",
+   "pdf": "https://drive.google.com/file/d/1wsle4soMCr__fogo_4mnszWnXVBY6wJw/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/124.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-139-140-141-temmuz-agustos-eylul.jpg"
+  },
+  {
+   "mag": 125,
+   "yil": "2019",
+   "donem": "Ekim - Kasım - Aralık",
+   "sayi": "142-143-144",
+   "pdf": "https://drive.google.com/file/d/1qZmfAgeIOiaSUm6aAlJYp5pr7QAJg4di/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/125.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2019-142-143-144-ekim-kasim-aralik.jpg"
+  },
+  {
+   "mag": 126,
+   "yil": "2020",
+   "donem": "Ocak - Şubat - Mart",
+   "sayi": "145-146-147",
+   "pdf": "https://drive.google.com/file/d/1KJhbeO4i53PjUiUKpYVx3FreNDx02uYQ/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/126.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-145-146-147-ocak-subat-mart.jpg"
+  },
+  {
+   "mag": 127,
+   "yil": "2009",
+   "donem": "Ocak",
+   "sayi": "1",
+   "pdf": "https://drive.google.com/file/d/1dBHPqyU2yMFJV11OIx3qQzwJPmIpliUg/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/127.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-1-ocak.jpg"
+  },
+  {
+   "mag": 128,
+   "yil": "2009",
+   "donem": "Şubat",
+   "sayi": "2",
+   "pdf": "https://drive.google.com/file/d/1b5xwTIOPY1s5TM0q_8k2vO7PmteGbI9V/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/128.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-2-subat.jpg"
+  },
+  {
+   "mag": 129,
+   "yil": "2009",
+   "donem": "Mart",
+   "sayi": "3",
+   "pdf": "https://drive.google.com/file/d/1A3S6v3kwFjQUDd-3U2NN6LDz0ttby3cT/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/129.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-3-mart.jpg"
+  },
+  {
+   "mag": 130,
+   "yil": "2009",
+   "donem": "Nisan",
+   "sayi": "4",
+   "pdf": "https://drive.google.com/file/d/17GcoJJKgHiKFm4fg0ALAed8nR17cV9Sr/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/130.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-4-nisan.jpg"
+  },
+  {
+   "mag": 131,
+   "yil": "2009",
+   "donem": "Mayıs - Haziran",
+   "sayi": "5",
+   "pdf": "https://drive.google.com/file/d/17ylMAWS33oJwRDt7GR1038WlIgDRo_z9/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/131.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-5-mayis-haziran.jpg"
+  },
+  {
+   "mag": 132,
+   "yil": "2009",
+   "donem": "Aralık",
+   "sayi": "11",
+   "pdf": "https://drive.google.com/file/d/1TTDBcuoI0DZy-LzC0R14zGXuIdxlYnVc/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/132.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2009-11-aralik.jpg"
+  },
+  {
+   "mag": 133,
+   "yil": "2020",
+   "donem": "Nisan - Mayıs - Haziran",
+   "sayi": "148-149-150",
+   "pdf": "https://drive.google.com/file/d/1cy4CjzOjOwiyU3v_rmd-hjrMLmUA1Jh1/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/133.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-148-149-150-nisan-mayis-haziran.jpg"
+  },
+  {
+   "mag": 134,
+   "yil": "2020",
+   "donem": "Temmuz - Ağustos - Eylül",
+   "sayi": "151-152-153",
+   "pdf": "https://drive.google.com/file/d/1mAEom6ZuWq2kU1cG32sWmV1-LAnWcIpT/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/134.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-151-152-153-temmuz-agustos-eylul.jpg"
+  },
+  {
+   "mag": 135,
+   "yil": "2020",
+   "donem": "Ekim - Kasım - Aralık",
+   "sayi": "154-155-156",
+   "pdf": "https://drive.google.com/file/d/1Z6wldPKz-DDx_VcWY1Z59CkXSfxBj7p_/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/135.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2020-154-155-156-ekim-kasim-aralik.jpg"
+  },
+  {
+   "mag": 136,
+   "yil": "2021",
+   "donem": "Ocak - Şubat - Mart",
+   "sayi": "157-158-159",
+   "pdf": "https://drive.google.com/file/d/1joKFzIfiebpFUUyO_cuYlOGWKEVOuRCu/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/136.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-157-158-159-ocak-subat-mart.jpg"
+  },
+  {
+   "mag": 137,
+   "yil": "2021",
+   "donem": "Nisan - Mayıs - Haziran",
+   "sayi": "160-161-162",
+   "pdf": "https://drive.google.com/file/d/1S3lyC7UbU93GsOzNoUskJ-EiQMD-xKyO/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/137.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-160-161-162-nisan-mayis-haziran.jpg"
+  },
+  {
+   "mag": 138,
+   "yil": "2021",
+   "donem": "Temmuz - Ağustos - Eylül",
+   "sayi": "163-164-165",
+   "pdf": "https://drive.google.com/file/d/1-5LpqsVU7Y8Wz7o75KpOYS-aqzkspzPH/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/138.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-163-164-165-temmuz-agustos-eylul.jpg"
+  },
+  {
+   "mag": 139,
+   "yil": "2021",
+   "donem": "Ekim - Kasım - Aralık",
+   "sayi": "166-167-168",
+   "pdf": "https://drive.google.com/file/d/1T8W3J_Yem02rvDRpjc53-b-NLJofOP5b/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/139.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2021-166-167-168-ekim-kasim-aralik.jpg"
+  },
+  {
+   "mag": 141,
+   "yil": "2022",
+   "donem": "Ocak - Şubat - Mart",
+   "sayi": "169-170-171",
+   "pdf": "https://drive.google.com/file/d/1KDm4UYC_876nlcveweMLZ_RraIqTVN1-/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/141.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-169-170-171-ocak-subat-mart.jpg"
+  },
+  {
+   "mag": 142,
+   "yil": "2022",
+   "donem": "Nisan - Mayıs - Haziran",
+   "sayi": "172-173-174",
+   "pdf": "https://drive.google.com/file/d/1LE6YVyydB7OFAsqDjiws879fHhY4iuiU/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/142.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-172-173-174-nisan-mayis-haziran.jpg"
+  },
+  {
+   "mag": 143,
+   "yil": "2022",
+   "donem": "Temmuz - Ağustos - Eylül",
+   "sayi": "175-176-177",
+   "pdf": "https://drive.google.com/file/d/1NuQmX-aGjvvt4R6EzFXbcrK7e3rMRNo-/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/143.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-175-176-177-temmuz-agustos-eylul.jpg"
+  },
+  {
+   "mag": 144,
+   "yil": "2022",
+   "donem": "Ekim - Kasım - Aralık",
+   "sayi": "178-179-180",
+   "pdf": "https://drive.google.com/file/d/18gGXAv_FZt27Lzi7DYce4a9x1fxb-Ymf/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/144.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2022-178-179-180-ekim-kasim-aralik.jpg"
+  },
+  {
+   "mag": 145,
+   "yil": "2023",
+   "donem": "Ocak - Şubat - Mart",
+   "sayi": "181-182-183",
+   "pdf": "https://drive.google.com/file/d/1B9L_E5O2-5oxjN0BlHK664ntRWkX06eD/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/145.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2023-181-182-183-ocak-subat-mart.jpg"
+  },
+  {
+   "mag": 146,
+   "yil": "2023",
+   "donem": "Nisan - Mayıs - Haziran",
+   "sayi": "184-185-186",
+   "pdf": "https://drive.google.com/file/d/1T5MVihiXabbWr3SQcaqtlkffAVvHo2aX/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/146.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2023-184-185-186-nisan-mayis-haziran.jpg"
+  },
+  {
+   "mag": 147,
+   "yil": "2024",
+   "donem": "Mustafa Dinçoğlu Özel Sayısı",
+   "sayi": "",
+   "pdf": "https://drive.google.com/file/d/1fE1Oljqs_Ee1mDH1UMev6TjUbAUqnjir/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/147.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/mustafa_dincoglu.jpg"
+  },
+  {
+   "mag": 148,
+   "yil": "2024",
+   "donem": "Nisan - Mayıs - Haziran",
+   "sayi": "187-188-189",
+   "pdf": "https://drive.google.com/file/d/1JhfpxdfUHthhRKdfr0ZPsxCb9qbcmqla/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/148.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-187-188-189-nisan-mayis-haziran.jpg"
+  },
+  {
+   "mag": 149,
+   "yil": "2024",
+   "donem": "Temmuz - Ağustos - Eylül",
+   "sayi": "190-191-192",
+   "pdf": "https://drive.google.com/file/d/1Cpb6dZkFmZACRvA3ETYGJ9WYrmgYEeRc/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/149.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-190-191-192-temmuz-agustos-eylul.jpg"
+  },
+  {
+   "mag": 151,
+   "yil": "2024",
+   "donem": "Ekim - Kasım - Aralık",
+   "sayi": "193-194-195",
+   "pdf": "https://drive.google.com/file/d/1zCFipTJBEVfawe4GpTTU3IHHXKIQGysk/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/151.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2024-193-194-195-ekim-kasim-aralik.jpg"
+  },
+  {
+   "mag": 152,
+   "yil": "2025",
+   "donem": "Ali Ata Şakrak Özel Sayısı",
+   "sayi": "",
+   "pdf": "https://drive.google.com/file/d/1OjXaIOT-LGcuzGP6E90v2wItGVTT3vYf/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/152.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2025-ozel-ali-ata-sakrak.jpg"
+  },
+  {
+   "mag": 155,
+   "yil": "2025",
+   "donem": "Ocak - Şubat - Mart",
+   "sayi": "197-198-199",
+   "pdf": "https://drive.google.com/file/d/15COVuGIWAVMi0nPSGIlmOqPr6emV8ry8/view?usp=sharing",
+   "yumpu": "",
+   "kapak": "kapaklar/155.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2025-197-198-199-ocak-subat-mart.jpg"
+  },
+  {
+   "mag": 156,
+   "yil": "2026",
+   "donem": "Ocak - Şubat - Mart",
+   "sayi": "200",
+   "pdf": "",
+   "yumpu": "JW4hXbYOpr7LkvIM",
+   "kapak": "kapaklar/156.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-200-ocak-subat-mart.jpg"
+  },
+  {
+   "mag": 157,
+   "yil": "2026",
+   "donem": "Nisan - Mayıs - Haziran",
+   "sayi": "201-202-203",
+   "pdf": "",
+   "yumpu": "fCJThOX7D98najHr",
+   "kapak": "kapaklar/157.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-201-202-203-nisan-mayis-haziran.jpg"
+  },
+  {
+   "mag": 158,
+   "yil": "2026",
+   "donem": "Temmuz - Ağustos - Eylül",
+   "sayi": "204-205-206",
+   "pdf": "",
+   "yumpu": "TMozvplSO09dGrJw",
+   "kapak": "kapaklar/158.jpg",
+   "kapak_kaynak": "https://kuyeta.org/wp-content/uploads/kuyeta-2026-204-205-206-temmuz-agustos-eylul.jpg"
+  }
+ ]
+}

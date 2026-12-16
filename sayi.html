@@ -7,20 +7,20 @@
 <title>Sayı okuma · Kuyeta org test sayfası</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css">
-<link rel="stylesheet" href="tema.css">
-<script src="zaman.js"></script>
-<script src="site.js" defer></script>
+<link rel="stylesheet" href="site.css?v=20261217a">
+<link rel="stylesheet" href="tema.css?v=20261217a">
+<script src="zaman.js?v=20261217a"></script>
+<script src="site.js?v=20261217a" defer></script>
 </head>
 <body>
 <div class="test-bandi">Test sayfasıdır · içerikler örnektir</div>
-<div style="width: 100%; background: var(--zemin); color: var(--metin); font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 17px; line-height: 1.5">
+<div style="width: 100%; background: var(--zemin); color: var(--metin); font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 16px; line-height: 1.5">
 
 <header style="border-bottom: 1px solid var(--cizgi); background: var(--yuzey)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="index.html" style="display: flex; flex-direction: column; text-decoration: none; color: var(--metin)">
 <span style="font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; font-weight: 500; letter-spacing: 0.04em">KUYETA</span>
-<span style="font-size: 13px; color: var(--soluk)">Kuşadası Yerel Tarih Araştırmaları Grubu</span>
+<span style="font-size: 14px; color: var(--soluk)">Kuşadası Yerel Tarih Araştırmaları Grubu</span>
 </a>
 <button type="button" class="menu-btn" aria-controls="ana-menu" aria-expanded="false"><span aria-hidden="true"></span>Menü</button>
 <nav id="ana-menu" aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-weight: 500; font-size: 16px">
@@ -34,9 +34,9 @@
 </header>
 
 <main style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 64px; display: flex; flex-direction: column; gap: 24px">
-<a href="arsiv.html#ilk-sayilar" style="font-weight: 500">← İlk sayılar (dergi arşivi)</a>
+<a id="geri" href="arsiv.html#ilk-sayilar" style="font-weight: 500">← İlk sayılar (dergi arşivi)</a>
 <div id="baslik" style="display: flex; flex-direction: column; gap: 6px">
-<h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 44px; line-height: 1.1">Sayı yükleniyor…</h1>
+<h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; line-height: 1.1">Sayı yükleniyor…</h1>
 </div>
 <div id="icindekiler"></div>
 <div id="sayfa-nav" class="sayfa-nav"></div>
@@ -44,6 +44,7 @@
 <p class="ocr-not">Metinler basılı dergilerin fotoğraflarından çıkarılmıştır. Fotoğraftan okunarak düzeltilen sayfalar işaretlidir, diğerleri otomatik OCR'dır ve sırayla düzeltilmektedir. Okunamayan yerler [okunamadı] olarak gösterilir.</p>
 </main>
 </div>
-<script src="ilk-sayilar.js"></script>
+<script src="sayi-ozet.js?v=20261217a"></script>
+<script src="ilk-sayilar.js?v=20261217a"></script>
 </body>
 </html>

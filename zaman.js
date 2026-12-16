@@ -141,7 +141,7 @@
     var serit = document.createElement('div');
     serit.className = 'zaman-serit';
     serit.innerHTML = '<div class="ic"><span class="tarih"></span><span class="saat" aria-label="Kuşadası saati"></span>' +
-      '<a class="ay" href="' + KOK + 'index.html#ay-takvimi"></a><span class="gunes"></span><span class="bosluk"></span>' +
+      '<a class="ay" href="' + KOK + 'index.html#ay-takvimi"></a><span class="gunes"></span><span class="bosluk"><span class="hava" aria-live="off"></span></span>' +
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');
     if (bant) bant.insertAdjacentElement('afterend', serit); else document.body.insertBefore(serit, document.body.firstChild);
@@ -181,8 +181,51 @@
     tik();
     setInterval(tik, 1000);
 
+    hava(serit.querySelector('.hava'));
     var kutu = document.getElementById('ay-takvimi');
     if (kutu) takvim(kutu);
+  }
+
+  // ---- Kuşadası hava durumu (Open-Meteo, anahtarsız; 15 dakikada bir) ----
+  var HAVA_KOD = { 0: 'Açık', 1: 'Az bulutlu', 2: 'Parçalı bulutlu', 3: 'Kapalı', 45: 'Sisli', 48: 'Kırağılı sis',
+    51: 'Hafif çisenti', 53: 'Çisenti', 55: 'Yoğun çisenti', 56: 'Donan çisenti', 57: 'Donan çisenti',
+    61: 'Hafif yağmur', 63: 'Yağmurlu', 65: 'Kuvvetli yağmur', 66: 'Donan yağmur', 67: 'Donan yağmur',
+    71: 'Hafif kar', 73: 'Karlı', 75: 'Yoğun kar', 77: 'Kar taneli', 80: 'Sağanak', 81: 'Sağanak', 82: 'Kuvvetli sağanak',
+    85: 'Kar sağanağı', 86: 'Kar sağanağı', 95: 'Gök gürültülü', 96: 'Dolulu fırtına', 99: 'Dolulu fırtına' };
+  var YONLER = ['K', 'KD', 'D', 'GD', 'G', 'GB', 'B', 'KB'];
+  function havaIkon(kod, gunduz) {
+    var g = 'stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"';
+    var bulut = '<path ' + g + ' d="M7 18h10a4 4 0 0 0 .4-8A6 6 0 0 0 6 11.5 3.3 3.3 0 0 0 7 18z"/>';
+    var gok = gunduz ? '<circle cx="12" cy="12" r="4.5" ' + g + '/><path ' + g + ' d="M12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.4 1.4M17 17l1.4 1.4M5.6 18.4L7 17M17 7l1.4-1.4"/>'
+      : '<path ' + g + ' d="M19 14.5A7.5 7.5 0 0 1 9.5 5 7.5 7.5 0 1 0 19 14.5z"/>';
+    var ic;
+    if (kod <= 1) ic = gok;
+    else if (kod <= 3) ic = bulut;
+    else if (kod <= 48) ic = '<path ' + g + ' d="M4 9h16M3 13h18M5 17h14"/>';
+    else if (kod >= 71 && kod <= 77 || kod === 85 || kod === 86) ic = bulut.replace('18h10', '15h10') + '<path ' + g + ' d="M9 20h.01M12 21h.01M15 20h.01"/>';
+    else if (kod >= 95) ic = bulut.replace('18h10', '15h10') + '<path ' + g + ' d="M12 15l-2 4h3l-2 4"/>';
+    else ic = bulut.replace('18h10', '15h10') + '<path ' + g + ' d="M9 18l-1 3M13 18l-1 3M17 18l-1 3"/>';
+    return '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">' + ic + '</svg>';
+  }
+  function hava(el) {
+    if (!el || !window.fetch) return;
+    var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + ENLEM + '&longitude=' + BOYLAM +
+      '&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,wind_direction_10m,is_day&wind_speed_unit=kmh&timezone=Europe%2FIstanbul';
+    function yukle() {
+      fetch(url).then(function (r) { return r.json(); }).then(function (j) {
+        var c = j.current; if (!c) return;
+        var ad = HAVA_KOD[c.weather_code] || '';
+        var sayi = function (x) { return String(Math.round(x)).replace('-', '−'); };
+        el.innerHTML = havaIkon(c.weather_code, c.is_day) +
+          '<b>' + sayi(c.temperature_2m) + '°</b><span class="hava-ad">' + ad + '</span>' +
+          '<span class="hava-ek">Hissedilen ' + sayi(c.apparent_temperature) + '°</span>' +
+          '<span>Nem %' + Math.round(c.relative_humidity_2m) + '</span>' +
+          '<span class="hava-ek">Rüzgâr ' + YONLER[Math.round(c.wind_direction_10m / 45) % 8] + ' ' + Math.round(c.wind_speed_10m) + ' km/s</span>';
+        el.title = 'Kuşadası hava durumu · ' + ad + ' · kaynak: Open-Meteo';
+      }).catch(function () {});
+    }
+    yukle();
+    setInterval(yukle, 15 * 60000);
   }
 
   // ---- Ay takvimi (aylık ızgara) ----

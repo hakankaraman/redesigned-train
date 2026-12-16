@@ -281,9 +281,15 @@
   var fotolar = null;
   function fotoYukle(bitti) {
     if (fotolar) return bitti();
-    fetch(KOK + 'fotograflar.json').then(function (r) { return r.json(); }).then(function (j) { fotolar = j.fotograflar || {}; bitti(); })
-      .catch(function () { fotolar = {}; bitti(); });
+    // fotograflar-test.json yalnız deneme içindir; gunun-resmi/ klasöründekiler her zaman önce gelir
+    var al = function (ad) { return fetch(KOK + ad).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; }); };
+    Promise.all([al('fotograflar-test.json'), al('fotograflar.json')]).then(function (v) {
+      fotolar = {};
+      v.forEach(function (j) { var f = j.fotograflar || {}; for (var k in f) fotolar[k] = f[k]; });
+      bitti();
+    });
   }
+  function fotoYol(y) { return /^https?:/.test(y) ? y : KOK + y; }
   function derece(x) { return String(Math.round(x)).replace('-', '−') + '°'; }
 
   // ---- Ay takvimi (aylık ızgara + seçili gün) ----
@@ -310,7 +316,8 @@
     function gunBilgi(g) {
       var d = ayDurum(Date.UTC(yil, ay, g, 21 - SAAT_FARKI)), gs = gunes(yil, ay, g), tt = tatil(yil, ay, g);
       var bas = Date.UTC(yil, ay, g) - SAAT_FARKI * 3600000, e = evreler(bas, bas + 86400000)[0];
-      return { d: d, gs: gs, tt: tt, e: e, h: hava[yil + '-' + iki(ay + 1) + '-' + iki(g)] };
+      var ts = yil + '-' + iki(ay + 1) + '-' + iki(g);
+      return { d: d, gs: gs, tt: tt, e: e, h: hava[ts], f: fotolar && (fotolar[ts] || fotolar[ts.slice(5)]) };
     }
     function ciz() {
       kutu.querySelector('h3').textContent = AYLAR[ay] + ' ' + yil;
@@ -328,6 +335,7 @@
           (b.h ? '<span class="gh">' + kucukHava(b.h.k) + '<span class="gh-s"><b>' + derece(b.h.mx) + '</b> ' + derece(b.h.mn) + '</span></span>' : '') + '</span>' +
           aySvg(b.d, 30, '') +
           (b.tt ? '<small class="t-ad">' + b.tt[0] + '</small>' : b.e ? '<small>' + b.e.ad + '<span class="e-saat"> ' + saatYaz(b.e.t) + '</span></small>' : '') +
+          (b.f ? '<img class="gun-foto" src="' + fotoYol(b.f.kucuk || b.f.img) + '" alt="" loading="lazy">' : '') +
           '<span class="gs">↑' + saatYaz(b.gs.dogus) + ' ↓' + saatYaz(b.gs.batis) + '</span></button>';
       }
       kutu.querySelector('.ay-izgara').innerHTML = h;
@@ -338,9 +346,10 @@
       if (secili > gunSay) secili = gunSay;
       var g = secili, b = gunBilgi(g), uzun = Math.round((b.gs.batis - b.gs.dogus) / 60000);
       var tarihS = yil + '-' + iki(ay + 1) + '-' + iki(g), gunAdi = GUNLER[new Date(Date.UTC(yil, ay, g)).getUTCDay()];
-      var f = fotolar && (fotolar[tarihS] || fotolar[tarihS.slice(5)]);
+      var f = b.f;
       kutu.querySelector('.ay-gun').innerHTML =
-        '<div class="ay-gun-foto">' + (f ? '<img src="' + KOK + f.img + '" alt="' + (f.aciklama || '') + '" loading="lazy">' + (f.aciklama ? '<span>' + f.aciklama + '</span>' : '')
+        '<div class="ay-gun-foto">' + (f ? '<img src="' + fotoYol(f.img) + '" alt="' + (f.aciklama || '').replace(/"/g, '&quot;') + '" loading="lazy">' +
+          (f.aciklama ? '<span>' + (f.kaynak ? '<a href="' + f.kaynak + '" target="_blank" rel="noopener">' + f.aciklama + '</a>' : f.aciklama) + (f.test ? ' · <em>deneme fotoğrafı</em>' : '') + '</span>' : '')
           : '<span class="foto-yer">Bu güne ait Kuşadası fotoğrafı yakında</span>') + '</div>' +
         '<div class="ay-gun-bilgi"><h4>' + g + ' ' + AYLAR[ay] + ' ' + yil + ' ' + gunAdi + '</h4>' +
         (b.tt ? '<p class="t-ad">' + b.tt[1] + '</p>' : '') +
@@ -365,7 +374,7 @@
     kutu.querySelector('.geri').addEventListener('click', function () { if (--ay < 0) { ay = 11; yil--; } secili = 1; yukle(); });
     kutu.querySelector('.ileri').addEventListener('click', function () { if (++ay > 11) { ay = 0; yil++; } secili = 1; yukle(); });
     kutu.querySelector('.bugune').addEventListener('click', function () { var s = yerel(Date.now()); yil = s.getUTCFullYear(); ay = s.getUTCMonth(); secili = s.getUTCDate(); yukle(); });
-    ust(); yukle(); fotoYukle(gunCiz);
+    ust(); yukle(); fotoYukle(ciz);
     setInterval(ust, 60000);
   }
 

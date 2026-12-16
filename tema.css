@@ -135,3 +135,6 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
   .ay-gun{grid-template-columns:1fr;padding:14px}
   .ay-gun dl div{grid-template-columns:100px 1fr}
 }
+.ay-izgara .gun-foto{width:100%;height:44px;object-fit:cover;border-radius:4px;margin-top:2px}
+.ay-izgara .gun:has(.gun-foto){min-height:132px}
+@media (max-width:640px){.ay-izgara .gun-foto{height:22px}.ay-izgara .gun:has(.gun-foto){min-height:96px}}

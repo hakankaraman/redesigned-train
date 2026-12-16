@@ -1,0 +1,215 @@
+{
+ "not": "TEST: Aralık 2026 için Wikimedia Commons'tan özgür lisanslı Kuşadası fotoğrafları. Gerçek fotoğraflar gelince bu dosya silinir.",
+ "fotograflar": {
+  "2026-12-01": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kusa_vyhled_z_Guv.JPG/960px-Kusa_vyhled_z_Guv.JPG",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kusa_vyhled_z_Guv.JPG/250px-Kusa_vyhled_z_Guv.JPG",
+   "aciklama": "Kuşadası, Güvercinada'dan görünüm · Fotoğraf: Concreterose, Kamu malı, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusa_vyhled_z_Guv.JPG",
+   "test": true
+  },
+  "2026-12-02": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ku%C5%9Fadas%C4%B1_201409301837.jpg/960px-Ku%C5%9Fadas%C4%B1_201409301837.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ku%C5%9Fadas%C4%B1_201409301837.jpg/250px-Ku%C5%9Fadas%C4%B1_201409301837.jpg",
+   "aciklama": "Kuşadası · Fotoğraf: Atriplex82, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kuşadası_201409301837.jpg",
+   "test": true
+  },
+  "2026-12-03": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Kusadasi_Shoreline_at_Dusk.jpg/960px-Kusadasi_Shoreline_at_Dusk.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Kusadasi_Shoreline_at_Dusk.jpg/250px-Kusadasi_Shoreline_at_Dusk.jpg",
+   "aciklama": "Kuşadası kıyısı, alacakaranlık · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi_Shoreline_at_Dusk.jpg",
+   "test": true
+  },
+  "2026-12-04": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg/960px-Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg/250px-Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg",
+   "aciklama": "Kuşadası, gün batımı · Fotoğraf: Onespeed00-Elibukeyn, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg",
+   "test": true
+  },
+  "2026-12-05": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Beautiful_view_in_Ku%C5%9Fadas%C4%B1%2C_Ayd%C4%B1n.jpg/960px-Beautiful_view_in_Ku%C5%9Fadas%C4%B1%2C_Ayd%C4%B1n.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Beautiful_view_in_Ku%C5%9Fadas%C4%B1%2C_Ayd%C4%B1n.jpg/250px-Beautiful_view_in_Ku%C5%9Fadas%C4%B1%2C_Ayd%C4%B1n.jpg",
+   "aciklama": "Kuşadası manzarası · Fotoğraf: Nakrufsevim, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Beautiful_view_in_Kuşadası,_Aydın.jpg",
+   "test": true
+  },
+  "2026-12-06": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ku%C5%9Fadas%C4%B1deniz.jpg/960px-Ku%C5%9Fadas%C4%B1deniz.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ku%C5%9Fadas%C4%B1deniz.jpg/250px-Ku%C5%9Fadas%C4%B1deniz.jpg",
+   "aciklama": "Kuşadası, deniz · Fotoğraf: Axis09, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kuşadasıdeniz.jpg",
+   "test": true
+  },
+  "2026-12-07": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Ku%C5%9Fadas%C4%B1_Shoreline.jpg/960px-Ku%C5%9Fadas%C4%B1_Shoreline.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Ku%C5%9Fadas%C4%B1_Shoreline.jpg/250px-Ku%C5%9Fadas%C4%B1_Shoreline.jpg",
+   "aciklama": "Kuşadası kıyısı · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kuşadası_Shoreline.jpg",
+   "test": true
+  },
+  "2026-12-08": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Cat_in_hunting%2C_Ku%C5%9Fadas%C4%B1.jpg/960px-Cat_in_hunting%2C_Ku%C5%9Fadas%C4%B1.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Cat_in_hunting%2C_Ku%C5%9Fadas%C4%B1.jpg/250px-Cat_in_hunting%2C_Ku%C5%9Fadas%C4%B1.jpg",
+   "aciklama": "Kuşadası'nda bir kedi · Fotoğraf: Zeynel Cebeci, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Cat_in_hunting,_Kuşadası.jpg",
+   "test": true
+  },
+  "2026-12-09": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/A_fountain_at_Kusadasi.jpg/960px-A_fountain_at_Kusadasi.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/A_fountain_at_Kusadasi.jpg/250px-A_fountain_at_Kusadasi.jpg",
+   "aciklama": "Kuşadası'nda bir çeşme · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:A_fountain_at_Kusadasi.jpg",
+   "test": true
+  },
+  "2026-12-10": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Kusadasi_Shoreline_at_Dusk_2.jpg/960px-Kusadasi_Shoreline_at_Dusk_2.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2e/Kusadasi_Shoreline_at_Dusk_2.jpg/250px-Kusadasi_Shoreline_at_Dusk_2.jpg",
+   "aciklama": "Kuşadası kıyısı, akşam · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi_Shoreline_at_Dusk_2.jpg",
+   "test": true
+  },
+  "2026-12-11": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/View_of_Kusadasi_from_Tuntas_%281%29.jpg/960px-View_of_Kusadasi_from_Tuntas_%281%29.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/View_of_Kusadasi_from_Tuntas_%281%29.jpg/250px-View_of_Kusadasi_from_Tuntas_%281%29.jpg",
+   "aciklama": "Kuşadası'na bakış · Fotoğraf: Finnfrog99, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:View_of_Kusadasi_from_Tuntas_(1).jpg",
+   "test": true
+  },
+  "2026-12-12": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Kusadasi_Shoreline_in_the_morning.jpg/960px-Kusadasi_Shoreline_in_the_morning.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/38/Kusadasi_Shoreline_in_the_morning.jpg/250px-Kusadasi_Shoreline_in_the_morning.jpg",
+   "aciklama": "Kuşadası kıyısı, sabah · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi_Shoreline_in_the_morning.jpg",
+   "test": true
+  },
+  "2026-12-13": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Kusadasi%2C_Turkey.jpg/960px-Kusadasi%2C_Turkey.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Kusadasi%2C_Turkey.jpg/250px-Kusadasi%2C_Turkey.jpg",
+   "aciklama": "Kuşadası · Fotoğraf: David Stanley, CC BY 2.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi,_Turkey.jpg",
+   "test": true
+  },
+  "2026-12-14": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Sonnenaufgang_in_Ku%C5%9Fadas%C4%B1.jpg/960px-Sonnenaufgang_in_Ku%C5%9Fadas%C4%B1.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/Sonnenaufgang_in_Ku%C5%9Fadas%C4%B1.jpg/250px-Sonnenaufgang_in_Ku%C5%9Fadas%C4%B1.jpg",
+   "aciklama": "Kuşadası'nda gün doğumu · Fotoğraf: Knowledge2need, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Sonnenaufgang_in_Kuşadası.jpg",
+   "test": true
+  },
+  "2026-12-15": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Lighthouse_at_Kusadasi_beach.jpg/960px-Lighthouse_at_Kusadasi_beach.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/69/Lighthouse_at_Kusadasi_beach.jpg/250px-Lighthouse_at_Kusadasi_beach.jpg",
+   "aciklama": "Kuşadası, deniz feneri · Fotoğraf: Finnfrog99, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Lighthouse_at_Kusadasi_beach.jpg",
+   "test": true
+  },
+  "2026-12-16": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/NEOPOLIS_artwork_Kusadasi.jpg/960px-NEOPOLIS_artwork_Kusadasi.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/NEOPOLIS_artwork_Kusadasi.jpg/250px-NEOPOLIS_artwork_Kusadasi.jpg",
+   "aciklama": "Kuşadası, Neopolis heykelleri · Fotoğraf: Finnfrog99, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:NEOPOLIS_artwork_Kusadasi.jpg",
+   "test": true
+  },
+  "2026-12-18": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Kusadasi_Shoreline_at_Dusk_3.jpg/960px-Kusadasi_Shoreline_at_Dusk_3.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Kusadasi_Shoreline_at_Dusk_3.jpg/250px-Kusadasi_Shoreline_at_Dusk_3.jpg",
+   "aciklama": "Kuşadası kıyısı, akşam · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi_Shoreline_at_Dusk_3.jpg",
+   "test": true
+  },
+  "2026-12-19": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/View_of_Kusadasi_from_Tuntas_%282%29.jpg/960px-View_of_Kusadasi_from_Tuntas_%282%29.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/View_of_Kusadasi_from_Tuntas_%282%29.jpg/250px-View_of_Kusadasi_from_Tuntas_%282%29.jpg",
+   "aciklama": "Kuşadası'na bakış · Fotoğraf: Finnfrog99, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:View_of_Kusadasi_from_Tuntas_(2).jpg",
+   "test": true
+  },
+  "2026-12-20": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Kusadasi_Shoreline_2.jpg/960px-Kusadasi_Shoreline_2.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/Kusadasi_Shoreline_2.jpg/250px-Kusadasi_Shoreline_2.jpg",
+   "aciklama": "Kuşadası kıyısı · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi_Shoreline_2.jpg",
+   "test": true
+  },
+  "2026-12-21": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/NEOPOLIS_sculptures_in_Kusadasi.jpg/960px-NEOPOLIS_sculptures_in_Kusadasi.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/NEOPOLIS_sculptures_in_Kusadasi.jpg/250px-NEOPOLIS_sculptures_in_Kusadasi.jpg",
+   "aciklama": "Kuşadası, Neopolis heykelleri · Fotoğraf: Finnfrog99, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:NEOPOLIS_sculptures_in_Kusadasi.jpg",
+   "test": true
+  },
+  "2026-12-22": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/NEOPOLIS_artworks_Kusadasi.jpg/960px-NEOPOLIS_artworks_Kusadasi.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/NEOPOLIS_artworks_Kusadasi.jpg/250px-NEOPOLIS_artworks_Kusadasi.jpg",
+   "aciklama": "Kuşadası, Neopolis heykelleri · Fotoğraf: Finnfrog99, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:NEOPOLIS_artworks_Kusadasi.jpg",
+   "test": true
+  },
+  "2026-12-23": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kusa_vyhled_z_Guv.JPG/960px-Kusa_vyhled_z_Guv.JPG",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/Kusa_vyhled_z_Guv.JPG/250px-Kusa_vyhled_z_Guv.JPG",
+   "aciklama": "Kuşadası, Güvercinada'dan görünüm · Fotoğraf: Concreterose, Kamu malı, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusa_vyhled_z_Guv.JPG",
+   "test": true
+  },
+  "2026-12-24": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ku%C5%9Fadas%C4%B1_201409301837.jpg/960px-Ku%C5%9Fadas%C4%B1_201409301837.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/56/Ku%C5%9Fadas%C4%B1_201409301837.jpg/250px-Ku%C5%9Fadas%C4%B1_201409301837.jpg",
+   "aciklama": "Kuşadası · Fotoğraf: Atriplex82, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kuşadası_201409301837.jpg",
+   "test": true
+  },
+  "2026-12-25": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Kusadasi_Shoreline_at_Dusk.jpg/960px-Kusadasi_Shoreline_at_Dusk.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/Kusadasi_Shoreline_at_Dusk.jpg/250px-Kusadasi_Shoreline_at_Dusk.jpg",
+   "aciklama": "Kuşadası kıyısı, alacakaranlık · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi_Shoreline_at_Dusk.jpg",
+   "test": true
+  },
+  "2026-12-26": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg/960px-Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c4/Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg/250px-Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg",
+   "aciklama": "Kuşadası, gün batımı · Fotoğraf: Onespeed00-Elibukeyn, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kusadasi-Fantasia_Beach_Perfect_Sunset.jpg",
+   "test": true
+  },
+  "2026-12-27": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Beautiful_view_in_Ku%C5%9Fadas%C4%B1%2C_Ayd%C4%B1n.jpg/960px-Beautiful_view_in_Ku%C5%9Fadas%C4%B1%2C_Ayd%C4%B1n.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Beautiful_view_in_Ku%C5%9Fadas%C4%B1%2C_Ayd%C4%B1n.jpg/250px-Beautiful_view_in_Ku%C5%9Fadas%C4%B1%2C_Ayd%C4%B1n.jpg",
+   "aciklama": "Kuşadası manzarası · Fotoğraf: Nakrufsevim, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Beautiful_view_in_Kuşadası,_Aydın.jpg",
+   "test": true
+  },
+  "2026-12-28": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ku%C5%9Fadas%C4%B1deniz.jpg/960px-Ku%C5%9Fadas%C4%B1deniz.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Ku%C5%9Fadas%C4%B1deniz.jpg/250px-Ku%C5%9Fadas%C4%B1deniz.jpg",
+   "aciklama": "Kuşadası, deniz · Fotoğraf: Axis09, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kuşadasıdeniz.jpg",
+   "test": true
+  },
+  "2026-12-29": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Ku%C5%9Fadas%C4%B1_Shoreline.jpg/960px-Ku%C5%9Fadas%C4%B1_Shoreline.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Ku%C5%9Fadas%C4%B1_Shoreline.jpg/250px-Ku%C5%9Fadas%C4%B1_Shoreline.jpg",
+   "aciklama": "Kuşadası kıyısı · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Kuşadası_Shoreline.jpg",
+   "test": true
+  },
+  "2026-12-30": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Cat_in_hunting%2C_Ku%C5%9Fadas%C4%B1.jpg/960px-Cat_in_hunting%2C_Ku%C5%9Fadas%C4%B1.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/Cat_in_hunting%2C_Ku%C5%9Fadas%C4%B1.jpg/250px-Cat_in_hunting%2C_Ku%C5%9Fadas%C4%B1.jpg",
+   "aciklama": "Kuşadası'nda bir kedi · Fotoğraf: Zeynel Cebeci, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:Cat_in_hunting,_Kuşadası.jpg",
+   "test": true
+  },
+  "2026-12-31": {
+   "img": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/A_fountain_at_Kusadasi.jpg/960px-A_fountain_at_Kusadasi.jpg",
+   "kucuk": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/A_fountain_at_Kusadasi.jpg/250px-A_fountain_at_Kusadasi.jpg",
+   "aciklama": "Kuşadası'nda bir çeşme · Fotoğraf: Slyronit, CC BY-SA 4.0, Wikimedia Commons",
+   "kaynak": "https://commons.wikimedia.org/wiki/File:A_fountain_at_Kusadasi.jpg",
+   "test": true
+  }
+ }
+}

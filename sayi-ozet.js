@@ -1,0 +1,48 @@
+// Sayı sayfası (ilk 13 sayı dışındakiler): kapak, içindekiler ve dergi bağlantısı.
+// Veriler sitenin kendi dosyalarından gelir: sayilar.json + makaleler.json.
+(function () {
+  var p = new URLSearchParams(location.search), m = parseInt(p.get('m'), 10);
+  if (m >= 3 && m <= 15) return; // ilk 13 sayı: tam metin okuyucu (ilk-sayilar.js)
+  window.sayiOzet = true;
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function ad(s) { return s.sayi ? 'Sayı ' + s.sayi.replace(/-/g, ' · ') : s.donem; }
+  function tarih(s) { return s.sayi ? s.donem.replace(/ - /g, ' – ') + ' ' + s.yil : s.yil; }
+  var AYLAR = ['ocak', 'şubat', 'mart', 'nisan', 'mayıs', 'haziran', 'temmuz', 'ağustos', 'eylül', 'ekim', 'kasım', 'aralık'];
+  function ay(s) { var i = AYLAR.indexOf(String(s.donem).split(/\s|-/)[0].toLocaleLowerCase('tr')); return i < 0 ? 12 : i; }
+  function sira(a, b) { return (+a.yil - +b.yil) || (ay(a) - ay(b)) || (a.mag - b.mag); }
+  Promise.all([fetch('sayilar.json').then(function (r) { return r.json(); }),
+    fetch('makaleler.json').then(function (r) { return r.json(); }).catch(function () { return { makaleler: [] }; })])
+    .then(function (v) {
+      var hepsi = v[0].sayilar.slice().sort(sira);
+      var s = hepsi.filter(function (x) { return x.mag === m; })[0];
+      if (!s) { $('baslik').innerHTML = '<h1 style="margin:0;font-size:40px;line-height:1.1">Sayı bulunamadı</h1><p><a href="arsiv.html">Dergi arşivine dön</a></p>'; return; }
+      document.title = ad(s) + ' · ' + tarih(s) + ' · Kuyeta org test sayfası';
+      var i = hepsi.indexOf(s), onceki = hepsi[i - 1], sonraki = hepsi[i + 1];
+      $('geri').innerHTML = '← Dergi arşivi'; $('geri').href = 'arsiv.html';
+      $('baslik').innerHTML = '<h1 style="margin:0;font-size:40px;line-height:1.1">' + esc(ad(s)) + '</h1>' +
+        '<p style="margin:0;color:var(--metin2);font-size:20px">' + esc(tarih(s)) + '</p>' +
+        '<p style="margin:0;display:flex;gap:16px;flex-wrap:wrap;font-weight:500">' +
+        (onceki ? '<a href="sayi.html?m=' + onceki.mag + '">← ' + esc(ad(onceki)) + '</a>' : '') +
+        (sonraki ? '<a href="sayi.html?m=' + sonraki.mag + '">' + esc(ad(sonraki)) + ' →</a>' : '') + '</p>';
+      var s0 = parseInt(p.get('s'), 10);
+      var mk = v[1].makaleler.filter(function (x) { return +x.mag === m; }).sort(function (a, b) {
+        return (parseInt(a.sayfa, 10) || 999) - (parseInt(b.sayfa, 10) || 999);
+      });
+      var oku = s.pdf ? '<a class="sayi-dugme" href="' + esc(s.pdf) + '" target="_blank" rel="noopener">Dergiyi oku (PDF)</a>' : '';
+      $('icindekiler').innerHTML = '<div class="sayi-ozet">' +
+        (s.kapak ? '<img class="sayi-kapak" src="' + esc(s.kapak) + '" alt="' + esc(ad(s)) + ' kapağı">' : '') +
+        '<div class="sayi-sag">' + oku +
+        (mk.length ? '<section class="icindekiler"><h2>İçindekiler</h2><ol>' + mk.map(function (x) {
+          var bu = s0 && String(x.sayfa).split(/[,\s]+/).some(function (n) { return parseInt(n, 10) === s0; });
+          return '<li' + (bu ? ' class="secili"' : '') + '><span>' + esc(x.baslik) + '</span> <span style="color:var(--soluk)">· ' +
+            '<a href="arsiv.html?yazar=' + encodeURIComponent(x.yazar || '') + '">' + esc(x.yazar) + '</a>' + (x.sayfa ? ' · s. ' + esc(x.sayfa) : '') + '</span></li>';
+        }).join('') + '</ol></section>' : '<p class="ocr-not">Bu sayının içindekiler listesi henüz eklenmedi.</p>') +
+        '<p class="ocr-not">Bu sayının tam metni sırayla eklenecek. Şimdilik dergiyi ' + (s.yumpu ? 'aşağıdaki okuyucuda' : 'PDF olarak') + ' okuyabilirsiniz.</p>' +
+        '</div></div>' +
+        (s.yumpu ? '<iframe class="sayi-yumpu" src="https://www.yumpu.com/tr/embed/view/' + encodeURIComponent(s.yumpu) + '" title="' + esc(ad(s)) + ' dergi okuyucu" allowfullscreen></iframe>' : '');
+      $('sayfa-nav').remove(); $('sayfalar').remove();
+      var not = document.querySelector('main > .ocr-not'); if (not) not.remove();
+      var secili = document.querySelector('.secili'); if (secili) secili.scrollIntoView({ block: 'center' });
+    });
+})();

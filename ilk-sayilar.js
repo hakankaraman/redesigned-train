@@ -23,6 +23,7 @@
   }
   function etiket(s) { return 'Sayı ' + s.sayi + ' · ' + s.donem + ' ' + s.yil; }
 
+  if (window.sayiOzet && !$('kapaklar')) return;
   fetch('ilk-sayilar.json').then(function (r) { return r.json(); }).then(function (d) {
     if ($('kapaklar')) liste(d.sayilar); else okuyucu(d.sayilar);
   }).catch(function () {
@@ -73,11 +74,11 @@
     var k = sade((p.get('q') || '').trim());
     document.title = etiket(s) + ' · Kuyeta org test sayfası';
     var i = sayilar.indexOf(s), onceki = sayilar[i - 1], sonraki = sayilar[i + 1];
-    $('baslik').innerHTML = '<h1 style="margin:0;font-family:\'Source Serif 4\',Georgia,serif;font-size:44px;line-height:1.1">Sayı ' + esc(s.sayi) + '</h1>' +
-      '<p style="margin:0;color:var(--metin2);font-size:19px">' + esc(s.donem + ' ' + s.yil) + ' · ' + s.sayfalar.length + ' sayfa · <a href="' + esc(s.drive) + '" target="_blank" rel="noopener">PDF\'i aç</a></p>' +
+    $('baslik').innerHTML = '<h1 style="margin:0;font-family:\'Source Serif 4\',Georgia,serif;font-size:40px;line-height:1.1">Sayı ' + esc(s.sayi) + '</h1>' +
+      '<p style="margin:0;color:var(--metin2);font-size:20px">' + esc(s.donem + ' ' + s.yil) + ' · ' + s.sayfalar.length + ' sayfa · <a href="' + esc(s.drive) + '" target="_blank" rel="noopener">PDF\'i aç</a></p>' +
       '<p style="margin:0;display:flex;gap:16px;flex-wrap:wrap;font-weight:500">' +
       (onceki ? '<a href="sayi.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
-      (sonraki ? '<a href="sayi.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '') + '</p>';
+      (sonraki ? '<a href="sayi.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '<a href="sayi.html?m=127">2009 sayıları →</a>') + '</p>';
     // Dergi sayfa numarasından fotoğraf sırasına (sayfa başlığından okunan numaralarla tahmin)
     function foto(no) {
       var en = 1, fark = no - 1;
@@ -99,7 +100,7 @@
         : '<p style="color:var(--soluk)">Bu sayfada okunabilir metin bulunamadı (fotoğraf ya da görsel ağırlıklı sayfa).</p>';
       return '<section class="sayfa" id="s' + x.n + '">' +
         '<figure><img loading="lazy" src="' + esc(x.img) + '" alt="Sayı ' + esc(s.sayi) + ', fotoğraf ' + x.n + '"></figure>' +
-        '<div><h2><span>Fotoğraf ' + x.n + (x.dergi ? ' <small style="font:400 15px \'Source Sans 3\',sans-serif;color:var(--soluk)">· dergi sayfa ' + x.dergi + '</small>' : '') + '</span>' + (x.metin.length ? ' <button type="button" data-kopya="' + x.n + '">Metni kopyala</button>' : '') + '</h2>' +
+        '<div><h2><span>Fotoğraf ' + x.n + (x.dergi ? ' <small style="font:400 14px \'Source Sans 3\',sans-serif;color:var(--soluk)">· dergi sayfa ' + x.dergi + '</small>' : '') + '</span>' + (x.metin.length ? ' <button type="button" data-kopya="' + x.n + '">Metni kopyala</button>' : '') + '</h2>' +
         '<p class="kaynak-not">' + (x.duzeltildi ? 'Metin sayfa fotoğrafından okunarak düzeltildi.' : 'Otomatik OCR metni; harf hataları olabilir.') + '</p>' +
         '<div class="metin">' + metin + '</div></div></section>';
     }).join('');

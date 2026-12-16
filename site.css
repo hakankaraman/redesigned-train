@@ -227,5 +227,6 @@ img{max-width:100%}
   body.yalin .giris-metin{text-align:justify}
 }
 /* Giriş yazısı sayfanın geri kalanıyla orantılı */
-body.yalin .giris .giris-baslik{font-size:28px!important;line-height:1.2!important}
-body.yalin .giris .giris-metin{font-size:16px!important;line-height:1.6!important}
+.giris .giris-baslik{font-size:28px!important;line-height:1.2!important}
+.giris .giris-metin{font-size:16px!important;line-height:1.6!important}
+@media (min-width:901px){.giris{width:640px;max-width:640px!important;flex:0 1 640px!important}section[style*="padding: 48px 32px 40px"]{justify-content:space-between}}

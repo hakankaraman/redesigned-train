@@ -25,6 +25,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Makale listesini kuyeta.org'dan çek
         run: python3 scripts/makaleleri_cek.py makaleler.json
+      - name: Video listesini YouTube'dan güncelle
+        run: python3 scripts/videolari_cek.py videolar.json
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

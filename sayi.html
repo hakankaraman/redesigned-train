@@ -8,23 +8,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="tema.css">
+<script src="zaman.js"></script>
 <script src="site.js" defer></script>
 </head>
 <body>
 <div class="test-bandi">Test sayfasıdır · içerikler örnektir</div>
-<div style="width: 100%; background: #F5EFE2; color: #1E2A32; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 17px; line-height: 1.5">
+<div style="width: 100%; background: var(--zemin); color: var(--metin); font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 17px; line-height: 1.5">
 
-<header style="border-bottom: 1px solid #D9CDB4; background: #FBF7EE">
+<header style="border-bottom: 1px solid var(--cizgi); background: var(--yuzey)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="index.html" style="display: flex; flex-direction: column; text-decoration: none; color: #1E2A32">
+<a href="index.html" style="display: flex; flex-direction: column; text-decoration: none; color: var(--metin)">
 <span style="font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; font-weight: 700; letter-spacing: 0.04em">KUYETA</span>
-<span style="font-size: 13px; color: #5B6770">Kuşadası Yerel Tarih Araştırmaları Grubu</span>
+<span style="font-size: 13px; color: var(--soluk)">Kuşadası Yerel Tarih Araştırmaları Grubu</span>
 </a>
 <button type="button" class="menu-btn" aria-controls="ana-menu" aria-expanded="false"><span aria-hidden="true"></span>Menü</button>
 <nav id="ana-menu" aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-weight: 600; font-size: 16px">
-<a href="arsiv.html" style="text-decoration: none; padding: 10px 0">Dergi arşivi</a>
-<a href="ilk-sayilar.html" aria-current="page" style="text-decoration: none; padding: 10px 0; color: #A4502E">İlk sayılar</a>
-<a href="index.html#videolar" style="text-decoration: none; padding: 10px 0">Videolar</a>
+<a href="arsiv.html" aria-current="page" style="text-decoration: none; padding: 10px 0; color: var(--vurgu)">Dergi arşivi</a>
+<a href="videolar.html" style="text-decoration: none; padding: 10px 0">Videolar</a>
 <a href="onemli-gunler.html" style="text-decoration: none; padding: 10px 0">Önemli günler</a>
 <a href="index.html#grup" style="text-decoration: none; padding: 10px 0">Grubumuz</a>
 <a href="index.html#iletisim" style="text-decoration: none; padding: 10px 0">İletişim</a>
@@ -33,7 +34,7 @@
 </header>
 
 <main style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 64px; display: flex; flex-direction: column; gap: 24px">
-<a href="ilk-sayilar.html" style="font-weight: 600">← İlk sayılar</a>
+<a href="arsiv.html#ilk-sayilar" style="font-weight: 600">← İlk sayılar (dergi arşivi)</a>
 <div id="baslik" style="display: flex; flex-direction: column; gap: 6px">
 <h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 44px; line-height: 1.1">Sayı yükleniyor…</h1>
 </div>

@@ -8,23 +8,24 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,600;8..60,700&amp;family=Source+Sans+3:wght@400;600;700&amp;display=swap" rel="stylesheet">
 <link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="tema.css">
+<script src="zaman.js"></script>
 <script src="site.js" defer></script>
 </head>
 <body>
 <div class="test-bandi">Test sayfasıdır · içerikler örnektir</div>
-<div style="width: 100%; background: #F5EFE2; color: #1E2A32; font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 17px; line-height: 1.5">
+<div style="width: 100%; background: var(--zemin); color: var(--metin); font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 17px; line-height: 1.5">
 
-<header style="border-bottom: 1px solid #D9CDB4; background: #FBF7EE">
+<header style="border-bottom: 1px solid var(--cizgi); background: var(--yuzey)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
-<a href="index.html" style="display: flex; flex-direction: column; text-decoration: none; color: #1E2A32">
+<a href="index.html" style="display: flex; flex-direction: column; text-decoration: none; color: var(--metin)">
 <span style="font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; font-weight: 700; letter-spacing: 0.04em">KUYETA</span>
-<span style="font-size: 13px; color: #5B6770">Kuşadası Yerel Tarih Araştırmaları Grubu</span>
+<span style="font-size: 13px; color: var(--soluk)">Kuşadası Yerel Tarih Araştırmaları Grubu</span>
 </a>
 <button type="button" class="menu-btn" aria-controls="ana-menu" aria-expanded="false"><span aria-hidden="true"></span>Menü</button>
 <nav id="ana-menu" aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-weight: 600; font-size: 16px">
 <a href="arsiv.html" style="text-decoration: none; padding: 10px 0">Dergi arşivi</a>
-<a href="ilk-sayilar.html" style="text-decoration: none; padding: 10px 0">İlk sayılar</a>
-<a href="#videolar" style="text-decoration: none; padding: 10px 0">Videolar</a>
+<a href="videolar.html" style="text-decoration: none; padding: 10px 0">Videolar</a>
 <a href="onemli-gunler.html" style="text-decoration: none; padding: 10px 0">Önemli günler</a>
 <a href="#grup" style="text-decoration: none; padding: 10px 0">Grubumuz</a>
 <a href="#iletisim" style="text-decoration: none; padding: 10px 0">İletişim</a>
@@ -34,45 +35,50 @@
 
 <section style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 48px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
 <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
-<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #A4502E">2003'ten bu yana · 146 sayı</span>
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--vurgu)">2003'ten bu yana · 146 sayı</span>
 <h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 56px; line-height: 1.08; font-weight: 700">Kuşadası'nın yerel tarihi, tek arşivde</h1>
-<p style="margin: 0; font-size: 20px; color: #3F4B54; max-width: 560px">Dergi makaleleri, videolar ve tarihte bugün: yazara, konuya, sayıya ya da yıla göre arayın. Basılı dergideki her QR sizi doğrudan ilgili sayfaya getirir.</p>
+<p style="margin: 0; font-size: 20px; color: var(--metin2); max-width: 560px">Dergi makaleleri, videolar ve tarihte bugün: yazara, konuya, sayıya ya da yıla göre arayın. Basılı dergideki her QR sizi doğrudan ilgili sayfaya getirir.</p>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
-<a href="arsiv.html" style="background: #1D4E6E; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px">Arşivde ara</a>
-<a href="#yeni-sayi" style="border: 2px solid #1E2A32; color: #1E2A32; text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 6px">Yeni sayıyı oku</a>
+<a href="arsiv.html" style="background: var(--dugme); color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 6px">Arşivde ara</a>
+<a href="#yeni-sayi" style="border: 2px solid var(--metin); color: var(--metin); text-decoration: none; font-weight: 700; padding: 12px 22px; border-radius: 6px">Yeni sayıyı oku</a>
 </div>
 </div>
 <figure id="yeni-sayi" style="flex: 1 1 300px; max-width: 360px; margin: 0; display: flex; flex-direction: column; gap: 12px">
-<a href="https://kuyeta.org/onceki-sayilar/?magID=158" target="_blank" rel="noopener"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2026-204-205-206-temmuz-agustos-eylul.jpg" alt="Sayı 204–206 kapağı" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #E6DCC6; border: 1px solid #D9CDB4"></a>
+<a href="https://kuyeta.org/onceki-sayilar/?magID=158" target="_blank" rel="noopener"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2026-204-205-206-temmuz-agustos-eylul.jpg" alt="Sayı 204–206 kapağı" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"></a>
 <figcaption style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
-<span><strong style="display: block">2026 Temmuz – Ağustos – Eylül</strong><span style="color: #5B6770; font-size: 15px">Sayı 204 · 205 · 206</span></span>
-<span style="font-size: 13px; font-weight: 700; color: #5B6770; border: 1px solid #C9BB9C; padding: 4px 8px; border-radius: 4px; white-space: nowrap">kuyeta.org/s/204</span>
+<span><strong style="display: block">2026 Temmuz – Ağustos – Eylül</strong><span style="color: var(--soluk); font-size: 15px">Sayı 204 · 205 · 206</span></span>
+<span style="font-size: 13px; font-weight: 700; color: var(--soluk); border: 1px solid var(--cizgi2); padding: 4px 8px; border-radius: 4px; white-space: nowrap">kuyeta.org/s/204</span>
 </figcaption>
 </figure>
 </section>
 
-<section aria-label="Arşivde arama" style="background: #1E2A32; color: #F5EFE2">
+<section aria-label="Arşivde arama" style="background: var(--koyu-bant); color: #F5EFE2">
 <form action="arsiv.html" style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-direction: column; gap: 16px">
 <label for="ara" style="font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; font-weight: 600">Arşivde ara</label>
 <div style="display: flex; flex-wrap: wrap; gap: 12px">
-<input id="ara" name="q" type="search" placeholder="Makale, yazar, konu, yer…" style="flex: 999 1 320px; min-width: 0; height: 52px; padding: 0 16px; font-size: 17px; border: 0; border-radius: 6px; background: #FBF7EE; color: #1E2A32">
-<button type="submit" style="flex: 0 0 auto; height: 52px; padding: 0 28px; background: #A4502E; color: #FFFFFF; border: 0; font-size: 17px; font-weight: 700; border-radius: 6px; cursor: pointer">Ara</button>
+<input id="ara" name="q" type="search" placeholder="Makale, yazar, konu, yer…" style="flex: 999 1 320px; min-width: 0; height: 52px; padding: 0 16px; font-size: 17px; border: 0; border-radius: 6px; background: var(--yuzey); color: var(--metin)">
+<button type="submit" style="flex: 0 0 auto; height: 52px; padding: 0 28px; background: var(--vurgu-zemin); color: #FFFFFF; border: 0; font-size: 17px; font-weight: 700; border-radius: 6px; cursor: pointer">Ara</button>
 </div>
 <p style="margin: 0; font-size: 15px; color: #D9D2C2">Makale adı, yazar ya da yer yazın; ilgili makaleler arşiv sayfasında listelenir.</p>
 </form>
 </section>
 
+<section aria-labelledby="ay-baslik" style="max-width: 1200px; margin: 0 auto; padding: 56px 32px 0; display: flex; flex-direction: column; gap: 20px">
+<h2 id="ay-baslik" style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 36px">Kuşadası'nda ay takvimi</h2>
+<div id="ay-takvimi" class="ay-takvimi" style="scroll-margin-top: 16px"></div>
+</section>
+
 <section style="max-width: 1200px; margin: 0 auto; padding: 56px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px">
-<article style="background: #FBF7EE; border: 1px solid #D9CDB4; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #A4502E">Tarihte bugün · 10 Aralık</span>
+<article style="background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--vurgu)">Tarihte bugün · <span data-bugun>10 Aralık</span></span>
 <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 30px; line-height: 1.2">[Bu güne ait olay, ajanda listesinden]</h2>
-<p style="margin: 0; color: #3F4B54">[Kısa açıklama ve kaynak. Fotoğraf, ilgili makale ve video bu kartta görünür.]</p>
+<p style="margin: 0; color: var(--metin2)">[Kısa açıklama ve kaynak. Fotoğraf, ilgili makale ve video bu kartta görünür.]</p>
 <a href="onemli-gunler.html" style="font-weight: 700; margin-top: auto">Bu günün sayfası →</a>
 </article>
-<article style="background: #FBF7EE; border: 1px solid #D9CDB4; border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
-<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: #5B6770">Önemli günler</span>
+<article style="background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<span style="font-size: 14px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--soluk)">Önemli günler</span>
 <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 30px; line-height: 1.2">9 Şubat 1924: Atatürk Kuşadası'nda</h2>
-<p style="margin: 0; color: #3F4B54">Ali Ergül'ün köşe yazısı ve yılın diğer anma, kurtuluş ve kuruluş günleri tek takvimde.</p>
+<p style="margin: 0; color: var(--metin2)">Ali Ergül'ün köşe yazısı ve yılın diğer anma, kurtuluş ve kuruluş günleri tek takvimde.</p>
 <a href="onemli-gunler.html" style="font-weight: 700; margin-top: auto">Takvimi aç →</a>
 </article>
 </section>
@@ -83,30 +89,26 @@
 <a href="arsiv.html" style="font-weight: 700">146 sayının tümü →</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 24px">
-<a href="https://kuyeta.org/onceki-sayilar/?magID=158" target="_blank" rel="noopener" style="text-decoration: none; color: #1E2A32; display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2026-204-205-206-temmuz-agustos-eylul.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #E6DCC6; border: 1px solid #D9CDB4"><strong style="font-size: 15px">2026 Temmuz–Eylül</strong><span style="font-size: 14px; color: #5B6770">Sayı 204–206</span></a>
-<a href="https://kuyeta.org/onceki-sayilar/?magID=157" target="_blank" rel="noopener" style="text-decoration: none; color: #1E2A32; display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2026-201-202-203-nisan-mayis-haziran.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #E6DCC6; border: 1px solid #D9CDB4"><strong style="font-size: 15px">2026 Nisan–Haziran</strong><span style="font-size: 14px; color: #5B6770">Sayı 201–203</span></a>
-<a href="https://kuyeta.org/onceki-sayilar/?magID=156" target="_blank" rel="noopener" style="text-decoration: none; color: #1E2A32; display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2026-200-ocak-subat-mart.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #E6DCC6; border: 1px solid #D9CDB4"><strong style="font-size: 15px">2026 Ocak–Mart</strong><span style="font-size: 14px; color: #5B6770">Sayı 200</span></a>
-<a href="https://kuyeta.org/onceki-sayilar/?magID=152" target="_blank" rel="noopener" style="text-decoration: none; color: #1E2A32; display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2025-ozel-ali-ata-sakrak.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #E6DCC6; border: 1px solid #D9CDB4"><strong style="font-size: 15px">Ali Ata Şakrak Özel Sayısı</strong><span style="font-size: 14px; color: #5B6770">2025</span></a>
-<a href="https://kuyeta.org/onceki-sayilar/?magID=155" target="_blank" rel="noopener" style="text-decoration: none; color: #1E2A32; display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2025-197-198-199-ocak-subat-mart.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #E6DCC6; border: 1px solid #D9CDB4"><strong style="font-size: 15px">2025 Ocak–Mart</strong><span style="font-size: 14px; color: #5B6770">Sayı 197–199</span></a>
-<a href="https://kuyeta.org/onceki-sayilar/?magID=151" target="_blank" rel="noopener" style="text-decoration: none; color: #1E2A32; display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2024-193-194-195-ekim-kasim-aralik.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: #E6DCC6; border: 1px solid #D9CDB4"><strong style="font-size: 15px">2024 Ekim–Aralık</strong><span style="font-size: 14px; color: #5B6770">Sayı 193–195</span></a>
+<a href="https://kuyeta.org/onceki-sayilar/?magID=158" target="_blank" rel="noopener" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2026-204-205-206-temmuz-agustos-eylul.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 15px">2026 Temmuz–Eylül</strong><span style="font-size: 14px; color: var(--soluk)">Sayı 204–206</span></a>
+<a href="https://kuyeta.org/onceki-sayilar/?magID=157" target="_blank" rel="noopener" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2026-201-202-203-nisan-mayis-haziran.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 15px">2026 Nisan–Haziran</strong><span style="font-size: 14px; color: var(--soluk)">Sayı 201–203</span></a>
+<a href="https://kuyeta.org/onceki-sayilar/?magID=156" target="_blank" rel="noopener" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2026-200-ocak-subat-mart.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 15px">2026 Ocak–Mart</strong><span style="font-size: 14px; color: var(--soluk)">Sayı 200</span></a>
+<a href="https://kuyeta.org/onceki-sayilar/?magID=152" target="_blank" rel="noopener" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2025-ozel-ali-ata-sakrak.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 15px">Ali Ata Şakrak Özel Sayısı</strong><span style="font-size: 14px; color: var(--soluk)">2025</span></a>
+<a href="https://kuyeta.org/onceki-sayilar/?magID=155" target="_blank" rel="noopener" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2025-197-198-199-ocak-subat-mart.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 15px">2025 Ocak–Mart</strong><span style="font-size: 14px; color: var(--soluk)">Sayı 197–199</span></a>
+<a href="https://kuyeta.org/onceki-sayilar/?magID=151" target="_blank" rel="noopener" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="https://kuyeta.org/wp-content/uploads/kuyeta-2024-193-194-195-ekim-kasim-aralik.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 15px">2024 Ekim–Aralık</strong><span style="font-size: 14px; color: var(--soluk)">Sayı 193–195</span></a>
 </div>
 </section>
 
-<section id="videolar" style="background: #EDE4D0">
+<section id="videolar" style="background: var(--bant)">
 <div style="max-width: 1200px; margin: 0 auto; padding: 56px 32px; display: flex; flex-direction: column; gap: 24px">
 <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px">
 <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 36px">Video kanalımız</h2>
-<a href="#videolar" style="font-weight: 700">Kanala git [KANAL BAĞLANTISI] →</a>
+<a href="videolar.html" style="font-weight: 700">Tüm videolar →</a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
-<article style="display: flex; flex-direction: column; gap: 10px"><div style="width: 100%; aspect-ratio: 16 / 9; background: #D9CDB4; display: flex; align-items: center; justify-content: center; color: #3F4B54; font-size: 14px">Video kapağı</div><strong>[Video başlığı]</strong><span style="font-size: 14px; color: #5B6770">[Konu] · [Süre] · ilgili makale</span></article>
-<article style="display: flex; flex-direction: column; gap: 10px"><div style="width: 100%; aspect-ratio: 16 / 9; background: #D9CDB4; display: flex; align-items: center; justify-content: center; color: #3F4B54; font-size: 14px">Video kapağı</div><strong>[Video başlığı]</strong><span style="font-size: 14px; color: #5B6770">[Konu] · [Süre] · ilgili makale</span></article>
-<article style="display: flex; flex-direction: column; gap: 10px"><div style="width: 100%; aspect-ratio: 16 / 9; background: #D9CDB4; display: flex; align-items: center; justify-content: center; color: #3F4B54; font-size: 14px">Video kapağı</div><strong>[Video başlığı]</strong><span style="font-size: 14px; color: #5B6770">[Konu] · [Süre] · ilgili makale</span></article>
-</div>
+<div class="video-izgara" data-videolar="3"></div>
 </div>
 </section>
 
-<footer id="iletisim" style="background: #1E2A32; color: #E9E1CF">
+<footer id="iletisim" style="background: var(--koyu-bant); color: #E9E1CF">
 <div id="grup" style="max-width: 1200px; margin: 0 auto; padding: 48px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px; font-size: 15px">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <strong style="font-family: 'Source Serif 4', Georgia, serif; font-size: 22px; color: #FFFFFF">KUYETA</strong>
@@ -126,9 +128,19 @@
 <a href="#grup" style="color: #E9E1CF">Basında grubumuz</a>
 </nav>
 </div>
+<section id="destekleyenler" aria-labelledby="dest-baslik" class="destekleyenler">
+<h2 id="dest-baslik">Destekleyenler</h2>
+<ul>
+<li>[Destekleyen 1]</li>
+<li>[Destekleyen 2]</li>
+<li>[Destekleyen 3]</li>
+<li>[Destekleyen 4]</li>
+</ul>
+</section>
 <div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px 32px; font-size: 13px; color: #B8AE98">© 2026 Kuşadası Yerel Tarih. Yazıların yasal sorumluluğu yazarlarına aittir.</div>
 </footer>
 
 </div>
+<script src="videolar.js"></script>
 </body>
 </html>

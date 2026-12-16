@@ -230,3 +230,8 @@ img{max-width:100%}
 .giris .giris-baslik{font-size:28px!important;line-height:1.2!important}
 .giris .giris-metin{font-size:16px!important;line-height:1.6!important}
 @media (min-width:901px){.giris{width:640px;max-width:640px!important;flex:0 1 640px!important}section[style*="padding: 48px 32px 40px"]{justify-content:space-between}}
+/* Ana sayfa: takvim geri geldi, 3 ekran için sık bölümler */
+@media (min-width:641px){#videolar .video strong{font-size:16px!important;line-height:1.35}}
+#videolar > div{padding-top:28px!important;padding-bottom:28px!important}
+@media (min-width:901px){#videolar .video-izgara{grid-template-columns:repeat(3,minmax(0,1fr))!important}#videolar .video .oynat{aspect-ratio:16/8}}
+section:has(> .kapak-serit){padding-bottom:24px!important;gap:14px!important}

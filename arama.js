@@ -67,7 +67,7 @@
     var r = filtrele();
     var hamKel = q.value.toLocaleLowerCase('tr').split(/\s+/).filter(Boolean);
     var bos = !q.value.trim() && !yazar.value.trim() && !yil.value && !sMin.value && !sMax.value;
-    ozet.innerHTML = '<strong style="color:#1E2A32">' + r.length.toLocaleString('tr') + ' makale</strong>' +
+    ozet.innerHTML = '<strong style="color:var(--metin)">' + r.length.toLocaleString('tr') + ' makale</strong>' +
       (bos ? ' · tüm arşiv, en yeni sayı önce' : (q.value.trim() ? ' · “' + esc(q.value.trim()) + '”' : ''));
     liste.innerHTML = r.slice(0, gosterilen).map(function (m) {
       var yerel = m.mag >= 3 && m.mag <= 15;
@@ -124,5 +124,55 @@
     ciz(true);
   }).catch(function () {
     ozet.textContent = 'Makale listesi yüklenemedi. Sayfayı yenileyin.';
+  });
+})();
+
+// Dergi arşivi: ilk 13 sayının kapakları ve tam metninde arama (ilk-sayilar.json)
+(function () {
+  var kapaklar = document.getElementById('ilk-kapaklar'), bulunan = document.getElementById('ilk-bulunan'), q = document.getElementById('q');
+  if (!kapaklar) return;
+  var HARF = { 'ç': 'c', 'ğ': 'g', 'ı': 'i', 'İ': 'i', 'ö': 'o', 'ş': 's', 'ü': 'u', 'â': 'a', 'î': 'i', 'û': 'u' };
+  function sade(s) { return String(s || '').toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g, function (c) { return HARF[c]; }); }
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+  function vurgula(metin, k) {
+    var s = sade(metin), out = '', i = 0, j;
+    while (k && (j = s.indexOf(k, i)) > -1) { out += esc(metin.slice(i, j)) + '<mark>' + esc(metin.slice(j, j + k.length)) + '</mark>'; i = j + k.length; }
+    return out + esc(metin.slice(i));
+  }
+  var parcalar = [], hepsi = false;
+  function ara() {
+    var ham = q.value.trim(), k = sade(ham);
+    if (k.length < 2 || !parcalar.length) { bulunan.innerHTML = ''; bulunan.className = ''; return; }
+    var r = parcalar.filter(function (x) { return x.a.indexOf(k) > -1; });
+    var sinir = hepsi ? 60 : 4;
+    bulunan.className = 'ilk-bulunan';
+    bulunan.innerHTML = '<h3>İlk 13 sayının tam metninde ' + (r.length ? r.length + ' yerde geçiyor' : 'bulunamadı') + '</h3>' +
+      r.slice(0, sinir).map(function (x) {
+        var i = x.a.indexOf(k), bas = Math.max(0, i - 100), son = Math.min(x.t.length, i + k.length + 140);
+        var parca = (bas ? '…' : '') + x.t.slice(bas, son) + (son < x.t.length ? '…' : '');
+        return '<a class="bul" href="sayi.html?m=' + x.s.mag + '&q=' + encodeURIComponent(ham) + '#s' + x.p + '">' +
+          '<small>Sayı ' + esc(x.s.sayi) + ' · ' + esc(x.s.donem + ' ' + x.s.yil) + ' · s. ' + x.p + '</small><span>' + vurgula(parca, k) + '</span></a>';
+      }).join('') +
+      (r.length > sinir && !hepsi ? '<button type="button" id="ilk-hepsi">Tam metindeki ' + Math.min(r.length, 60) + ' sonucu göster</button>' : '') +
+      (hepsi && r.length > 60 ? '<p class="ocr-not">İlk 60 sonuç gösteriliyor; aramayı daraltın.</p>' : '');
+  }
+  bulunan.addEventListener('click', function (e) { if (e.target.id === 'ilk-hepsi') { hepsi = true; ara(); } });
+  var z;
+  q.addEventListener('input', function () { hepsi = false; clearTimeout(z); z = setTimeout(ara, 150); });
+  document.getElementById('arama-form').addEventListener('submit', function () { setTimeout(ara, 0); });
+  document.getElementById('temizle').addEventListener('click', function () { setTimeout(ara, 0); });
+  fetch('ilk-sayilar.json').then(function (r) { return r.json(); }).then(function (d) {
+    kapaklar.innerHTML = d.sayilar.map(function (s) {
+      return '<a class="kapak" href="sayi.html?m=' + s.mag + '"><img loading="lazy" src="' + esc(s.sayfalar[0].img) + '" alt="Sayı ' + esc(s.sayi) + ' kapağı">' +
+        '<strong>Sayı ' + esc(s.sayi) + '</strong><span>' + esc(s.donem + ' ' + s.yil) + '</span></a>';
+    }).join('');
+    d.sayilar.forEach(function (s) {
+      s.sayfalar.forEach(function (p) {
+        p.metin.forEach(function (t) { t = t.replace(/^# /, ''); parcalar.push({ s: s, p: p.n, t: t, a: sade(t) }); });
+      });
+    });
+    if (!q.value) { var q0 = new URLSearchParams(location.search).get('q'); if (q0) q.value = q0; }
+    ara();
+    if (location.hash === '#ilk-sayilar') document.getElementById('ilk-sayilar').scrollIntoView();
   });
 })();

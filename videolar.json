@@ -1,0 +1,67 @@
+{
+ "kanal": "https://www.youtube.com/@KUYETA09",
+ "kanal_id": "UCS2eYNhkE9LoyZjya9zSMbQ",
+ "not": "Liste yayın sırasında YouTube RSS'inden güncellenir (scripts/videolari_cek.py). 'baslik' YouTube'daki addır; sitede farklı görünsün istenirse 'site_basligi' eklenebilir.",
+ "videolar": [
+  {
+   "id": "iHfSyWbPWXY",
+   "baslik": "Kuşadası Turizm Tarihine Notlar:",
+   "sure": "28:48"
+  },
+  {
+   "id": "JKij7erFHE4",
+   "baslik": "Kuşadalı Klarnet Sanatcısı Yaşar Bademci (Çemçem Yaşar) Bölüm II 23. Şubat 1992",
+   "sure": "41:59"
+  },
+  {
+   "id": "Sp66s90V5oc",
+   "baslik": "Kuşadalı Klarnet Sanatcısı Yaşar Bademci (Çemçem Yaşar) Bölüm- I 23 Şubat 1992",
+   "sure": "1:06:51"
+  },
+  {
+   "id": "e5h84YgXXy8",
+   "baslik": "Ü. NACİ AKDOĞAN SÖYLEŞİSİ 2. BÖLÜM N.A2026 2 Bölüm",
+   "sure": "1:17:15"
+  },
+  {
+   "id": "XkeWCj0PC-g",
+   "baslik": "Kuşadası'nın ilk turizm yatırımcılarından Ü. Naci Akdoğan ile söyleşi (1992) 1 Bölüm",
+   "sure": "1:17:20"
+  },
+  {
+   "id": "oJCu7kD2NZc",
+   "baslik": "son debbağ (karatabak) tuğrul kutucu (ibramaki söyleşileri 2)",
+   "sure": "30:43"
+  },
+  {
+   "id": "_UbTqgxBGbw",
+   "baslik": "Kuşadası akşam pratik kız sanat okulu öğretmen ve öğrencilerinin anıları",
+   "sure": "1:10:19"
+  },
+  {
+   "id": "W5mw70S1eyU",
+   "baslik": "''200 SAYININ ARDINDAN'' KUŞADASI YEREL TARİH BELGESELİ",
+   "sure": "1:37:43"
+  },
+  {
+   "id": "C7izsmweUGo",
+   "baslik": "Kuşadası 1992 | Lions Club & Ticaret Odası Tanıtım Filmi",
+   "sure": "17:33"
+  },
+  {
+   "id": "Bw9hSsMtJL0",
+   "baslik": "23 Nisan",
+   "sure": "1:55"
+  },
+  {
+   "id": "5ckpTmO4Pr4",
+   "baslik": "Ege TV Turizm 1996 Gündem Programı",
+   "sure": "38:57"
+  },
+  {
+   "id": "CGX0fVIvyW8",
+   "baslik": "1996 EGETV KUŞADASI GÜNDEM BÖLÜM 2",
+   "sure": "29:14"
+  }
+ ]
+}

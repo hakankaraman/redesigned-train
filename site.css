@@ -180,3 +180,9 @@ img{max-width:100%}
   .destekleyenler li{min-height:32px}
 }
 #yeni-sayi figcaption{flex-direction:column!important;gap:8px!important}
+
+/* Giriş bölümü: başlık, metin ve arama aynı kenarlarda tek blok */
+.giris{max-width:fit-content}
+.giris .giris-metin{text-align:justify;hyphens:auto;-webkit-hyphens:auto;max-width:0;min-width:100%}
+.giris .kahraman-ara{max-width:none}
+@media (min-width:901px){.giris .giris-baslik{white-space:nowrap}}

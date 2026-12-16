@@ -163,14 +163,16 @@ img{max-width:100%}
 .bugun-gok .bg-gunes{margin:0;font-size:14px;color:var(--soluk)}
 .bugun-gok .bg-foto img{display:block;width:100%;height:110px;object-fit:cover;border-radius:6px}
 @media (max-width:900px){
-  .kart-serit{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(260px,80%);overflow-x:auto;scroll-snap-type:x mandatory}
-  .kart-serit > *{scroll-snap-align:start}
-  .kapak-serit{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:120px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
-  .kapak-serit > *{scroll-snap-align:start}
+  .kapak-serit{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important}
 }
 @media (max-width:640px){
-  .kart-serit{padding-top:24px!important;padding-bottom:24px!important;margin-right:0}
+  .kart-serit{grid-template-columns:1fr!important;gap:12px!important;padding-top:24px!important;padding-bottom:24px!important}
+  .kart-serit article{padding:16px!important;gap:6px!important}
   .kart-serit h2{font-size:16px!important}
+  .kart-serit article > p{display:none}
+  .bugun-gok .bg-foto{display:none}
+  .kapak-serit strong,.kapak-serit span{font-size:12px!important}
+  .kapak-serit > a:nth-child(n+4){display:none!important}
   #iletisim #grup{grid-template-columns:1fr 1fr!important;gap:16px 20px!important;padding-top:24px!important;padding-bottom:16px!important}
   #iletisim #grup > div:first-child{grid-column:1 / -1}
   #iletisim #grup > div:first-child span{display:none}

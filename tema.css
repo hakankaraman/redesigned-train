@@ -154,7 +154,10 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
   .ay-siradaki div{padding:8px;gap:8px}
   .ay-gun{padding:14px}
   .ay-gun img{max-height:180px;object-fit:cover;width:100%}
-  .video-izgara{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px!important;padding-bottom:6px;margin-right:-18px;padding-right:18px}
-  .video-izgara .video{flex:0 0 80%;scroll-snap-align:start}
-  .video strong{font-size:16px;line-height:1.35}
+  .video-izgara{grid-template-columns:1fr!important;gap:14px!important}
+  .video{display:grid!important;grid-template-columns:128px minmax(0,1fr);gap:2px 12px;align-items:start}
+  .video .oynat,.video iframe{grid-row:1 / span 3}
+  .video .oynat::after{width:40px;height:28px;margin:-14px 0 0 -20px;border-radius:8px;background-size:18px}
+  .video .sure{font-size:12px}
+  .video strong{font-size:14px;line-height:1.35}
 }

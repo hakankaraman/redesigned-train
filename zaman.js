@@ -141,7 +141,7 @@
     var serit = document.createElement('div');
     serit.className = 'zaman-serit';
     serit.innerHTML = '<div class="ic"><span class="tarih"></span><span class="saat" aria-label="Kuşadası saati"></span>' +
-      '<a class="ay" href="' + KOK + 'index.html#ay-takvimi"></a>' +
+      '<a class="ay" href="' + KOK + 'takvim.html"></a>' +
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');
     if (bant) bant.insertAdjacentElement('afterend', serit); else document.body.insertBefore(serit, document.body.firstChild);
@@ -185,6 +185,8 @@
     // Banttaki hava durumu hakan'ın isteğiyle şimdilik kaldırıldı (17 Ara 2026); hava() ileride geri eklenebilir.
     var kutu = document.getElementById('ay-takvimi');
     if (kutu) takvim(kutu);
+    var bg = document.querySelector('#bugun-gok .bg-icerik');
+    if (bg) bugunGok(bg);
   }
 
   // ---- Kuşadası hava durumu (Open-Meteo, anahtarsız; 15 dakikada bir) ----
@@ -374,6 +376,18 @@
     kutu.querySelector('.bugune').addEventListener('click', function () { var s = yerel(Date.now()); yil = s.getUTCFullYear(); ay = s.getUTCMonth(); secili = s.getUTCDate(); yukle(); });
     ust(); yukle(); fotoYukle(ciz);
     setInterval(ust, 60000);
+  }
+
+  // ---- Ana sayfa: bugünün gökyüzü kartı (ay, gün doğumu/batımı, günün resmi) ----
+  function bugunGok(el) {
+    var t = Date.now(), y = yerel(t), d = ayDurum(t), ad = evreAdi(d), g = gunes(y.getUTCFullYear(), y.getUTCMonth(), y.getUTCDate());
+    var ts = y.getUTCFullYear() + '-' + iki(y.getUTCMonth() + 1) + '-' + iki(y.getUTCDate());
+    el.innerHTML = '<div class="bg-ay">' + aySvg(d, 48, ad) + '<span><b>' + ad + '</b><br>Ayın %' + Math.round(d.oran * 100) + '\'i aydınlık</span></div>' +
+      '<p class="bg-gunes">Gün doğumu ' + saatYaz(g.dogus) + ' · batımı ' + saatYaz(g.batis) + '</p>';
+    fotoYukle(function () {
+      var f = fotolar && (fotolar[ts] || fotolar[ts.slice(5)]);
+      if (f) el.insertAdjacentHTML('afterbegin', '<a href="' + KOK + 'takvim.html" class="bg-foto"><img src="' + fotoYol(f.kucuk || f.img) + '" alt="' + String(f.aciklama || 'Günün resmi').replace(/"/g, '&quot;') + '" loading="lazy"></a>');
+    });
   }
 
   window.kuyetaAy = { ayDurum: ayDurum, evreler: evreler, gunes: gunes };

@@ -152,3 +152,29 @@ img{max-width:100%}
 .kapak-yazi{display:flex;flex-direction:column;gap:6px;font-size:14px;line-height:1.45;color:var(--metin2);max-width:280px}
 .kapak-yazi b{color:var(--metin)}
 #baslik p.kapak-yazi{max-width:none}
+
+/* Ana sayfa: kısa düzen (en çok 3 ekran) */
+.gizli{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.kahraman-ara{display:flex;gap:10px;margin-top:8px;max-width:560px}
+.kahraman-ara input{flex:1 1 auto;min-width:0;height:48px;padding:0 16px;font-size:16px;border:1px solid var(--cizgi2);border-radius:6px;background:var(--kart);color:var(--metin)}
+.kahraman-ara button{flex:0 0 auto;height:48px;padding:0 24px;border:0;border-radius:6px;background:var(--vurgu-zemin);color:#fff;font-size:16px;font-weight:500;cursor:pointer}
+.bugun-gok .bg-ay{display:flex;align-items:center;gap:14px;font-size:14px;color:var(--metin2)}
+.bugun-gok .bg-ay b{font-size:20px;color:var(--metin)}
+.bugun-gok .bg-gunes{margin:0;font-size:14px;color:var(--soluk)}
+.bugun-gok .bg-foto img{display:block;width:100%;height:110px;object-fit:cover;border-radius:6px}
+@media (max-width:900px){
+  .kart-serit{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:minmax(260px,80%);overflow-x:auto;scroll-snap-type:x mandatory}
+  .kart-serit > *{scroll-snap-align:start}
+  .kapak-serit{grid-template-columns:none!important;grid-auto-flow:column;grid-auto-columns:120px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}
+  .kapak-serit > *{scroll-snap-align:start}
+}
+@media (max-width:640px){
+  .kart-serit{padding-top:24px!important;padding-bottom:24px!important;margin-right:0}
+  .kart-serit h2{font-size:16px!important}
+  #iletisim #grup{grid-template-columns:1fr 1fr!important;gap:16px 20px!important;padding-top:24px!important;padding-bottom:16px!important}
+  #iletisim #grup > div:first-child{grid-column:1 / -1}
+  #iletisim #grup > div:first-child span{display:none}
+  .destekleyenler ul{display:grid!important;grid-template-columns:repeat(2,1fr);gap:4px 12px!important}
+  .destekleyenler li{min-height:32px}
+}
+#yeni-sayi figcaption{flex-direction:column!important;gap:8px!important}

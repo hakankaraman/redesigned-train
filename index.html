@@ -7,10 +7,10 @@
 <title>Kuyeta org test sayfası</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261217j">
-<link rel="stylesheet" href="tema.css?v=20261217j">
-<script src="zaman.js?v=20261217j"></script>
-<script src="site.js?v=20261217j" defer></script>
+<link rel="stylesheet" href="site.css?v=20261217k">
+<link rel="stylesheet" href="tema.css?v=20261217k">
+<script src="zaman.js?v=20261217k"></script>
+<script src="site.js?v=20261217k" defer></script>
 </head>
 <body>
 <div class="test-bandi">Test sayfasıdır · içerikler örnektir</div>
@@ -33,17 +33,18 @@
 </div>
 </header>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 64px 32px 48px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<section style="max-width: 1200px; margin: 0 auto; padding: 48px 32px 40px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
 <div style="flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
 <span style="font-size: 14px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--vurgu)">2003'ten bu yana · 146 sayı</span>
 <h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; line-height: 1.08; font-weight: 500">Kuşadası'nın yerel tarihi, tek arşivde</h1>
 <p style="margin: 0; font-size: 20px; color: var(--metin2); max-width: 560px">Dergi makaleleri, videolar ve tarihte bugün: yazara, konuya, sayıya ya da yıla göre arayın. Basılı dergideki her QR sizi doğrudan ilgili sayfaya getirir.</p>
-<div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 8px">
-<a href="arsiv.html" style="background: var(--dugme); color: #FFFFFF; text-decoration: none; font-weight: 500; padding: 14px 24px; border-radius: 6px">Arşivde ara</a>
-<a href="#yeni-sayi" style="border: 2px solid var(--metin); color: var(--metin); text-decoration: none; font-weight: 500; padding: 12px 22px; border-radius: 6px">Yeni sayıyı oku</a>
+<form action="arsiv.html" class="kahraman-ara" role="search">
+<label for="ara" class="gizli">Arşivde ara</label>
+<input id="ara" name="q" type="search" placeholder="Makale, yazar, konu, yer…">
+<button type="submit">Ara</button>
+</form>
 </div>
-</div>
-<figure id="yeni-sayi" style="flex: 1 1 300px; max-width: 360px; margin: 0; display: flex; flex-direction: column; gap: 12px">
+<figure id="yeni-sayi" style="flex: 1 1 240px; max-width: 280px; margin: 0; display: flex; flex-direction: column; gap: 12px">
 <a href="sayi.html?m=158"><img src="kapaklar/158.jpg" alt="Sayı 204–206 kapağı" style="display: block; width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"></a>
 <figcaption style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
 <span><strong style="display: block">2026 Temmuz – Ağustos – Eylül</strong><span style="color: var(--soluk); font-size: 14px">Sayı 204 · 205 · 206</span></span>
@@ -52,43 +53,32 @@
 </figure>
 </section>
 
-<section aria-label="Arşivde arama" style="background: var(--koyu-bant); color: #F5EFE2">
-<form action="arsiv.html" style="max-width: 1200px; margin: 0 auto; padding: 32px; display: flex; flex-direction: column; gap: 16px">
-<label for="ara" style="font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; font-weight: 500">Arşivde ara</label>
-<div style="display: flex; flex-wrap: wrap; gap: 12px">
-<input id="ara" name="q" type="search" placeholder="Makale, yazar, konu, yer…" style="flex: 999 1 320px; min-width: 0; height: 52px; padding: 0 16px; font-size: 16px; border: 0; border-radius: 6px; background: var(--yuzey); color: var(--metin)">
-<button type="submit" style="flex: 0 0 auto; height: 52px; padding: 0 28px; background: var(--vurgu-zemin); color: #FFFFFF; border: 0; font-size: 16px; font-weight: 500; border-radius: 6px; cursor: pointer">Ara</button>
-</div>
-<p style="margin: 0; font-size: 14px; color: #D9D2C2">Makale adı, yazar ya da yer yazın; ilgili makaleler arşiv sayfasında listelenir.</p>
-</form>
-</section>
-
-<section aria-labelledby="ay-baslik" style="max-width: 1200px; margin: 0 auto; padding: 56px 32px 0; display: flex; flex-direction: column; gap: 20px">
-<h2 id="ay-baslik" style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px">Kuşadası'nda ay takvimi</h2>
-<div id="ay-takvimi" class="ay-takvimi" style="scroll-margin-top: 16px"></div>
-</section>
-
-<section style="max-width: 1200px; margin: 0 auto; padding: 56px 32px; display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px">
-<article style="background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<section class="kart-serit" style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px">
+<article style="background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-size: 14px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--vurgu)">Tarihte bugün · <span data-bugun>10 Aralık</span></span>
-<h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; line-height: 1.2">[Bu güne ait olay, ajanda listesinden]</h2>
+<h2 style="margin: 0; font-size: 20px; line-height: 1.3">[Bu güne ait olay, ajanda listesinden]</h2>
 <p style="margin: 0; color: var(--metin2)">[Kısa açıklama ve kaynak. Fotoğraf, ilgili makale ve video bu kartta görünür.]</p>
 <a href="onemli-gunler.html" style="font-weight: 500; margin-top: auto">Bu günün sayfası →</a>
 </article>
-<article style="background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 8px; padding: 28px; display: flex; flex-direction: column; gap: 12px">
+<article style="background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
 <span style="font-size: 14px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--soluk)">Önemli günler</span>
-<h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; line-height: 1.2">9 Şubat 1924: Atatürk Kuşadası'nda</h2>
+<h2 style="margin: 0; font-size: 20px; line-height: 1.3">9 Şubat 1924: Atatürk Kuşadası'nda</h2>
 <p style="margin: 0; color: var(--metin2)">Ali Ergül'ün köşe yazısı ve yılın diğer anma, kurtuluş ve kuruluş günleri tek takvimde.</p>
 <a href="onemli-gunler.html" style="font-weight: 500; margin-top: auto">Takvimi aç →</a>
 </article>
+<article id="bugun-gok" class="bugun-gok" style="background: var(--yuzey); border: 1px solid var(--cizgi); border-radius: 8px; padding: 22px; display: flex; flex-direction: column; gap: 10px">
+<span style="font-size: 14px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: var(--soluk)">Bugün Kuşadası'nda</span>
+<div class="bg-icerik"></div>
+<a href="takvim.html" style="font-weight: 500; margin-top: auto">Ay takvimi →</a>
+</article>
 </section>
 
-<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 56px; display: flex; flex-direction: column; gap: 24px">
+<section style="max-width: 1200px; margin: 0 auto; padding: 0 32px 40px; display: flex; flex-direction: column; gap: 20px">
 <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px">
 <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px">Son sayılar</h2>
 <a href="arsiv.html" style="font-weight: 500">146 sayının tümü →</a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 24px">
+<div class="kapak-serit" style="display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 20px">
 <a href="sayi.html?m=158" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="kapaklar/158.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 14px">2026 Temmuz–Eylül</strong><span style="font-size: 14px; color: var(--soluk)">Sayı 204–206</span></a>
 <a href="sayi.html?m=157" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="kapaklar/157.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 14px">2026 Nisan–Haziran</strong><span style="font-size: 14px; color: var(--soluk)">Sayı 201–203</span></a>
 <a href="sayi.html?m=156" style="text-decoration: none; color: var(--metin); display: flex; flex-direction: column; gap: 8px"><img src="kapaklar/156.jpg" alt="Kapak" loading="lazy" style="width: 100%; aspect-ratio: 3 / 4; object-fit: cover; background: var(--yer); border: 1px solid var(--cizgi)"><strong style="font-size: 14px">2026 Ocak–Mart</strong><span style="font-size: 14px; color: var(--soluk)">Sayı 200</span></a>
@@ -99,7 +89,7 @@
 </section>
 
 <section id="videolar" style="background: var(--bant)">
-<div style="max-width: 1200px; margin: 0 auto; padding: 56px 32px; display: flex; flex-direction: column; gap: 24px">
+<div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px; display: flex; flex-direction: column; gap: 20px">
 <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px">
 <h2 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 28px">Video kanalımız</h2>
 <a href="videolar.html" style="font-weight: 500">Tüm videolar →</a>
@@ -141,6 +131,6 @@
 </footer>
 
 </div>
-<script src="videolar.js?v=20261217j"></script>
+<script src="videolar.js?v=20261217k"></script>
 </body>
 </html>

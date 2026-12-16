@@ -204,3 +204,6 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 .ay-gun .olaylar ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.5;color:var(--metin2)}
 .ay-gun .olaylar b{color:var(--metin);font-weight:500;margin-right:4px}
 .ay-lejant .l-olay{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--vurgu);margin-right:6px;vertical-align:middle}
+.ay-gun .simdi-hava dd{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px}
+.ay-gun .simdi-hava svg{color:var(--vurgu)}
+.ay-gun .simdi-hava b{font-weight:500;font-size:20px}

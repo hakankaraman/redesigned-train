@@ -227,6 +227,28 @@
     else ic = bulut.replace('18h10', '15h10') + '<path ' + g + ' d="M9 18l-1 3M13 18l-1 3M17 18l-1 3"/>';
     return '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">' + ic + '</svg>';
   }
+  // Şu anki hava (takvimde bugünün panelinde gösterilir; 15 dakikada bir yenilenir)
+  var anlik = null, anlikDinleyen = [];
+  function anlikHava(bitti) {
+    anlikDinleyen.push(bitti);
+    if (anlikDinleyen.length > 1 || !window.fetch) return;
+    var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + ENLEM + '&longitude=' + BOYLAM +
+      '&current=temperature_2m,relative_humidity_2m,apparent_temperature,weather_code,wind_speed_10m,wind_direction_10m,is_day&wind_speed_unit=kmh&timezone=Europe%2FIstanbul';
+    function yukle() {
+      fetch(url).then(function (r) { return r.json(); }).then(function (j) {
+        if (!j.current) return; anlik = j.current;
+        anlikDinleyen.forEach(function (f) { f(); });
+      }).catch(function () {});
+    }
+    yukle(); setInterval(yukle, 15 * 60000);
+  }
+  function anlikYazi() {
+    if (!anlik) return '';
+    var c = anlik, sayi = function (x) { return String(Math.round(x)).replace('-', '−'); };
+    return '<div class="simdi-hava"><dt>Şu an</dt><dd>' + havaIkon(c.weather_code, c.is_day) + '<b>' + sayi(c.temperature_2m) + '°</b> ' + (HAVA_KOD[c.weather_code] || '') +
+      ' · hissedilen ' + sayi(c.apparent_temperature) + '° · nem %' + Math.round(c.relative_humidity_2m) +
+      ' · rüzgâr ' + YONLER[Math.round(c.wind_direction_10m / 45) % 8] + ' ' + Math.round(c.wind_speed_10m) + ' km/s</dd></div>';
+  }
   function hava(el) {
     if (!el || !window.fetch) return;
     var url = 'https://api.open-meteo.com/v1/forecast?latitude=' + ENLEM + '&longitude=' + BOYLAM +
@@ -378,7 +400,7 @@
           : '<span class="foto-yer">Bu güne ait Kuşadası fotoğrafı yakında</span>') + '</div>' +
         '<div class="ay-gun-bilgi"><h4>' + g + ' ' + AYLAR[ay] + ' ' + yil + ' ' + gunAdi + '</h4>' +
         (b.tt ? '<p class="t-ad">' + b.tt[1] + '</p>' : '') +
-        '<dl><div><dt>Ay</dt><dd>' + aySvg(b.d, 22, '') + (b.e ? b.e.ad + ', ' + saatYaz(b.e.t) : evreAdi(b.d) + ' · %' + Math.round(b.d.oran * 100) + ' aydınlık') + '</dd></div>' +
+        '<dl>' + (g === yerel(Date.now()).getUTCDate() && ay === yerel(Date.now()).getUTCMonth() && yil === yerel(Date.now()).getUTCFullYear() ? anlikYazi() : '') + '<div><dt>Ay</dt><dd>' + aySvg(b.d, 22, '') + (b.e ? b.e.ad + ', ' + saatYaz(b.e.t) : evreAdi(b.d) + ' · %' + Math.round(b.d.oran * 100) + ' aydınlık') + '</dd></div>' +
         '<div><dt>Gün doğumu</dt><dd>' + saatYaz(b.gs.dogus) + '</dd></div><div><dt>Gün batımı</dt><dd>' + saatYaz(b.gs.batis) + '</dd></div>' +
         '<div><dt>Gün uzunluğu</dt><dd>' + Math.floor(uzun / 60) + ' sa ' + (uzun % 60) + ' dk</dd></div>' +
         (b.h ? '<div><dt>Hava</dt><dd>' + kucukHava(b.h.k) + (HAVA_AD[b.h.k] || '') + ' · en yüksek ' + derece(b.h.mx) + ', en düşük ' + derece(b.h.mn) +
@@ -403,6 +425,7 @@
     kutu.querySelector('.ileri').addEventListener('click', function () { if (++ay > 11) { ay = 0; yil++; } secili = 1; yukle(); });
     kutu.querySelector('.bugune').addEventListener('click', function () { var s = yerel(Date.now()); yil = s.getUTCFullYear(); ay = s.getUTCMonth(); secili = s.getUTCDate(); yukle(); });
     ust(); yukle(); fotoYukle(function () { olayYukle(ciz); });
+    anlikHava(gunCiz);
     setInterval(ust, 60000);
   }
 

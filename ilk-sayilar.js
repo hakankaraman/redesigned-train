@@ -1,0 +1,122 @@
+// İlk sayılar: kapak listesi, tam metin arama ve sayı okuyucu (ilk-sayilar.json)
+(function () {
+  var $ = function (id) { return document.getElementById(id); };
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
+    });
+  }
+  // Türkçe harfleri sadeleştir (aksan duyarsız arama); uzunluğu korur
+  var HARF = { 'ç': 'c', 'ğ': 'g', 'ı': 'i', 'İ': 'i', 'ö': 'o', 'ş': 's', 'ü': 'u', 'â': 'a', 'î': 'i', 'û': 'u' };
+  function sade(s) {
+    return String(s || '').toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g, function (c) { return HARF[c]; });
+  }
+  function vurgula(metin, kel) {
+    var e = esc(metin);
+    if (!kel) return e;
+    var s = sade(metin), out = '', i = 0, j;
+    while ((j = s.indexOf(kel, i)) > -1) {
+      out += esc(metin.slice(i, j)) + '<mark>' + esc(metin.slice(j, j + kel.length)) + '</mark>';
+      i = j + kel.length;
+    }
+    return out + esc(metin.slice(i));
+  }
+  function etiket(s) { return 'Sayı ' + s.sayi + ' · ' + s.donem + ' ' + s.yil; }
+
+  fetch('ilk-sayilar.json').then(function (r) { return r.json(); }).then(function (d) {
+    if ($('kapaklar')) liste(d.sayilar); else okuyucu(d.sayilar);
+  }).catch(function () {
+    var o = $('ozet') || document.querySelector('#baslik h1');
+    if (o) o.textContent = 'Sayılar yüklenemedi. Sayfayı yenileyin.';
+  });
+
+  function liste(sayilar) {
+    $('kapaklar').innerHTML = sayilar.map(function (s) {
+      return '<a class="kapak" href="sayi.html?m=' + s.mag + '">' +
+        '<img loading="lazy" src="' + esc(s.sayfalar[0].img) + '" alt="' + esc(etiket(s)) + ' kapağı">' +
+        '<strong>Sayı ' + esc(s.sayi) + '</strong><span>' + esc(s.donem + ' ' + s.yil) + ' · ' + s.sayfalar.length + ' sayfa</span></a>';
+    }).join('');
+    var top = sayilar.reduce(function (a, s) { return a + s.sayfalar.length; }, 0);
+    var bos = '<strong style="color:#1E2A32">' + sayilar.length + ' sayı, ' + top + ' sayfa</strong> · bir kelime yazın';
+    $('ozet').innerHTML = bos;
+
+    var parcalar = [];
+    sayilar.forEach(function (s) {
+      s.sayfalar.forEach(function (p) {
+        p.metin.forEach(function (t) { parcalar.push({ s: s, p: p.n, t: t, a: sade(t) }); });
+      });
+    });
+
+    function ara() {
+      var k = sade($('q').value.trim());
+      history.replaceState(null, '', location.pathname + (k ? '?q=' + encodeURIComponent($('q').value.trim()) : ''));
+      if (k.length < 2) { $('bulunan').innerHTML = ''; $('ozet').innerHTML = bos; return; }
+      var r = parcalar.filter(function (x) { return x.a.indexOf(k) > -1; });
+      $('ozet').innerHTML = '<strong style="color:#1E2A32">' + r.length + ' yerde geçiyor</strong> · “' + esc($('q').value.trim()) + '”';
+      $('bulunan').innerHTML = r.slice(0, 60).map(function (x) {
+        var i = x.a.indexOf(k), bas = Math.max(0, i - 120), son = Math.min(x.t.length, i + k.length + 160);
+        var parca = (bas ? '…' : '') + x.t.slice(bas, son) + (son < x.t.length ? '…' : '');
+        return '<a class="bul" href="sayi.html?m=' + x.s.mag + '&q=' + encodeURIComponent($('q').value.trim()) + '#s' + x.p + '">' +
+          '<small>' + esc(etiket(x.s)) + ' · s. ' + x.p + '</small><span>' + vurgula(parca, k) + '</span></a>';
+      }).join('') + (r.length > 60 ? '<p class="ocr-not">İlk 60 sonuç gösteriliyor; aramayı daraltın.</p>' : '');
+    }
+    var z;
+    $('q').addEventListener('input', function () { clearTimeout(z); z = setTimeout(ara, 150); });
+    $('ara-form').addEventListener('submit', function (e) { e.preventDefault(); ara(); });
+    var q0 = new URLSearchParams(location.search).get('q');
+    if (q0) { $('q').value = q0; ara(); }
+  }
+
+  function okuyucu(sayilar) {
+    var p = new URLSearchParams(location.search);
+    var s = sayilar.filter(function (x) { return String(x.mag) === p.get('m'); })[0] || sayilar[0];
+    var k = sade((p.get('q') || '').trim());
+    document.title = etiket(s) + ' · Kuyeta org test sayfası';
+    var i = sayilar.indexOf(s), onceki = sayilar[i - 1], sonraki = sayilar[i + 1];
+    $('baslik').innerHTML = '<h1 style="margin:0;font-family:\'Source Serif 4\',Georgia,serif;font-size:44px;line-height:1.1">Sayı ' + esc(s.sayi) + '</h1>' +
+      '<p style="margin:0;color:#3F4B54;font-size:19px">' + esc(s.donem + ' ' + s.yil) + ' · ' + s.sayfalar.length + ' sayfa · <a href="' + esc(s.drive) + '" target="_blank" rel="noopener">PDF\'i aç</a></p>' +
+      '<p style="margin:0;display:flex;gap:16px;flex-wrap:wrap;font-weight:600">' +
+      (onceki ? '<a href="sayi.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
+      (sonraki ? '<a href="sayi.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '') + '</p>';
+    // Dergi sayfa numarasından fotoğraf sırasına (sayfa başlığından okunan numaralarla tahmin)
+    function foto(no) {
+      var en = 1, fark = no - 1;
+      s.sayfalar.forEach(function (x) { if (x.dergi && x.dergi <= no && no - x.dergi <= fark) { en = x.n; fark = no - x.dergi; } });
+      return Math.min(s.sayfalar.length, en + fark);
+    }
+    $('icindekiler').innerHTML = s.makaleler.length ? '<section class="icindekiler"><h2>İçindekiler</h2><ol>' + s.makaleler.map(function (m) {
+      var ilk = parseInt(String(m.sayfa).split(/[,\-.]/)[0], 10);
+      var hedef = ilk ? ' href="#s' + foto(ilk) + '"' : '';
+      return '<li><a' + hedef + '>' + esc(m.baslik) + '</a> <span style="color:#5B6770">· ' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</span></li>';
+    }).join('') + '</ol></section>' : '';
+    $('sayfa-nav').innerHTML = s.sayfalar.map(function (x) { return '<a href="#s' + x.n + '" aria-label="Fotoğraf ' + x.n + '">' + x.n + '</a>'; }).join('');
+    $('sayfalar').innerHTML = s.sayfalar.map(function (x) {
+      var metin = x.metin.length ? x.metin.map(function (t) { return '<p>' + vurgula(t, k) + '</p>'; }).join('')
+        : '<p style="color:#5B6770">Bu sayfada okunabilir metin bulunamadı (fotoğraf ya da görsel ağırlıklı sayfa).</p>';
+      return '<section class="sayfa" id="s' + x.n + '">' +
+        '<figure><img loading="lazy" src="' + esc(x.img) + '" alt="Sayı ' + esc(s.sayi) + ', fotoğraf ' + x.n + '"></figure>' +
+        '<div><h2><span>Fotoğraf ' + x.n + (x.dergi ? ' <small style="font:400 15px \'Source Sans 3\',sans-serif;color:#5B6770">· dergi sayfa ' + x.dergi + '</small>' : '') + '</span>' + (x.metin.length ? ' <button type="button" data-kopya="' + x.n + '">Metni kopyala</button>' : '') + '</h2>' +
+        '<div class="metin">' + metin + '</div></div></section>';
+    }).join('');
+    var hedefId = location.hash || (parseInt(p.get('s'), 10) ? '#s' + foto(parseInt(p.get('s'), 10)) : '');
+    if (hedefId) { var h = document.querySelector(hedefId); if (h) h.scrollIntoView(); }
+
+    $('sayfalar').addEventListener('click', function (e) {
+      var b = e.target.closest('[data-kopya]');
+      if (b) {
+        var t = s.sayfalar[+b.dataset.kopya - 1].metin.join('\n\n');
+        navigator.clipboard.writeText(t).then(function () { b.textContent = 'Kopyalandı'; }, function () { b.textContent = 'Kopyalanamadı'; });
+        return;
+      }
+      var img = e.target.closest('figure img');
+      if (img) {
+        var d = document.createElement('div');
+        d.className = 'buyuk';
+        d.innerHTML = '<img src="' + esc(img.getAttribute('src')) + '" alt="">';
+        d.addEventListener('click', function () { d.remove(); });
+        document.body.appendChild(d);
+      }
+    });
+    document.addEventListener('keydown', function (e) { if (e.key === 'Escape') { var d = document.querySelector('.buyuk'); if (d) d.remove(); } });
+  }
+})();

@@ -70,7 +70,8 @@
     ozet.innerHTML = '<strong style="color:#1E2A32">' + r.length.toLocaleString('tr') + ' makale</strong>' +
       (bos ? ' · tüm arşiv, en yeni sayı önce' : (q.value.trim() ? ' · “' + esc(q.value.trim()) + '”' : ''));
     liste.innerHTML = r.slice(0, gosterilen).map(function (m) {
-      var url = KAYNAK + m.mag;
+      var yerel = m.mag >= 3 && m.mag <= 15;
+      var url = yerel ? 'sayi.html?m=' + m.mag + (parseInt(m.sayfa, 10) ? '&s=' + parseInt(m.sayfa, 10) : '') : KAYNAK + m.mag;
       return '<article class="makale">' +
         '<div class="makale-bilgi">' +
         '<span class="makale-ust">' + esc([m.yil, m.donem].filter(Boolean).join(' ')) +
@@ -78,7 +79,7 @@
         '<h2>' + vurgula(m.baslik, hamKel) + '</h2>' +
         (m.yazar ? '<button type="button" class="yazar-link" data-yazar="' + esc(m.yazar) + '">' + vurgula(m.yazar, hamKel) + '</button>' : '') +
         '</div>' +
-        '<div class="makale-dugme"><a href="' + url + '" target="_blank" rel="noopener">Sayıyı aç' + (m.sayfa ? ', s. ' + esc(m.sayfa.split(',')[0]) : '') + '</a></div>' +
+        '<div class="makale-dugme"><a href="' + url + '"' + (yerel ? '' : ' target="_blank" rel="noopener"') + '>' + (yerel ? 'Tam metni oku' : 'Sayıyı aç') + (m.sayfa ? ', s. ' + esc(m.sayfa.split(',')[0]) : '') + '</a></div>' +
         '</article>';
     }).join('') || '<p class="bos">Sonuç bulunamadı. Başka bir kelime deneyin ya da süzgeçleri temizleyin.</p>';
     dahaBtn.hidden = r.length <= gosterilen;

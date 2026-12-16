@@ -1,6 +1,6 @@
 # Günün resmi
 
-Ay takviminde bir güne tıklanınca görünen Kuşadası fotoğrafları.
+Ay takviminde bir güne tıklanınca görünen fotoğraflar. **Konu yalnızca Kuşadası olmalı:** Kuşadası manzaraları, sokakları, insanları, eski fotoğrafları.
 
 Yüklemek için GitHub'da bu klasörü açın, **Add file → Upload files** ile fotoğrafı bırakın ve **Commit changes** deyin. Site birkaç dakika içinde kendiliğinden güncellenir.
 

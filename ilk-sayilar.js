@@ -75,7 +75,7 @@
     var i = sayilar.indexOf(s), onceki = sayilar[i - 1], sonraki = sayilar[i + 1];
     $('baslik').innerHTML = '<h1 style="margin:0;font-family:\'Source Serif 4\',Georgia,serif;font-size:44px;line-height:1.1">Sayı ' + esc(s.sayi) + '</h1>' +
       '<p style="margin:0;color:var(--metin2);font-size:19px">' + esc(s.donem + ' ' + s.yil) + ' · ' + s.sayfalar.length + ' sayfa · <a href="' + esc(s.drive) + '" target="_blank" rel="noopener">PDF\'i aç</a></p>' +
-      '<p style="margin:0;display:flex;gap:16px;flex-wrap:wrap;font-weight:600">' +
+      '<p style="margin:0;display:flex;gap:16px;flex-wrap:wrap;font-weight:500">' +
       (onceki ? '<a href="sayi.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
       (sonraki ? '<a href="sayi.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '') + '</p>';
     // Dergi sayfa numarasından fotoğraf sırasına (sayfa başlığından okunan numaralarla tahmin)

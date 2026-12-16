@@ -166,3 +166,44 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 .zaman-serit .sayac[hidden]{display:none}
 .zaman-serit .sayac svg{color:var(--soluk)}
 @media (max-width:640px){.zaman-serit .sayac-ad{display:none}}
+
+/* Ana sayfadaki ay takvimi: ızgara solda; seçili gün ve kısa kartlar sağda */
+.ana-takvim .ay-ust,.ana-takvim .ay-not{display:none}
+.at-yan{display:flex;flex-direction:column;gap:12px}
+.at-yan article{padding:16px 18px!important;gap:6px!important}
+.at-yan article > p{display:none}
+.at-yan h2{font-size:16px!important}
+@media (min-width:901px){
+  .at-izgara{display:grid;grid-template-columns:minmax(0,1.7fr) minmax(0,1fr);gap:12px 24px;align-items:start}
+  .at-izgara .ay-takvimi{display:contents}
+  .ana-takvim .ay-bas{grid-column:1;grid-row:1}
+  .ana-takvim .ay-izgara{grid-column:1;grid-row:2}
+  .ana-takvim .ay-lejant{grid-column:1;grid-row:3}
+  .ana-takvim .ay-gun{grid-column:2;grid-row:1 / span 3;grid-template-columns:1fr!important;gap:10px!important;padding:16px!important}
+  .ana-takvim .ay-gun img{max-height:170px}
+  .at-yan{grid-column:2;grid-row:3 / span 2}
+  .ana-takvim .ay-izgara .gun{min-height:72px}
+}
+@media (max-width:900px){.at-izgara{display:flex;flex-direction:column;gap:16px}}
+@media (max-width:640px){.ana-takvim .ay-gun-foto img,.ana-takvim .ay-gun-foto .foto-yer{max-height:150px;min-height:0}}
+.ana-takvim .ay-izgara .gs{display:none}
+.ana-takvim .ay-izgara .gun{min-height:0!important}
+@media (max-width:640px){.ana-takvim .ay-gun-bilgi tr:nth-child(n+4),.ana-takvim .ay-gun-bilgi div:nth-child(n+5){display:none}}
+.ana-takvim .ay-izgara .gun{gap:2px!important;padding:4px!important}
+.ana-takvim .ay-izgara .gun-foto,.ana-takvim .ay-izgara .gun-foto img{width:100%;height:34px!important;object-fit:cover;border-radius:4px}
+@media (max-width:640px){.ana-takvim .ay-izgara .gun-foto,.ana-takvim .ay-izgara .gun-foto img{height:22px!important}.ana-takvim .ay-izgara .ay-svg{width:18px;height:18px}}
+.ana-takvim .ay-izgara .gun small{white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:100%}
+.ana-takvim .ay-izgara .gun small .e-saat{display:none}
+@media (min-width:901px){#yeni-sayi{max-width:230px!important}}
+
+/* Önemli günler takvimde */
+.ay-izgara .gun .no{display:inline-flex;align-items:center;gap:4px}
+.olay-nokta{display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--vurgu)}
+.ay-gun .olaylar{margin-top:10px;border-top:1px solid var(--cizgi);padding-top:10px}
+.ay-gun .olaylar h5{margin:0 0 6px;font-size:14px;font-weight:500;color:var(--vurgu);letter-spacing:.06em;text-transform:uppercase}
+.ay-gun .olaylar ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:8px;font-size:14px;line-height:1.5;color:var(--metin2)}
+.ay-gun .olaylar b{color:var(--metin);font-weight:500;margin-right:4px}
+.ay-lejant .l-olay{display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--vurgu);margin-right:6px;vertical-align:middle}
+.ay-gun .simdi-hava dd{display:flex;align-items:center;flex-wrap:wrap;gap:4px 6px}
+.ay-gun .simdi-hava svg{color:var(--vurgu)}
+.ay-gun .simdi-hava b{font-weight:500;font-size:20px}

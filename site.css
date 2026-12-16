@@ -226,3 +226,6 @@ img{max-width:100%}
   body.yalin .destekleyenler ul{display:grid!important;grid-template-columns:repeat(4,1fr);gap:8px 16px!important}
   body.yalin .giris-metin{text-align:justify}
 }
+/* Giriş yazısı sayfanın geri kalanıyla orantılı */
+body.yalin .giris .giris-baslik{font-size:28px!important;line-height:1.2!important}
+body.yalin .giris .giris-metin{font-size:16px!important;line-height:1.6!important}

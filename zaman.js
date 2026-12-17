@@ -1,4 +1,4 @@
-// Kuşadası saati, ay evresi, ay takvimi ve gece/gündüz teması.
+// Kuşadası saati, ay evresi, ay takvimi ve renk temaları (otomatik, gündüz, gece, açık gri, koyu gri).
 // Hesaplar tarayıcıda yapılır (Meeus, Astronomical Algorithms); Türkiye saati UTC+3.
 (function () {
   var ENLEM = 37.8579, BOYLAM = 27.2610, SAAT_FARKI = 3;
@@ -120,6 +120,7 @@
   // ---- Tema ----
   var html = document.documentElement, ANAHTAR = 'kuyeta-tema', secim = 'oto';
   try { secim = localStorage.getItem(ANAHTAR) || 'oto'; } catch (e) {}
+  if (!/^(oto|gunduz|gece|gri|grafit)$/.test(secim)) secim = 'oto';
   function otoTema() {
     var y = yerel(Date.now()), g = gunes(y.getUTCFullYear(), y.getUTCMonth(), y.getUTCDate()), t = Date.now();
     return t >= g.dogus && t < g.batis ? 'gunduz' : 'gece';
@@ -129,11 +130,56 @@
 
   var GUNES_IKON = '<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2.5M12 19.5V22M2 12h2.5M19.5 12H22M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></g></svg>';
   var AY_IKON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4 8.5 8.5 0 1 0 20 14.5z" fill="currentColor"/></svg>';
+  var PALET_IKON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0 0 18c1.2 0 1.8-.8 1.8-1.7 0-.5-.2-.9-.5-1.2-.3-.3-.5-.7-.5-1.2 0-.9.8-1.7 1.7-1.7H16.6A4.4 4.4 0 0 0 21 10.8C21 6.5 17 3 12 3z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="7.5" cy="11" r="1.4" fill="currentColor"/><circle cx="10" cy="7.3" r="1.4" fill="currentColor"/><circle cx="14.5" cy="7.3" r="1.4" fill="currentColor"/><circle cx="17.2" cy="10.6" r="1.4" fill="currentColor"/></svg>';
+  // Seçilebilir görünümler: [anahtar, ad, açıklama, örnek renkler (zemin, kart, metin, vurgu)]
+  var TEMALAR = [
+    ['oto', 'Otomatik', 'Kuşadası\'nda güneş doğunca gündüz, batınca gece', null],
+    ['gunduz', 'Gündüz', 'Açık, kâğıt rengi', ['#F5EFE2', '#FFFFFF', '#1E2A32', '#A4502E']],
+    ['gece', 'Gece', 'Yumuşak koyu, mavimsi', ['#2E3842', '#3C4854', '#ECE5D6', '#EE9F78']],
+    ['gri', 'Açık gri', 'Softimage tonlarında nötr gri', ['#B9B9B9', '#D2D2D2', '#111111', '#7E3511']],
+    ['grafit', 'Koyu gri', 'Softimage tonlarında grafit', ['#3B3B3B', '#4A4A4A', '#E4E4E4', '#F0A645']]
+  ];
+  function temaAdi(k) { for (var i = 0; i < TEMALAR.length; i++) if (TEMALAR[i][0] === k) return TEMALAR[i][1]; return ''; }
   function temaDugme(b) {
     var su = html.getAttribute('data-tema');
-    b.innerHTML = (su === 'gece' ? AY_IKON : GUNES_IKON) + '<span class="tema-ad">' + (secim === 'oto' ? 'Otomatik' : su === 'gece' ? 'Gece' : 'Gündüz') + '</span>';
-    b.title = secim === 'oto' ? 'Kuşadası\'nda güneş doğunca gündüz, batınca gece görünümü. Değiştirmek için tıklayın.' : 'Görünümü değiştir';
-    b.setAttribute('aria-label', 'Görünüm: ' + b.textContent);
+    b.innerHTML = (secim === 'oto' ? (su === 'gece' ? AY_IKON : GUNES_IKON) : PALET_IKON) + '<span class="tema-ad">' + temaAdi(secim) + '</span>';
+    b.title = 'Görünüm (renk teması) seçin';
+    b.setAttribute('aria-label', 'Görünüm: ' + temaAdi(secim) + '. Değiştirmek için açın');
+  }
+  function ornek(r) {
+    if (!r) return '<span class="tema-ornek oto"><i style="background:#F5EFE2"></i><i style="background:#2E3842"></i></span>';
+    return '<span class="tema-ornek" style="background:' + r[0] + ';border-color:' + r[2] + '33"><i style="background:' + r[1] + '"></i><b style="background:' + r[2] + '"></b><b style="background:' + r[3] + '"></b></span>';
+  }
+  function temaSecici(kap, btn) {
+    var menu = document.createElement('div');
+    menu.className = 'tema-menu'; menu.id = 'tema-menu'; menu.setAttribute('role', 'menu'); menu.hidden = true;
+    menu.innerHTML = '<div class="tema-menu-bas">Görünüm</div>' + TEMALAR.map(function (t) {
+      return '<button type="button" role="menuitemradio" data-k="' + t[0] + '">' + ornek(t[3]) +
+        '<span class="tema-yazi"><b>' + t[1] + '</b><small>' + t[2] + '</small></span></button>';
+    }).join('');
+    kap.appendChild(menu);
+    btn.setAttribute('aria-haspopup', 'menu'); btn.setAttribute('aria-controls', 'tema-menu'); btn.setAttribute('aria-expanded', 'false');
+    function isaretle() {
+      menu.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-checked', b.dataset.k === secim ? 'true' : 'false'); });
+    }
+    function ac(acik) {
+      menu.hidden = !acik; btn.setAttribute('aria-expanded', acik ? 'true' : 'false');
+      if (acik) { isaretle(); var s = menu.querySelector('[aria-checked="true"]'); if (s) s.focus(); }
+    }
+    btn.addEventListener('click', function (e) { e.stopPropagation(); ac(menu.hidden); });
+    menu.addEventListener('click', function (e) {
+      var b = e.target.closest('button[data-k]'); if (!b) return;
+      secim = b.dataset.k;
+      try { if (secim === 'oto') localStorage.removeItem(ANAHTAR); else localStorage.setItem(ANAHTAR, secim); } catch (er) {}
+      temaUygula(); temaDugme(btn); ac(false); btn.focus();
+    });
+    document.addEventListener('click', function (e) { if (!menu.hidden && !menu.contains(e.target)) ac(false); });
+    menu.addEventListener('keydown', function (e) {
+      var l = Array.prototype.slice.call(menu.querySelectorAll('button')), i = l.indexOf(document.activeElement);
+      if (e.key === 'Escape') { ac(false); btn.focus(); }
+      else if (e.key === 'ArrowDown') { e.preventDefault(); l[(i + 1) % l.length].focus(); }
+      else if (e.key === 'ArrowUp') { e.preventDefault(); l[(i - 1 + l.length) % l.length].focus(); }
+    });
   }
 
   // ---- Sayfa hazır olunca ----
@@ -152,15 +198,7 @@
     serit.insertAdjacentElement('afterend', mb);
     var btn = serit.querySelector('.tema-btn');
     temaDugme(btn);
-    btn.addEventListener('click', function () {
-      var su = html.getAttribute('data-tema');
-      // Otomatik → karşıt tema → diğer tema → otomatik
-      if (secim === 'oto') secim = su === 'gece' ? 'gunduz' : 'gece';
-      else if (secim === (otoTema() === 'gece' ? 'gunduz' : 'gece')) secim = otoTema();
-      else secim = 'oto';
-      try { if (secim === 'oto') localStorage.removeItem(ANAHTAR); else localStorage.setItem(ANAHTAR, secim); } catch (e) {}
-      temaUygula(); temaDugme(btn);
-    });
+    temaSecici(serit.querySelector('.ic'), btn);
 
     var tarihEl = serit.querySelector('.tarih'), saatEl = serit.querySelector('.saat'),
       ayEl = serit.querySelector('.ay'), gunesYazi = '', sonDakika = -1, sonGun = '';

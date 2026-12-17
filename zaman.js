@@ -188,6 +188,7 @@
     var kutu = document.getElementById('ay-takvimi');
     if (kutu) takvim(kutu);
     var bg = document.querySelector('#bugun-gok .bg-icerik');
+    document.querySelectorAll('.maarif').forEach(maarif);
     if (bg) bugunGok(bg);
   }
 
@@ -439,6 +440,56 @@
       var f = fotolar && (fotolar[ts] || fotolar[ts.slice(5)]);
       if (f) el.insertAdjacentHTML('afterbegin', '<a href="' + KOK + 'takvim.html" class="bg-foto"><img src="' + fotoYol(f.kucuk || f.img) + '" alt="' + String(f.aciklama || 'Günün resmi').replace(/"/g, '&quot;') + '" loading="lazy"></a>');
     });
+  }
+
+  // ---- Saatli Maarif yaprağı: miladi, hicri, rumi tarih, Kasım/Hızır günü, ezan vakitleri (Diyanet) ----
+  var RUMI_AY = ['Kânunusani', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Teşrinievvel', 'Teşrinisani', 'Kânunuevvel'];
+  function rumi(y, a, g) {
+    // Miladi (Gregoryen) tarihten Jülyen tarihe, sonra Rumi yıl (Mart başı, Jülyen yıl − 584)
+    var jd = Math.floor(Date.UTC(y, a, g) / 86400000) + 2440588;
+    var c = jd + 32082, d = Math.floor((4 * c + 3) / 1461), e = c - Math.floor(1461 * d / 4), m = Math.floor((5 * e + 2) / 153);
+    var gun = e - Math.floor((153 * m + 2) / 5) + 1, ay = m + 3 - 12 * Math.floor(m / 10), yil = d - 4800 + Math.floor(m / 10);
+    return { g: gun, a: ay - 1, y: yil - (ay >= 3 ? 584 : 585) };
+  }
+  function kasimHizir(y, a, g) {
+    var t = Date.UTC(y, a, g), gun = 86400000;
+    var hizir = Date.UTC(y, 4, 6), kasim = Date.UTC(y, 10, 8);
+    if (t >= hizir && t < kasim) return 'Hızır ' + (Math.round((t - hizir) / gun) + 1);
+    var k = t >= kasim ? kasim : Date.UTC(y - 1, 10, 8);
+    return 'Kasım ' + (Math.round((t - k) / gun) + 1);
+  }
+  var VAKIT_ADRES = 'https://ezanvakti.emushaf.net/vakitler/9263'; // Diyanet, Kuşadası (ilçe 9263)
+  function vakitler(bitti) {
+    var bugun = yerel(Date.now()), anahtar = iki(bugun.getUTCDate()) + '.' + iki(bugun.getUTCMonth() + 1) + '.' + bugun.getUTCFullYear();
+    function bul(liste) { return (liste || []).filter(function (x) { return x.MiladiTarihKisa === anahtar; })[0]; }
+    var bellek = null;
+    try { bellek = JSON.parse(localStorage.getItem('kuyeta-vakit') || 'null'); } catch (e) {}
+    var v = bellek && bul(bellek);
+    if (v) return bitti(v);
+    if (!window.fetch) return bitti(null);
+    fetch(VAKIT_ADRES).then(function (r) { return r.ok ? r.json() : null; }).then(function (liste) {
+      var v = bul(liste);
+      if (v) try { localStorage.setItem('kuyeta-vakit', JSON.stringify(liste)); } catch (e) {}
+      bitti(v || null);
+    }).catch(function () { bitti(null); });
+  }
+  function maarif(el) {
+    var y = yerel(Date.now()), yil = y.getUTCFullYear(), ay = y.getUTCMonth(), g = y.getUTCDate();
+    var r = rumi(yil, ay, g), hicriYedek = '';
+    try { hicriYedek = new Intl.DateTimeFormat('tr-TR-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(Date.UTC(yil, ay, g, 12))).replace(/^Hicri\s*/i, '').replace(/\s*AH$/, '').replace(/^0/, ''); } catch (e) {}
+    function yaz(v) {
+      var hicri = v ? v.HicriTarihUzun : hicriYedek;
+      var vk = v ? [['İmsak', v.Imsak], ['Güneş', v.Gunes], ['Öğle', v.Ogle], ['İkindi', v.Ikindi], ['Akşam', v.Aksam], ['Yatsı', v.Yatsi]] : [];
+      el.innerHTML = '<span class="m-ad">Saatli Maarif</span>' +
+        '<span class="m-miladi">' + g + ' ' + AYLAR[ay] + '<span class="m-yil"> ' + yil + '</span><span class="m-gun"> ' + GUNLER[y.getUTCDay()] + '</span></span>' +
+        (hicri ? '<span class="m-hicri" title="Hicrî tarih' + (v ? ' (Diyanet)' : '') + '">' + hicri + '</span>' : '') +
+        '<span class="m-rumi" title="Rumî tarih">Rumî ' + r.g + ' ' + RUMI_AY[r.a] + ' ' + r.y + '</span>' +
+        '<span class="m-kasim">' + kasimHizir(yil, ay, g) + '</span>' +
+        (vk.length ? '<span class="m-vakit" title="Ezan vakitleri, Kuşadası (Diyanet)">' + vk.map(function (x, i) {
+          return '<span class="v' + i + '">' + x[0] + ' <b>' + x[1].replace(':', '.') + '</b></span>'; }).join('') + '</span>' : '');
+    }
+    yaz(null);
+    vakitler(yaz);
   }
 
   window.kuyetaAy = { ayDurum: ayDurum, evreler: evreler, gunes: gunes };

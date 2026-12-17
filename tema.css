@@ -210,14 +210,27 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 /* Saatli Maarif şeridi */
 .maarif{display:flex;align-items:baseline;gap:0;white-space:nowrap;overflow:hidden;font-size:14px;line-height:1.6;color:var(--soluk);border-top:1px solid var(--cizgi2);border-bottom:1px solid var(--cizgi2);padding:8px 0;min-height:40px;box-sizing:border-box}
 .maarif>span{flex:none}
-.maarif>span+span::before{content:"·";margin:0 10px;color:var(--cizgi2)}
+.maarif>span+span::before{content:"·";margin:0 9px;color:var(--cizgi2)}
 .maarif .m-ad{color:var(--vurgu);font-weight:500}
 .maarif .m-miladi{color:var(--metin);font-weight:500}
 .maarif .m-vakit span+span{margin-left:12px}
 .maarif .m-vakit b{font-weight:500;color:var(--metin)}
-.maarif .m-ad{display:none}.maarif .m-ad+span::before{content:none}
+.maarif .m-ad,.maarif .m-gun{display:none}.maarif .m-ad+span::before{content:none}
 @media(max-width:1180px){.maarif .m-gun{display:none}}
 @media(max-width:1100px){.maarif .m-rumi,.maarif .m-yil{display:none}}
 @media(max-width:820px){.maarif .m-vakit .v1,.maarif .m-vakit .v2,.maarif .m-vakit .v3,.maarif .m-vakit .v5{display:none}.maarif .m-gun{display:none}}
 @media(max-width:520px){.maarif{font-size:14px}.maarif .m-kasim{display:none}.maarif>span+span::before{margin:0 6px}.maarif .m-vakit span+span{margin-left:8px}}
 @media(max-width:400px){.maarif .m-hicri{font-size:14px}.maarif .m-vakit .v0{display:none}}
+.maarif{cursor:pointer}
+.maarif:hover,.maarif:focus-visible{color:var(--metin)}
+.maarif .m-ac{margin-left:auto;padding:0 3px 0 8px}
+.maarif .m-ac::before{content:""!important;margin:0!important;display:inline-block;width:7px;height:7px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.maarif[aria-expanded="true"] .m-ac::before{transform:translateY(0) rotate(-135deg)}
+.maarif-yaprak{display:grid;grid-template-columns:repeat(3,1fr);gap:16px 32px;padding:16px 0;border-bottom:1px solid var(--cizgi2);font-size:16px}
+.maarif-yaprak[hidden]{display:none}
+.maarif-yaprak h5{margin:0 0 6px;font-size:14px;font-weight:500;color:var(--vurgu)}
+.maarif-yaprak p{margin:0;line-height:1.6;text-align:left}
+.maarif-yaprak b{font-weight:500}
+.maarif-yaprak .soluk{color:var(--soluk);font-size:14px}
+.maarif-yaprak .yaprak-not{grid-column:1 / -1;font-size:14px;color:var(--soluk)}
+@media(max-width:640px){.maarif-yaprak{grid-template-columns:1fr 1fr}.maarif-yaprak>div:first-child{grid-column:1 / -1}}

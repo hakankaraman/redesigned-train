@@ -473,6 +473,72 @@
       bitti(v || null);
     }).catch(function () { bitti(null); });
   }
+
+  // ---- Saatli Maarif yaprağı: halk takvimi, günün yemeği, isim önerisi ----
+  // Halk takvimi: Zemheri/Hamsin/cemre tarihleri yaygın halk takviminden (Milli Gazete, 2026-27);
+  // adı olan fırtınalar Wikiderya "Fırtına Takvimi"nden. Tarihler kaynağa göre bir iki gün oynayabilir.
+  var HALK = {
+    '01-09': 'Zemheri fırtınası', '01-31': 'Hamsin başlar (50 gün)', '02-20': 'Birinci cemre havaya düşer',
+    '02-27': 'İkinci cemre suya düşer', '03-06': 'Üçüncü cemre toprağa düşer', '03-11': 'Kocakarı soğukları (berdelacûz) başlar',
+    '03-21': 'Nevruz', '03-24': 'Kozkavuran fırtınası', '03-26': 'Çardak fırtınası', '04-07': 'Kırlangıç fırtınası',
+    '04-18': 'Kuğu fırtınası', '05-04': 'Çiçek fırtınası', '05-06': 'Hıdırellez, Hızır günleri başlar', '05-16': 'Filizkıran fırtınası',
+    '05-22': 'Ülker fırtınası', '06-21': 'Yılın en uzun günü', '06-22': 'Gündönümü fırtınası', '06-27': 'Kızılerik fırtınası',
+    '07-01': 'Yaprak fırtınası', '07-09': 'Çark dönümü fırtınası', '07-26': 'Karaerik fırtınası', '08-31': 'Mercan fırtınası',
+    '09-06': 'Bıldırcın geçimi fırtınası', '09-13': 'Çaylak fırtınası', '09-24': 'Kestane karası fırtınası',
+    '10-01': 'Turna geçimi fırtınası', '10-04': 'Kuş geçimi fırtınası', '10-19': 'Bağbozumu fırtınası', '10-28': 'Balık fırtınası',
+    '11-08': 'Kasım günleri başlar', '11-17': 'Koç katımı fırtınası', '11-24': 'Ülker dönümü fırtınası',
+    '12-10': 'Karakış fırtınası', '12-21': 'Yılın en uzun gecesi, gündönümü fırtınası', '12-22': 'Zemheri (erbain) başlar (40 gün)'
+  };
+  var YEMEK = { // mevsime göre: çorba, ana yemek, yanında, tatlı/meyve
+    kis: [['Ezogelin çorbası', 'Tarhana çorbası', 'Mercimek çorbası', 'Yayla çorbası', 'Paça çorbası', 'Şehriye çorbası', 'Toyga çorbası'],
+      ['Kuru fasulye', 'Etli nohut', 'Zeytinyağlı pırasa', 'Zeytinyağlı kereviz', 'Lahana sarması', 'Fırında hamsi', 'Karnabahar graten', 'Etli ıspanak', 'Ispanaklı börek', 'Tavuklu pilav', 'Fırında levrek'],
+      ['Pirinç pilavı', 'Bulgur pilavı', 'Turşu', 'Roka salatası', 'Cacık', 'Havuç tarator'],
+      ['Ayva tatlısı', 'Sütlaç', 'İrmik helvası', 'Portakal', 'Kabak tatlısı']],
+    bahar: [['Mercimek çorbası', 'Yayla çorbası', 'Şehriye çorbası', 'Domates çorbası', 'Ezogelin çorbası', 'Tavuk suyu çorba', 'Sebze çorbası'],
+      ['Zeytinyağlı enginar', 'Taze bakla', 'Kuzu tandır', 'Ebegümeci kavurma', 'Arapsaçı', 'Şevketibostan', 'Radika salatası ile köfte', 'Kuşkonmaz', 'Zeytinyağlı börülce', 'Otlu börek', 'Fırında barbunya'],
+      ['Pirinç pilavı', 'Bulgur pilavı', 'Cacık', 'Yeşil salata', 'Turp otu salatası', 'Semizotu salatası'],
+      ['Sütlaç', 'Muhallebi', 'Çilek', 'Revani', 'Erik']],
+    yaz: [['Soğuk cacık', 'Domates çorbası', 'Yayla çorbası', 'Mercimek çorbası', 'Şehriye çorbası', 'Ayran aşı', 'Sebze çorbası'],
+      ['Zeytinyağlı taze fasulye', 'İmam bayıldı', 'Karnıyarık', 'Biber dolması', 'Kabak çiçeği dolması', 'Barbunya pilaki', 'Izgara sardalye', 'Bamya', 'Türlü', 'Kabak mücver', 'Izgara köfte'],
+      ['Pirinç pilavı', 'Bulgur pilavı', 'Çoban salatası', 'Cacık', 'Piyaz', 'Semizotu salatası'],
+      ['Karpuz', 'Kavun', 'İncir', 'Keşkül', 'Üzüm']],
+    guz: [['Tarhana çorbası', 'Mercimek çorbası', 'Ezogelin çorbası', 'Yayla çorbası', 'Domates çorbası', 'Şehriye çorbası', 'Tavuk suyu çorba'],
+      ['Etli bamya', 'Zeytinyağlı pırasa', 'Etli kuru fasulye', 'Mantar sote', 'Patlıcan musakka', 'Fırında palamut', 'Ispanak yemeği', 'Etli nohut', 'Lahana dolması', 'Kabak yemeği', 'Tavuk sote'],
+      ['Pirinç pilavı', 'Bulgur pilavı', 'Cacık', 'Turşu', 'Mevsim salatası', 'Piyaz'],
+      ['Ayva tatlısı', 'Kabak tatlısı', 'Nar', 'Aşure', 'Sütlaç']]
+  };
+  var KIZ = ['Ayşe', 'Elif', 'Zeynep', 'Fatma', 'Emine', 'Hatice', 'Meryem', 'Melek', 'Nazlı', 'Gül', 'Sevgi', 'Leyla', 'Selin', 'Defne', 'Deniz',
+    'Ece', 'Ela', 'Esra', 'Feride', 'Gönül', 'Hülya', 'İpek', 'Lale', 'Nilüfer', 'Nermin', 'Pınar', 'Rabia', 'Saadet', 'Sema', 'Serap',
+    'Şule', 'Tülay', 'Yasemin', 'Zehra', 'Aylin', 'Belgin', 'Cemile', 'Dilek', 'Ebru', 'Filiz', 'Gülsüm', 'Hande', 'Işıl', 'Kevser',
+    'Mine', 'Neslihan', 'Özlem', 'Reyhan', 'Sevim', 'Şükran', 'Tuba', 'Ümran', 'Vildan', 'Yıldız', 'Zübeyde', 'Asiye', 'Berrin', 'Canan',
+    'Duygu', 'Eda', 'Fadime'];
+  var ERKEK = ['Ahmet', 'Mehmet', 'Mustafa', 'Ali', 'Hasan', 'Hüseyin', 'İbrahim', 'İsmail', 'Osman', 'Yusuf', 'Ömer', 'Murat', 'Kemal', 'Emre',
+    'Deniz', 'Ege', 'Kaan', 'Can', 'Cem', 'Barış', 'Burak', 'Doğan', 'Erdem', 'Fikret', 'Gökhan', 'Halil', 'İlhan', 'Kerem', 'Levent',
+    'Mert', 'Nazım', 'Orhan', 'Rıza', 'Selim', 'Şükrü', 'Tarık', 'Umut', 'Volkan', 'Yavuz', 'Zeki', 'Ayhan', 'Bülent', 'Cengiz', 'Dursun',
+    'Ercan', 'Ferit', 'Hakan', 'İlker', 'Kadir', 'Metin', 'Necati', 'Oğuz', 'Recep', 'Sinan', 'Turgut', 'Uğur', 'Vedat', 'Yılmaz', 'Zafer'];
+  function yilGunu(y, a, g) { return Math.round((Date.UTC(y, a, g) - Date.UTC(y, 0, 1)) / 86400000); }
+  function donem(y, a, g) { // Zemheri 22 Ara–30 Oca, Hamsin 31 Oca'dan 50 gün
+    var t = Date.UTC(y, a, g), gun = 86400000, z = t >= Date.UTC(y, 11, 22) ? Date.UTC(y, 11, 22) : Date.UTC(y - 1, 11, 22);
+    var n = Math.round((t - z) / gun) + 1;
+    if (n <= 40) return 'Zemheri ' + n + '. gün';
+    var h = Math.round((t - Date.UTC(y, 0, 31)) / gun) + 1;
+    if (h >= 1 && h <= 50) return 'Hamsin ' + h + '. gün';
+    return '';
+  }
+  function yaprak(y, a, g) {
+    var k = iki(a + 1) + '-' + iki(g), bugun = HALK[k], d = donem(y, a, g), sira = '';
+    if (!bugun) for (var i = 1; i < 60 && !sira; i++) {
+      var s = new Date(Date.UTC(y, a, g + i)), kk = iki(s.getUTCMonth() + 1) + '-' + iki(s.getUTCDate());
+      if (HALK[kk]) sira = s.getUTCDate() + ' ' + AYLAR[s.getUTCMonth()] + ': ' + HALK[kk];
+    }
+    var m = YEMEK[a <= 1 || a === 11 ? 'kis' : a <= 4 ? 'bahar' : a <= 7 ? 'yaz' : 'guz'], n = yilGunu(y, a, g) + y;
+    var yemek = m.map(function (l, j) { return l[(n * (j + 1) + j * 3) % l.length]; });
+    return '<div><h5>Halk takviminde</h5><p>' + (bugun ? '<b>' + bugun + '</b>' : '') + (bugun && d ? '<br>' : '') + (d ? d : '') +
+      (sira ? (bugun || d ? '<br>' : '') + '<span class="soluk">Sıradaki ' + sira + '</span>' : '') + '</p></div>' +
+      '<div><h5>Günün yemeği</h5><p>' + yemek.join('<br>') + '</p></div>' +
+      '<div><h5>İsim önerisi</h5><p>Kız: <b>' + KIZ[n % KIZ.length] + '</b><br>Erkek: <b>' + ERKEK[(n * 7) % ERKEK.length] + '</b></p></div>' +
+      '<p class="yaprak-not">Halk takvimi tarihleri yaygın halk takviminden ve Wikiderya fırtına takviminden alınmıştır; kaynağa göre bir iki gün oynayabilir.</p>';
+  }
   function maarif(el) {
     var y = yerel(Date.now()), yil = y.getUTCFullYear(), ay = y.getUTCMonth(), g = y.getUTCDate();
     var r = rumi(yil, ay, g), hicriYedek = '';
@@ -486,8 +552,19 @@
         '<span class="m-rumi" title="Rumî tarih">Rumî ' + r.g + ' ' + RUMI_AY[r.a] + ' ' + r.y + '</span>' +
         '<span class="m-kasim">' + kasimHizir(yil, ay, g) + '</span>' +
         (vk.length ? '<span class="m-vakit" title="Ezan vakitleri, Kuşadası (Diyanet)">' + vk.map(function (x, i) {
-          return '<span class="v' + i + '">' + x[0] + ' <b>' + x[1].replace(':', '.') + '</b></span>'; }).join('') + '</span>' : '');
+          return '<span class="v' + i + '">' + x[0] + ' <b>' + x[1].replace(':', '.') + '</b></span>'; }).join('') + '</span>' : '') +
+        '<span class="m-ac" aria-hidden="true"></span>';
     }
+    var yp = document.createElement('div');
+    yp.className = 'maarif-yaprak'; yp.id = 'maarif-yaprak-' + Math.random().toString(36).slice(2, 7); yp.hidden = true;
+    yp.innerHTML = yaprak(yil, ay, g);
+    el.parentNode.insertBefore(yp, el.nextSibling);
+    el.setAttribute('role', 'button'); el.tabIndex = 0;
+    el.setAttribute('aria-expanded', 'false'); el.setAttribute('aria-controls', yp.id);
+    el.title = 'Günün yaprağını aç: halk takvimi, yemek, isim önerisi';
+    function cevir() { yp.hidden = !yp.hidden; el.setAttribute('aria-expanded', String(!yp.hidden)); }
+    el.addEventListener('click', cevir);
+    el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); cevir(); } });
     yaz(null);
     vakitler(yaz);
   }

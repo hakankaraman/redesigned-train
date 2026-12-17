@@ -1,4 +1,4 @@
-// Kuşadası saati, ay evresi, ay takvimi ve renk temaları (otomatik, gündüz, gece, açık gri, koyu gri).
+// Kuşadası saati, ay evresi, ay takvimi ve renk temaları (otomatik, gündüz, gece, gül, gri, saman, adaçayı).
 // Hesaplar tarayıcıda yapılır (Meeus, Astronomical Algorithms); Türkiye saati UTC+3.
 (function () {
   var ENLEM = 37.8579, BOYLAM = 27.2610, SAAT_FARKI = 3;
@@ -120,7 +120,7 @@
   // ---- Tema ----
   var html = document.documentElement, ANAHTAR = 'kuyeta-tema', secim = 'oto';
   try { secim = localStorage.getItem(ANAHTAR) || 'oto'; } catch (e) {}
-  if (!/^(oto|gunduz|gece|gri|grafit)$/.test(secim)) secim = 'oto';
+  if (!/^(oto|gunduz|gece|gul|gri|saman|adacayi)$/.test(secim)) secim = 'oto';
   function otoTema() {
     var y = yerel(Date.now()), g = gunes(y.getUTCFullYear(), y.getUTCMonth(), y.getUTCDate()), t = Date.now();
     return t >= g.dogus && t < g.batis ? 'gunduz' : 'gece';
@@ -136,8 +136,10 @@
     ['oto', 'Otomatik', 'Kuşadası\'nda güneş doğunca gündüz, batınca gece', null],
     ['gunduz', 'Gündüz', 'Açık, kâğıt rengi', ['#F5EFE2', '#FFFFFF', '#1E2A32', '#A4502E']],
     ['gece', 'Gece', 'Yumuşak koyu, mavimsi', ['#2E3842', '#3C4854', '#ECE5D6', '#EE9F78']],
-    ['gri', 'Açık gri', 'Softimage tonlarında nötr gri', ['#B9B9B9', '#D2D2D2', '#111111', '#7E3511']],
-    ['grafit', 'Koyu gri', 'Softimage tonlarında grafit', ['#3B3B3B', '#4A4A4A', '#E4E4E4', '#F0A645']]
+    ['gul', 'Gül', 'Yumuşak pembe', ['#F3E4E6', '#FFF8F8', '#3A2328', '#A13D5C']],
+    ['gri', 'Gri', 'Softimage tonlarında yumuşak gri', ['#DADAD8', '#F1F1EF', '#1C1C1C', '#8A4A14']],
+    ['saman', 'Saman', 'Yumuşak sarı', ['#F6EDC9', '#FFFBEA', '#2F2A14', '#8A5500']],
+    ['adacayi', 'Adaçayı', 'Yumuşak yeşil', ['#E3ECDF', '#F8FBF6', '#1D2B1F', '#3A6B45']]
   ];
   function temaAdi(k) { for (var i = 0; i < TEMALAR.length; i++) if (TEMALAR[i][0] === k) return TEMALAR[i][1]; return ''; }
   function temaDugme(b) {

@@ -1,4 +1,4 @@
-/* Renk temaları: gündüz (sitenin özgün renkleri), gece (yumuşak koyu), açık gri ve koyu gri (Softimage arayüz tonları) */
+/* Renk temaları: gündüz (sitenin özgün renkleri), gece (yumuşak koyu) ve yumuşak açık paletler: gül, gri (Softimage), saman, adaçayı */
 :root{
   --zemin:#F5EFE2;--yuzey:#FBF7EE;--kart:#FFFFFF;--koyu-bant:#1E2A32;--yer:#E6DCC6;--yer2:#D9CDB4;--bant:#EDE4D0;
   --metin:#1E2A32;--metin2:#3F4B54;--soluk:#5B6770;--kahve:#7A5A2A;
@@ -15,26 +15,39 @@ html[data-tema="gece"]{
   --ay-isik:#F4E6BC;--ay-golge:#1F272E;
   color-scheme:dark;
 }
-html[data-tema="gri"]{
-  --zemin:#B9B9B9;--yuzey:#C6C6C6;--kart:#D2D2D2;--koyu-bant:#3A3A3A;--yer:#A9A9A9;--yer2:#9C9C9C;--bant:#ABABAB;
-  --metin:#111111;--metin2:#262626;--soluk:#383838;--kahve:#4A3518;
-  --vurgu:#7E3511;--vurgu-zemin:#9A4A22;--link:#123A63;--link-hover:#0A2440;--dugme:#2B4E73;
-  --cizgi:#9A9A9A;--cizgi2:#808080;--cizgi-ince:#AAAAAA;
-  --ay-isik:#F2F2F2;--ay-golge:#5A5A5A;
+html[data-tema="gul"]{
+  --zemin:#F3E4E6;--yuzey:#F8EDEE;--kart:#FFF8F8;--koyu-bant:#3A2328;--yer:#E6CDD1;--yer2:#DBBEC3;--bant:#EBD6D9;
+  --metin:#3A2328;--metin2:#523840;--soluk:#6A4C55;--kahve:#7A4050;
+  --vurgu:#A13D5C;--vurgu-zemin:#A13D5C;--link:#6A2C55;--link-hover:#4A1D3B;--dugme:#8A3A5C;
+  --cizgi:#DCC2C7;--cizgi2:#C8A6AD;--cizgi-ince:#E8D3D6;--ay-isik:#FFF3E8;--ay-golge:#7A5C64;
+  --tatil-zemin:#F6D0D7;--tatil:#A13D5C;--evre-zemin:#EADFE8;--hv-gunes:#A8650A;--hv-bulut:#7A6A70;--hv-yagmur:#3F6A9A;--hv-kar:#5A86A8;--sicak:#A13D5C;--soguk:#3F6A9A;
   color-scheme:light;
 }
-html[data-tema="grafit"]{
-  --zemin:#3B3B3B;--yuzey:#444444;--kart:#4A4A4A;--koyu-bant:#2A2A2A;--yer:#555555;--yer2:#5C5C5C;--bant:#323232;
-  --metin:#E4E4E4;--metin2:#D0D0D0;--soluk:#B2B2B2;--kahve:#E2C27E;
-  --vurgu:#F0A645;--vurgu-zemin:#8E5216;--link:#8FC3EE;--link-hover:#BADBF6;--dugme:#3D6A92;
-  --cizgi:#585858;--cizgi2:#6E6E6E;--cizgi-ince:#4E4E4E;
-  --ay-isik:#EDEDED;--ay-golge:#1E1E1E;
-  color-scheme:dark;
+html[data-tema="gri"]{
+  --zemin:#DADAD8;--yuzey:#E4E4E2;--kart:#F1F1EF;--koyu-bant:#2E2E2E;--yer:#C8C8C6;--yer2:#BBBBB9;--bant:#CFCFCD;
+  --metin:#1C1C1C;--metin2:#333333;--soluk:#4D4D4D;--kahve:#5A4428;
+  --vurgu:#8A4A14;--vurgu-zemin:#8A4A14;--link:#1E4A75;--link-hover:#12304F;--dugme:#2F5478;
+  --cizgi:#C3C3C1;--cizgi2:#A6A6A4;--cizgi-ince:#D0D0CE;--ay-isik:#FAFAFA;--ay-golge:#6A6A6A;
+  --tatil-zemin:#EDD9CB;--tatil:#8A4A14;--evre-zemin:#D3D8D6;--hv-gunes:#9A6500;--hv-bulut:#5E5E5E;--hv-yagmur:#2D5E8C;--hv-kar:#4A7A9A;--sicak:#8A4A14;--soguk:#2D5E8C;
+  color-scheme:light;
+}
+html[data-tema="saman"]{
+  --zemin:#F6EDC9;--yuzey:#FAF3D8;--kart:#FFFBEA;--koyu-bant:#2F2A14;--yer:#E8D9A4;--yer2:#DCCB8E;--bant:#EFE2B2;
+  --metin:#2F2A14;--metin2:#48401F;--soluk:#5E5430;--kahve:#6E5418;
+  --vurgu:#8A5500;--vurgu-zemin:#8A5500;--link:#1F4F66;--link-hover:#143545;--dugme:#1F4F66;
+  --cizgi:#DCCB92;--cizgi2:#C6B171;--cizgi-ince:#E9DDB0;--ay-isik:#FFF8DC;--ay-golge:#6E6440;
+  --tatil-zemin:#F3D6B0;--tatil:#9A4A12;--evre-zemin:#E8E6C6;--hv-gunes:#9A6000;--hv-bulut:#6E6A58;--hv-yagmur:#2F6488;--hv-kar:#4F86A6;--sicak:#9A4A12;--soguk:#2F6488;
+  color-scheme:light;
+}
+html[data-tema="adacayi"]{
+  --zemin:#E3ECDF;--yuzey:#ECF2E8;--kart:#F8FBF6;--koyu-bant:#1D2B1F;--yer:#CBDBC4;--yer2:#BCCEB4;--bant:#D6E3D0;
+  --metin:#1D2B1F;--metin2:#344536;--soluk:#4A5D4C;--kahve:#5A5A28;
+  --vurgu:#94482A;--vurgu-zemin:#3A6B45;--link:#2D5A3A;--link-hover:#1C3D26;--dugme:#3A6B45;
+  --cizgi:#C3D3BB;--cizgi2:#A6BC9C;--cizgi-ince:#D3E0CD;--ay-isik:#FBFBEF;--ay-golge:#5E7060;
+  --tatil-zemin:#F0DACB;--tatil:#94482A;--evre-zemin:#D3E2DA;--hv-gunes:#9A6500;--hv-bulut:#5E6A60;--hv-yagmur:#2D5E8C;--hv-kar:#4A7A9A;--sicak:#94482A;--soguk:#2D5E8C;
+  color-scheme:light;
 }
 html[data-tema="gece"] mark{color:#1E2A32!important}
-html[data-tema="grafit"] mark{color:#1E1E1E!important}
-html[data-tema="grafit"] img{filter:brightness(.94)}
-html[data-tema="grafit"] input::placeholder{color:#B2B2B2}
 html[data-tema="gece"] img{filter:brightness(.94)}
 html[data-tema="gece"] input::placeholder{color:#AFB7BD}
 
@@ -107,8 +120,6 @@ h1,h2,h3{letter-spacing:-.005em}
 
 /* Ay takvimi: renkli gün kutuları, seçili gün */
 :root{--tatil-zemin:#F7E4D9;--tatil:#B4502B;--evre-zemin:#EEF0E6;--hv-gunes:#D39221;--hv-bulut:#7C8A95;--hv-yagmur:#3F7FB4;--hv-kar:#6FA6C9;--sicak:#B4502B;--soguk:#3F7FB4}
-html[data-tema="gri"]{--tatil-zemin:#D9C2B4;--tatil:#7E3511;--evre-zemin:#C4C8BC;--hv-gunes:#8A5A00;--hv-bulut:#4A4A4A;--hv-yagmur:#1F4F7A;--hv-kar:#2C5E80;--sicak:#7E3511;--soguk:#1F4F7A}
-html[data-tema="grafit"]{--tatil-zemin:#57463A;--tatil:#F5B27A;--evre-zemin:#4A4F4A;--hv-gunes:#F2C057;--hv-bulut:#C4C4C4;--hv-yagmur:#8FC3EE;--hv-kar:#BCDDF2;--sicak:#F5B27A;--soguk:#8FC3EE}
 html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A4650;--hv-gunes:#F0BC57;--hv-bulut:#B9C3CA;--hv-yagmur:#8EC0EA;--hv-kar:#B7DAF0;--sicak:#F1A47E;--soguk:#9CCBEA}
 .ay-izgara .gun{font:inherit;color:var(--metin);cursor:pointer;justify-content:flex-start}
 .ay-izgara .gun:hover{border-color:var(--cizgi2)}
@@ -257,7 +268,7 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 .tema-menu{position:absolute;top:calc(100% + 4px);right:32px;z-index:40;width:280px;max-width:calc(100vw - 24px);background:var(--yuzey);border:1px solid var(--cizgi2);border-radius:10px;box-shadow:0 10px 28px rgba(0,0,0,.22);padding:6px;white-space:normal;display:flex;flex-direction:column;gap:2px}
 .tema-menu[hidden]{display:none}
 .tema-menu-bas{padding:6px 10px 4px;font-size:12px;font-weight:500;letter-spacing:.06em;text-transform:uppercase;color:var(--soluk)}
-.tema-menu button{display:flex;align-items:center;gap:12px;width:100%;min-height:48px;padding:6px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--metin);text-align:left;cursor:pointer;font:inherit}
+.tema-menu button{display:flex;align-items:center;gap:12px;width:100%;min-height:44px;padding:5px 10px;border:1px solid transparent;border-radius:8px;background:transparent;color:var(--metin);text-align:left;cursor:pointer;font:inherit}
 .tema-menu button:hover,.tema-menu button:focus-visible{background:var(--kart);outline:none;border-color:var(--cizgi)}
 .tema-menu button[aria-checked="true"]{border-color:var(--vurgu);background:var(--kart)}
 .tema-menu button[aria-checked="true"] .tema-yazi b::after{content:" ✓";color:var(--vurgu)}

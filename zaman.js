@@ -146,6 +146,10 @@
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');
     if (bant) bant.insertAdjacentElement('afterend', serit); else document.body.insertBefore(serit, document.body.firstChild);
+    var mb = document.createElement('div');
+    mb.className = 'maarif-bant';
+    mb.innerHTML = '<div class="ic"><div class="maarif" aria-label="Saatli Maarif: tarihler, ezan vakitleri, halk takvimi, günün yemeği, isim önerisi"></div></div>';
+    serit.insertAdjacentElement('afterend', mb);
     var btn = serit.querySelector('.tema-btn');
     temaDugme(btn);
     btn.addEventListener('click', function () {
@@ -525,48 +529,64 @@
     if (h >= 1 && h <= 50) return 'Hamsin ' + h + '. gün';
     return '';
   }
-  function yaprak(y, a, g) {
+  function halkYazi(y, a, g) {
     var k = iki(a + 1) + '-' + iki(g), bugun = HALK[k], d = donem(y, a, g), sira = '';
     if (!bugun) for (var i = 1; i < 60 && !sira; i++) {
       var s = new Date(Date.UTC(y, a, g + i)), kk = iki(s.getUTCMonth() + 1) + '-' + iki(s.getUTCDate());
       if (HALK[kk]) sira = s.getUTCDate() + ' ' + AYLAR[s.getUTCMonth()] + ': ' + HALK[kk];
     }
-    var m = YEMEK[a <= 1 || a === 11 ? 'kis' : a <= 4 ? 'bahar' : a <= 7 ? 'yaz' : 'guz'], n = yilGunu(y, a, g) + y;
-    var yemek = m.map(function (l, j) { return l[(n * (j + 1) + j * 3) % l.length]; });
-    return '<div><h5>Halk takviminde</h5><p>' + (bugun ? '<b>' + bugun + '</b>' : '') + (bugun && d ? '<br>' : '') + (d ? d : '') +
-      (sira ? (bugun || d ? '<br>' : '') + '<span class="soluk">Sıradaki ' + sira + '</span>' : '') + '</p></div>' +
-      '<div><h5>Günün yemeği</h5><p>' + yemek.join('<br>') + '</p></div>' +
-      '<div><h5>İsim önerisi</h5><p>Kız: <b>' + KIZ[n % KIZ.length] + '</b><br>Erkek: <b>' + ERKEK[(n * 7) % ERKEK.length] + '</b></p></div>' +
-      '<p class="yaprak-not">Halk takvimi tarihleri yaygın halk takviminden ve Wikiderya fırtına takviminden alınmıştır; kaynağa göre bir iki gün oynayabilir.</p>';
+    return [bugun ? '<b>' + bugun + '</b>' : '', d, sira ? 'Sıradaki ' + sira : ''].filter(Boolean);
   }
   function maarif(el) {
     var y = yerel(Date.now()), yil = y.getUTCFullYear(), ay = y.getUTCMonth(), g = y.getUTCDate();
-    var r = rumi(yil, ay, g), hicriYedek = '';
+    var r = rumi(yil, ay, g), hicriYedek = '', n = yilGunu(yil, ay, g) + yil;
     try { hicriYedek = new Intl.DateTimeFormat('tr-TR-u-ca-islamic-umalqura', { day: 'numeric', month: 'long', year: 'numeric' }).format(new Date(Date.UTC(yil, ay, g, 12))).replace(/^Hicri\s*/i, '').replace(/\s*AH$/, '').replace(/^0/, ''); } catch (e) {}
-    function yaz(v) {
+    var m = YEMEK[ay <= 1 || ay === 11 ? 'kis' : ay <= 4 ? 'bahar' : ay <= 7 ? 'yaz' : 'guz'];
+    var yemek = m.map(function (l, j) { return l[(n * (j + 1) + j * 3) % l.length]; });
+    function sp(c, x) { return '<span class="' + c + '">' + x + '</span>'; }
+    var sayfalar = [
+      '',
+      sp('m-baslik', 'Halk takviminde') + halkYazi(yil, ay, g).map(function (x) { return sp('m-oge', x); }).join(''),
+      sp('m-baslik', 'Günün yemeği') + yemek.map(function (x) { return sp('m-oge', x); }).join(''),
+      sp('m-baslik', 'İsim önerisi') + sp('m-oge', 'Kız: <b>' + KIZ[n % KIZ.length] + '</b>') + sp('m-oge', 'Erkek: <b>' + ERKEK[(n * 7) % ERKEK.length] + '</b>')
+    ];
+    var basliklar = ['Tarihler ve ezan vakitleri', 'Halk takvimi', 'Günün yemeği', 'İsim önerisi'];
+    function vakitSayfa(v) {
       var hicri = v ? v.HicriTarihUzun : hicriYedek;
       var vk = v ? [['İmsak', v.Imsak], ['Güneş', v.Gunes], ['Öğle', v.Ogle], ['İkindi', v.Ikindi], ['Akşam', v.Aksam], ['Yatsı', v.Yatsi]] : [];
-      el.innerHTML = '<span class="m-ad">Saatli Maarif</span>' +
-        '<span class="m-miladi">' + g + ' ' + AYLAR[ay] + '<span class="m-yil"> ' + yil + '</span><span class="m-gun"> ' + GUNLER[y.getUTCDay()] + '</span></span>' +
+      return sp('m-baslik', 'Saatli Maarif') +
         (hicri ? '<span class="m-hicri" title="Hicrî tarih' + (v ? ' (Diyanet)' : '') + '">' + hicri + '</span>' : '') +
         '<span class="m-rumi" title="Rumî tarih">Rumî ' + r.g + ' ' + RUMI_AY[r.a] + ' ' + r.y + '</span>' +
         '<span class="m-kasim">' + kasimHizir(yil, ay, g) + '</span>' +
         (vk.length ? '<span class="m-vakit" title="Ezan vakitleri, Kuşadası (Diyanet)">' + vk.map(function (x, i) {
-          return '<span class="v' + i + '">' + x[0] + ' <b>' + x[1].replace(':', '.') + '</b></span>'; }).join('') + '</span>' : '') +
-        '<span class="m-ac" aria-hidden="true"></span>';
+          return '<span class="v' + i + '">' + x[0] + ' <b>' + x[1].replace(':', '.') + '</b></span>'; }).join('') + '</span>' : '');
     }
-    var yp = document.createElement('div');
-    yp.className = 'maarif-yaprak'; yp.id = 'maarif-yaprak-' + Math.random().toString(36).slice(2, 7); yp.hidden = true;
-    yp.innerHTML = yaprak(yil, ay, g);
-    el.parentNode.insertBefore(yp, el.nextSibling);
-    el.setAttribute('role', 'button'); el.tabIndex = 0;
-    el.setAttribute('aria-expanded', 'false'); el.setAttribute('aria-controls', yp.id);
-    el.title = 'Günün yaprağını aç: halk takvimi, yemek, isim önerisi';
-    function cevir() { yp.hidden = !yp.hidden; el.setAttribute('aria-expanded', String(!yp.hidden)); }
-    el.addEventListener('click', cevir);
-    el.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); cevir(); } });
-    yaz(null);
-    vakitler(yaz);
+    sayfalar[0] = vakitSayfa(null);
+    el.innerHTML = '<div class="m-pencere" aria-live="off"><div class="m-sayfa"></div></div><span class="m-noktalar">' +
+      basliklar.map(function (b, i) { return '<button type="button" data-i="' + i + '" aria-label="' + b + '" title="' + b + '"></button>'; }).join('') + '</span>';
+    el.querySelector('.m-pencere').title = 'Halk takvimi tarihleri yaygın halk takviminden ve Wikiderya fırtına takviminden alınmıştır; kaynağa göre bir iki gün oynayabilir.';
+    var sayfa = el.querySelector('.m-sayfa'), pencere = el.querySelector('.m-pencere'), noktalar = el.querySelectorAll('.m-noktalar button');
+    var su = 0, zaman = null, dur = false, bitis = 0, az = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    function goster(i) {
+      su = (i + sayfalar.length) % sayfalar.length;
+      sayfa.style.animation = 'none'; sayfa.style.transform = '';
+      sayfa.innerHTML = sayfalar[su];
+      noktalar.forEach(function (b, k) { b.setAttribute('aria-current', k === su ? 'true' : 'false'); });
+      var fazla = sayfa.scrollWidth - pencere.clientWidth, sure = 7000;
+      if (fazla > 4 && !az) { // sığmayan satır yavaşça kayar
+        var kay = Math.round(fazla / 30 * 1000);
+        sayfa.style.setProperty('--kay', -fazla + 'px');
+        sayfa.style.animation = 'm-kay ' + kay + 'ms linear 2000ms forwards';
+        sure = kay + 4500;
+      } else if (!az) { sayfa.style.animation = 'm-gir .4s ease'; }
+      planla(sure);
+    }
+    function planla(sure) { clearTimeout(zaman); bitis = Date.now() + sure; if (!az && !dur) zaman = setTimeout(function () { goster(su + 1); }, sure); }
+    el.addEventListener('mouseenter', function () { dur = true; clearTimeout(zaman); });
+    el.addEventListener('mouseleave', function () { dur = false; planla(Math.max(3000, bitis - Date.now())); });
+    el.addEventListener('click', function (e) { var b = e.target.closest('button[data-i]'); goster(b ? +b.dataset.i : su + 1); });
+    goster(0);
+    vakitler(function (v) { sayfalar[0] = vakitSayfa(v); if (su === 0) { sayfa.innerHTML = sayfalar[0]; } });
   }
 
   window.kuyetaAy = { ayDurum: ayDurum, evreler: evreler, gunes: gunes };

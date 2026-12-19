@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // Telif koruması: altbilgi notu, kopyalanan metne kaynak satırı, görsel uyarısı
 (function () {
-  var NOT = '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur; kaynak gösterilerek kısa alıntı yapılabilir, izinsiz çoğaltılamaz.';
+  var NOT = '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur; kaynak gösterilerek alıntı yapılabilir; yazıların tamamı izinsiz çoğaltılamaz.';
 
   // Sayfanın kaynak satırı. Sayı sayfası window.kuyetaKaynak ile ayrıntı (sayı, ay, yıl) verir.
   window.kuyetaKaynakSatiri = function (ek) {

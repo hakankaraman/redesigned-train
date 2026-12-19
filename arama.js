@@ -149,7 +149,7 @@
       r.slice(0, sinir).map(function (x) {
         var i = x.a.indexOf(k), bas = Math.max(0, i - 100), son = Math.min(x.t.length, i + k.length + 140);
         var parca = (bas ? '…' : '') + x.t.slice(bas, son) + (son < x.t.length ? '…' : '');
-        return '<a class="bul" href="sayi.html?m=' + x.s.mag + '&q=' + encodeURIComponent(ham) + '#s' + x.p + '">' +
+        return '<a class="bul" href="goruntule.html?m=' + x.s.mag + '&s=' + x.p + '&q=' + encodeURIComponent(ham) + '">' +
           '<small>Sayı ' + esc(x.s.sayi) + ' · ' + esc(x.s.donem + ' ' + x.s.yil) + ' · s. ' + x.p + '</small><span>' + vurgula(parca, k) + '</span></a>';
       }).join('') +
       (r.length > sinir && !hepsi ? '<button type="button" id="ilk-hepsi">Tam metindeki ' + Math.min(r.length, 60) + ' sonucu göster</button>' : '') +

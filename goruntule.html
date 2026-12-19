@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Dergi görüntüleyici · Kuyeta org test sayfası</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css?v=20261219a">
+<link rel="stylesheet" href="tema.css?v=20261217t5">
+<link rel="stylesheet" href="goruntule.css?v=20261219a">
+<script src="zaman.js?v=20261217t5"></script>
+<script src="site.js?v=20261217y" defer></script>
+</head>
+<body class="gor-sayfa">
+<div class="test-bandi">Test sayfasıdır · içerikler örnektir</div>
+<div style="width: 100%; background: var(--zemin); color: var(--metin); font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 16px; line-height: 1.5">
+
+<header style="border-bottom: 1px solid var(--cizgi); background: var(--yuzey)">
+<div style="max-width: 1200px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" style="display: flex; flex-direction: column; text-decoration: none; color: var(--metin)">
+<span style="font-family: 'Source Serif 4', Georgia, serif; font-size: 28px; font-weight: 500; letter-spacing: 0.04em">KUYETA</span>
+<span style="font-size: 14px; color: var(--soluk)">Kuşadası Yerel Tarih Araştırmaları Grubu</span>
+</a>
+<button type="button" class="menu-btn" aria-controls="ana-menu" aria-expanded="false"><span aria-hidden="true"></span>Menü</button>
+<nav id="ana-menu" aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-weight: 500; font-size: 16px">
+<a href="arsiv.html" aria-current="page" style="text-decoration: none; padding: 10px 0; color: var(--vurgu)">Dergi arşivi</a>
+<a href="videolar.html" style="text-decoration: none; padding: 10px 0">Videolar</a>
+<a href="takvim.html" style="text-decoration: none; padding: 10px 0">Önemli günler</a>
+<a href="index.html#grup" style="text-decoration: none; padding: 10px 0">Grubumuz</a>
+<a href="index.html#iletisim" style="text-decoration: none; padding: 10px 0">İletişim</a>
+</nav>
+</div>
+</header>
+
+<main id="gor" class="gor" data-gorunum="goruntu">
+<div class="gor-ust">
+  <div class="gor-kimlik">
+    <a id="gor-geri" href="arsiv.html#ilk-sayilar" title="Dergi arşivine dön">← Arşiv</a>
+    <strong id="gor-ad">Sayı yükleniyor…</strong>
+    <span id="gor-tarih"></span>
+  </div>
+  <form id="gor-ara" class="gor-ara" role="search">
+    <label for="gor-q" class="gizli">Bu sayıda ara</label>
+    <input id="gor-q" type="search" autocomplete="off" placeholder="Bu sayıda ara…">
+    <button type="submit">Ara</button>
+  </form>
+</div>
+
+<div class="gor-arac" role="toolbar" aria-label="Görüntüleyici araçları">
+  <button type="button" id="b-yan" class="gor-dugme" aria-expanded="true" aria-controls="gor-yan" title="Kenar çubuğu">☰ <span>Sayfalar</span></button>
+  <div class="gor-grup" aria-label="Sayfa">
+    <button type="button" id="b-ilk" title="İlk sayfa" aria-label="İlk sayfa">«</button>
+    <button type="button" id="b-onceki" title="Önceki sayfa (←)" aria-label="Önceki sayfa">‹</button>
+    <label class="gor-no"><span class="gizli">Sayfa</span><input id="gor-no" type="number" min="1" inputmode="numeric"> <span id="gor-top">/ –</span></label>
+    <button type="button" id="b-sonraki" title="Sonraki sayfa (→)" aria-label="Sonraki sayfa">›</button>
+    <button type="button" id="b-son" title="Son sayfa" aria-label="Son sayfa">»</button>
+  </div>
+  <div class="gor-grup gor-zoom" aria-label="Yakınlaştırma">
+    <button type="button" id="b-uzak" title="Uzaklaştır (−)" aria-label="Uzaklaştır">−</button>
+    <span id="gor-oran" aria-live="polite">100%</span>
+    <button type="button" id="b-yakin" title="Yakınlaştır (+)" aria-label="Yakınlaştır">+</button>
+    <button type="button" id="b-sigdir" title="Sayfayı sığdır (0)">Sığdır</button>
+    <button type="button" id="b-en" title="Ene sığdır">Ene</button>
+  </div>
+  <div class="gor-grup gor-mod" role="group" aria-label="Görünüm">
+    <button type="button" data-gorunum="goruntu" aria-pressed="true">Görüntü</button>
+    <button type="button" data-gorunum="yanyana" aria-pressed="false">Yan yana</button>
+    <button type="button" data-gorunum="metin" aria-pressed="false">Metin</button>
+  </div>
+  <div class="gor-grup gor-sag">
+    <div class="gor-indir">
+      <button type="button" id="b-indir" aria-expanded="false" aria-controls="gor-indir-menu">İndir ▾</button>
+      <div id="gor-indir-menu" class="gor-menu" hidden>
+        <a id="i-sayfa" download>Bu sayfa (JPG)</a>
+        <button type="button" id="i-sayfa-metin">Bu sayfanın metni (TXT)</button>
+        <button type="button" id="i-sayi-metin">Sayının bütün metni (TXT)</button>
+        <a id="i-pdf" target="_blank" rel="noopener">Sayının PDF'i (Google Drive)</a>
+      </div>
+    </div>
+    <button type="button" id="b-tam" title="Tam ekran (F)">⛶ <span>Tam ekran</span></button>
+  </div>
+</div>
+
+<div class="gor-govde">
+  <aside id="gor-yan" class="gor-yan" aria-label="Kenar çubuğu">
+    <div class="gor-sekmeler" role="tablist">
+      <button type="button" role="tab" data-sekme="sayfalar" aria-selected="true">Sayfalar</button>
+      <button type="button" role="tab" data-sekme="icindekiler" aria-selected="false">İçindekiler</button>
+      <button type="button" role="tab" data-sekme="bulunan" aria-selected="false">Arama <span id="gor-bul-say"></span></button>
+    </div>
+    <div id="sk-sayfalar" class="gor-sekme gor-kucukler"></div>
+    <div id="sk-icindekiler" class="gor-sekme" hidden></div>
+    <div id="sk-bulunan" class="gor-sekme" hidden><p class="gor-bos">Üstteki kutuya bir kelime yazın. Bulunan yerler sayfa görüntüsünde de işaretlenir.</p></div>
+  </aside>
+
+  <div class="gor-alan">
+    <div id="gor-bakis" class="gor-bakis" tabindex="0" aria-label="Sayfa görüntüsü. Fareyle sürükleyin, tekerlekle yakınlaştırın.">
+      <div id="gor-sahne" class="gor-sahne">
+        <img id="gor-img" alt="" draggable="false">
+        <div id="gor-isaret" class="gor-isaret" aria-hidden="true"></div>
+      </div>
+      <div id="gor-eslesme" class="gor-eslesme" hidden>
+        <button type="button" id="b-eo" aria-label="Önceki eşleşme">‹</button>
+        <span id="gor-eslesme-yazi"></span>
+        <button type="button" id="b-es" aria-label="Sonraki eşleşme">›</button>
+      </div>
+    </div>
+    <article id="gor-metin" class="gor-metin" aria-live="polite"></article>
+  </div>
+</div>
+<p class="gor-not">Sürükleyerek gezin, fare tekerleği ya da iki parmakla yakınlaştırın, çift tıklayınca büyür. Klavye: ← → sayfa, + − yakınlaştır, 0 sığdır, F tam ekran. Metinler fotoğraftan okunarak düzeltilmiştir; okunamayan yerler [okunamadı] olarak gösterilir. Görüntüdeki işaretler otomatik okuma ile bulunur, birkaç kelime işaretlenmeyebilir. <a id="gor-arsiv-ara" href="arsiv.html">Bütün arşivde ara</a></p>
+</main>
+</div>
+<script src="goruntule.js?v=20261219a"></script>
+</body>
+</html>

@@ -47,3 +47,20 @@ degistir('sayi-ozet.js', [
     (r'if \(\[[\d,]*\]\.indexOf\(m\) >= 0\) return;.*', f'if ([{mags}].indexOf(m) >= 0) return; // tam metni olan sayılar: okuyucu (ilk-sayilar.js), scripts/yayinla.py yazar'),
 ])
 print(f'{n} sayı yayında: {aralik}')
+
+# Görüntüleyici: küçük resimler (ilk-sayilar/<mag>/k/<n>.jpg) ve kelime konumları (konumlar/<mag>.json)
+from PIL import Image
+import shutil, subprocess, sys
+for s in veri['sayilar']:
+    for p in s['sayfalar']:
+        b = yol(p['img'])
+        k = os.path.join(os.path.dirname(b), 'k', os.path.basename(b))
+        if os.path.exists(b) and not os.path.exists(k):
+            os.makedirs(os.path.dirname(k), exist_ok=True)
+            im = Image.open(b).convert('RGB')
+            im.resize((180, round(180 * im.height / im.width)), Image.LANCZOS).save(k, quality=70)
+eksik = [str(s['mag']) for s in veri['sayilar'] if not os.path.exists(yol('konumlar', f"{s['mag']}.json"))]
+if eksik and shutil.which('tesseract'):
+    subprocess.run([sys.executable, yol('scripts', 'kelime_konumlari.py')] + eksik, check=True)
+elif eksik:
+    print('UYARI: tesseract yok, kelime konumları eksik:', ' '.join(eksik))

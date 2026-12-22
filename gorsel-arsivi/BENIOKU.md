@@ -11,7 +11,10 @@ Başlık: Kuşadası Limanı
 Tarih: 1930'lar
 Kaynak: Ali Veli koleksiyonu
 Not: İsteğe bağlı açıklama
+Ay: 2027-01
 ```
+
+`Ay` satırı isteğe bağlıdır: fotoğraf o ay takvimin yanında "Ayın fotoğrafı" olur.
 
 Bilmediğiniz satırı yazmayın; sitede "Tarih bilinmiyor" ya da "Kaynak eklenecek" diye görünür.
 jpg, png ve webp olur; 1-2 MB altı hızlı açılır.

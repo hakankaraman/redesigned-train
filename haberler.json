@@ -1,0 +1,29 @@
+{
+ "not": "Bu dosya scripts/icerik_listele.py ile otomatik üretilir. Elle düzenlemeyin; dosyayı klasöre ekleyin.",
+ "haberler": [
+  {
+   "gun": "2026-12-19",
+   "baslik": "2026 Ekim – Kasım – Aralık sayımız çıktı",
+   "baglanti": "https://www.yumpu.com/tr/embed/view/TA4RELBIQ3adfuUx",
+   "metin": "Dergimizin 207 - 208 - 209. sayısı çıktı. Yeni sayımızı edinmek için bizimle iletişime geçebilirsiniz."
+  },
+  {
+   "gun": "2026-10-14",
+   "baslik": "2026 Temmuz – Ağustos – Eylül sayımız çıktı",
+   "baglanti": "sayi.html?m=158",
+   "metin": "Dergimizin 204 - 205 - 206. sayısı çıktı."
+  },
+  {
+   "gun": "2026-08-02",
+   "baslik": "2026 Nisan – Mayıs – Haziran sayımız çıktı",
+   "baglanti": "sayi.html?m=157",
+   "metin": "Dergimizin 201 - 202 - 203. sayısı çıktı."
+  },
+  {
+   "gun": "2026-04-19",
+   "baslik": "2026 Ocak – Şubat – Mart sayımız çıktı",
+   "baglanti": "sayi.html?m=156",
+   "metin": "Dergimizin 200. sayısı çıktı."
+  }
+ ]
+}

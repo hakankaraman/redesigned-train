@@ -1,4 +1,5 @@
-// Dergi görüntüleyici: goruntule.html?m=<mag>&s=<sayfa>&q=<arama>&g=<goruntu|yanyana|metin>
+// Dergi görüntüleyici, arşiv sayfasının içinde: arsiv.html?m=<mag>&s=<sayfa>&gq=<sayı içi arama>&g=<goruntu|yanyana|metin>
+// (?q= arşivin kendi aramasıdır.) Sayfadaki her arsiv.html?m=… bağlantısı sayıyı sayfa yenilenmeden burada açar.
 // Veriler: ilk-sayilar.json (sayfa görüntüsü + düzeltilmiş metin), konumlar/<mag>.json (kelime kutuları,
 // scripts/kelime_konumlari.py üretir), küçük resimler ilk-sayilar/<mag>/k/<n>.jpg (scripts/yayinla.py üretir).
 (function () {
@@ -26,31 +27,75 @@
   }
 
   var gor = $('gor'), bakis = $('gor-bakis'), sahne = $('gor-sahne'), img = $('gor-img');
-  var url = new URLSearchParams(location.search);
-  var S, sira = 0, q = '', k = '', konum = null, konumSoz = null, eslesmeler = [], secili = -1;
+  var url = new URLSearchParams(location.search), baslik0 = document.title;
+  var hepsi = [], S, sira = 0, q = '', k = '', konum = null, konumSoz = null, eslesmeler = [], secili = -1;
   var gorunum = url.get('g') || (innerWidth > 1100 ? 'yanyana' : 'goruntu');
   var z = 1, tx = 0, ty = 0, W = 971, H = 1334, kip = 'sigdir'; // kip: sigdir | en | serbest
 
-  fetch('ilk-sayilar.json').then(function (r) { return r.json(); }).then(function (d) {
-    var m = url.get('m');
-    S = d.sayilar.filter(function (x) { return String(x.mag) === m; })[0] || d.sayilar[0];
-    var i = d.sayilar.indexOf(S);
-    kur(d.sayilar[i - 1], d.sayilar[i + 1]);
-  }).catch(function () { $('gor-ad').textContent = 'Sayı yüklenemedi. Sayfayı yenileyin.'; });
+  // arama.js aynı veriyi kullanır, dosya bir kez iner
+  window.kuyetaSayilar = fetch('ilk-sayilar.json').then(function (r) { return r.json(); });
+  if (url.get('m')) gor.hidden = false;
+  window.kuyetaSayilar.then(function (d) { hepsi = d.sayilar; adrestenAc(); })
+    .catch(function () { $('gor-ad').textContent = 'Sayı yüklenemedi. Sayfayı yenileyin.'; });
+
+  function adrestenAc() {
+    var u = new URLSearchParams(location.search), m = u.get('m');
+    if (!m) return kapat();
+    ac(m, parseInt(u.get('s'), 10) || parseInt((location.hash.match(/^#s?(\d+)$/) || [])[1], 10), u.get('gq'));
+  }
+  function ac(m, s, sorgu) {
+    var yeni = hepsi.filter(function (x) { return String(x.mag) === String(m); })[0];
+    // tam metni henüz olmayan sayı: kendi sayfasına git
+    if (!yeni) { location.replace('sayi.html?m=' + encodeURIComponent(m) + (s ? '&s=' + s : '')); return; }
+    gor.hidden = false;
+    S = yeni; konum = konumSoz = null; kip = 'sigdir';
+    sira = Math.max(0, Math.min(S.sayfalar.length - 1, (s || 1) - 1));
+    var i = hepsi.indexOf(S);
+    kur(hepsi[i - 1], hepsi[i + 1], sorgu);
+    seciliKapak();
+    setTimeout(function () { scrollTo(0, gor.getBoundingClientRect().top + scrollY - 4); gor.focus({ preventScroll: true }); }, 0);
+  }
+  function kapat() {
+    gor.hidden = true; S = null; seciliKapak();
+    document.title = baslik0;
+  }
+  function seciliKapak() {
+    document.querySelectorAll('#ilk-kapaklar .kapak').forEach(function (a) {
+      if (S && a.dataset.mag === String(S.mag)) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+  }
+  window.kuyetaSeciliKapak = seciliKapak;
+  $('gor-kapat').addEventListener('click', function () {
+    var u = new URLSearchParams(location.search);
+    ['m', 's', 'g', 'gq'].forEach(function (x) { u.delete(x); });
+    kapat();
+    history.pushState(null, '', location.pathname + (u.toString() ? '?' + u : ''));
+    $('ilk-sayilar').scrollIntoView();
+  });
+  document.addEventListener('click', function (e) {
+    var a = e.target.closest('a[href^="arsiv.html?m="]');
+    if (!a || !hepsi.length || e.ctrlKey || e.metaKey || e.shiftKey || e.button) return;
+    e.preventDefault();
+    var u = new URLSearchParams(a.getAttribute('href').split('?')[1]);
+    history.pushState(null, '', location.href.split('#')[0]);
+    ac(u.get('m'), parseInt(u.get('s'), 10), u.get('gq'));
+  });
+  addEventListener('popstate', function () { if (hepsi.length) adrestenAc(); });
 
   function etiket() { return 'Sayı ' + S.sayi + ' · ' + S.donem + ' ' + S.yil; }
   function sayfa() { return S.sayfalar[sira]; }
 
-  function kur(onceki, sonraki) {
-    document.title = etiket() + ' · Görüntüleyici · Kuyeta org test sayfası';
+  function kur(onceki, sonraki, sorgu) {
+    document.title = etiket() + ' · ' + baslik0;
     $('gor-ad').textContent = 'Sayı ' + S.sayi;
     $('gor-tarih').innerHTML = esc(S.donem + ' ' + S.yil) + ' · ' + S.sayfalar.length + ' sayfa · <a href="sayi.html?m=' + S.mag + '">Okuma sayfası</a>' +
-      (onceki ? ' · <a href="goruntule.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
-      (sonraki ? ' · <a href="goruntule.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '');
+      (onceki ? ' · <a href="arsiv.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
+      (sonraki ? ' · <a href="arsiv.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '');
     $('gor-top').textContent = '/ ' + S.sayfalar.length;
     $('gor-no').max = S.sayfalar.length;
-    $('i-pdf').href = S.drive || '#';
-    if (!S.drive) $('i-pdf').hidden = true;
+    $('b-pdf').href = S.drive || '#';
+    $('b-pdf').hidden = !S.drive;
+    $('y-sayi').textContent = 'Bütün sayı (' + S.sayfalar.length + ' sayfa)';
 
     $('sk-sayfalar').innerHTML = S.sayfalar.map(function (p, i) {
       return '<button type="button" class="gor-kucuk" data-i="' + i + '" aria-label="Sayfa ' + p.n + '">' +
@@ -70,12 +115,11 @@
       return '<li><a' + (ilk ? ' data-n="' + foto(ilk) + '"' : '') + '>' + esc(m.baslik) + '</a><small>' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</small></li>';
     }).join('') + '</ol>' : '<p class="gor-bos">Bu sayının içindekiler listesi yok.</p>';
 
-    var n = parseInt(url.get('s'), 10) || parseInt((location.hash.match(/\d+/) || [])[0], 10) || 1;
-    sira = Math.max(0, Math.min(S.sayfalar.length - 1, n - 1));
     gorunumSec(gorunum);
-    if (url.get('q')) { $('gor-q').value = url.get('q'); ara(url.get('q'), true); }
+    $('gor-q').value = sorgu || '';
+    ara(sorgu, true);
+    if (!sorgu) sekme('sayfalar');
     git(sira);
-    if (!scrollY) setTimeout(function () { scrollTo(0, gor.getBoundingClientRect().top + scrollY); }, 0);
   }
 
   // yalnız kutunun içini kaydır (scrollIntoView bütün sayfayı da kaydırıyor)
@@ -114,10 +158,10 @@
   }
 
   function durum() {
-    var u = new URLSearchParams();
+    var u = new URLSearchParams(location.search); // arşiv aramasının q, yazar, yil değerleri kalır
     u.set('m', S.mag); u.set('s', sayfa().n);
-    if (q) u.set('q', q);
-    if (gorunum !== 'goruntu') u.set('g', gorunum);
+    if (q) u.set('gq', q); else u.delete('gq');
+    if (gorunum !== 'goruntu') u.set('g', gorunum); else u.delete('g');
     history.replaceState(null, '', location.pathname + '?' + u.toString());
     $('gor-arsiv-ara').href = 'arsiv.html' + (q ? '?q=' + encodeURIComponent(q) : '');
   }
@@ -140,7 +184,7 @@
   function sayfaMetni(p) { return p.metin.map(function (t) { return t.replace(/^# /, ''); }).join('\n\n'); }
   function kaynak(p) {
     return 'Kaynak: Kuşadası Yerel Tarih (KUYETA), ' + etiket() + (p ? ', sayfa ' + p.n : '') + '. ' + location.origin + location.pathname.replace(/[^/]*$/, '') +
-      'goruntule.html?m=' + S.mag + (p ? '&s=' + p.n : '');
+      'arsiv.html?m=' + S.mag + (p ? '&s=' + p.n : '');
   }
   function indir(ad, metin) {
     var a = document.createElement('a');
@@ -175,6 +219,7 @@
     sahne.style.width = W + 'px'; sahne.style.height = H + 'px';
     sahne.style.transform = 'translate(' + tx + 'px,' + ty + 'px) scale(' + z + ')';
     $('gor-oran').textContent = Math.round(z * 100) + '%';
+    bakis.style.touchAction = kip === 'sigdir' && !tamMi() ? 'pan-y' : 'none'; // telefonda sığdırılmış sayfanın üstünden kaydırılabilsin
   }
   function sigdir() { kip = 'sigdir'; z = Math.min((bw() - 24) / W, (bh() - 24) / H); tx = ty = 0; uygula(); }
   function ene() { kip = 'en'; z = (bw() - 24) / W; tx = 0; ty = 12; uygula(); }
@@ -197,7 +242,10 @@
   $('b-uzak').addEventListener('click', function () { yakinlas(0.8); });
   $('b-sigdir').addEventListener('click', sigdir);
   $('b-en').addEventListener('click', ene);
+  function tamMi() { return document.fullscreenElement === gor || gor.classList.contains('tam'); }
   bakis.addEventListener('wheel', function (e) {
+    // sayfanın içinde olduğu için tekerlek, görüntüye tıklanmadıkça sayfayı kaydırır
+    if (!e.ctrlKey && !tamMi() && document.activeElement !== bakis) return;
     e.preventDefault();
     var r = bakis.getBoundingClientRect();
     if (e.ctrlKey || Math.abs(e.deltaY) >= Math.abs(e.deltaX)) yakinlas(Math.exp(-e.deltaY * (e.deltaMode ? 0.05 : 0.0018)), e.clientX - r.left, e.clientY - r.top);
@@ -212,6 +260,7 @@
   bakis.addEventListener('pointerdown', function (e) {
     if (e.target.closest('.gor-eslesme')) return;
     bakis.setPointerCapture(e.pointerId);
+    if (e.pointerType === 'mouse') bakis.focus({ preventScroll: true });
     imler[e.pointerId] = { x: e.clientX, y: e.clientY };
     bakis.classList.add('surukle');
     son = null;
@@ -272,7 +321,9 @@
     sekme('bulunan');
     if (!S) return;
     metniYaz(); durum();
+    var bu = S;
     konumYukle().then(function () {
+      if (S !== bu) return;
       if (!ilk && satirlar.length && !sayfaEslesmesi(sira).length) {
         var ilkI = +satirlar[0].match(/data-i="(\d+)"/)[1];
         git(ilkI, true);
@@ -286,8 +337,9 @@
 
   function konumYukle() {
     if (konum || !S) return Promise.resolve();
+    var bu = S;
     if (!konumSoz) konumSoz = fetch('konumlar/' + S.mag + '.json').then(function (r) { return r.ok ? r.json() : null; })
-      .then(function (d) { konum = (d && d.sayfalar) || {}; }).catch(function () { konum = {}; });
+      .then(function (d) { if (S === bu) konum = (d && d.sayfalar) || {}; }).catch(function () { if (S === bu) konum = {}; });
     return konumSoz;
   }
   // sayfadaki kutular: sorgunun kelimeleri ardışık kelimelerde geçiyorsa (ilk ve son kelime parça olabilir)
@@ -383,15 +435,54 @@
     var n = parseInt(this.value, 10), i = S.sayfalar.findIndex(function (p) { return p.n === n; });
     git(i > -1 ? i : n - 1);
   });
-  function menuKapat() { $('gor-indir-menu').hidden = true; $('b-indir').setAttribute('aria-expanded', 'false'); }
-  $('b-indir').addEventListener('click', function (e) {
-    e.stopPropagation();
-    var ac = $('gor-indir-menu').hidden;
-    $('gor-indir-menu').hidden = !ac; $('b-indir').setAttribute('aria-expanded', ac ? 'true' : 'false');
+  var menuler = [['b-indir', 'gor-indir-menu'], ['b-yazdir', 'gor-yazdir-menu']];
+  function menuKapat() { menuler.forEach(function (x) { $(x[1]).hidden = true; $(x[0]).setAttribute('aria-expanded', 'false'); }); }
+  menuler.forEach(function (x) {
+    $(x[0]).addEventListener('click', function (e) {
+      e.stopPropagation();
+      var acik = !$(x[1]).hidden;
+      menuKapat();
+      if (!acik) { $(x[1]).hidden = false; $(x[0]).setAttribute('aria-expanded', 'true'); }
+    });
   });
   document.addEventListener('click', function (e) { if (!e.target.closest('.gor-indir')) menuKapat(); });
   $('i-sayfa').addEventListener('click', menuKapat);
-  $('i-pdf').addEventListener('click', menuKapat);
+
+  // ---------- yazdırma: her sayfanın altında kaynak ve telif satırı ----------
+  var TELIF = '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. İzinsiz kopyalanamaz, çoğaltılamaz. ' +
+    'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: kuyeta@kuyeta.org';
+  function yazdir(sayfalar, metin) {
+    menuKapat();
+    var eski = $('gor-baski'); if (eski) eski.remove();
+    var kutu = document.createElement('div');
+    kutu.id = 'gor-baski'; kutu.className = metin ? 'metin-baski' : '';
+    kutu.innerHTML = sayfalar.map(function (p) {
+      return '<section>' + (metin ? '<h2>' + esc(etiket()) + ', sayfa ' + p.n + '</h2>' + p.metin.map(function (t) {
+        return t.indexOf('# ') === 0 ? '<h3>' + esc(t.slice(2)) + '</h3>' : '<p>' + esc(t) + '</p>';
+      }).join('') : '<img src="' + esc(p.img) + '" alt="">') +
+        '<footer>' + esc(kaynak(p)) + '<br>' + esc(TELIF) + '</footer></section>';
+    }).join('');
+    document.body.appendChild(kutu);
+    document.body.classList.add('baski');
+    var b = $('b-yazdir'), yazi = b.textContent;
+    b.textContent = 'Hazırlanıyor…'; b.disabled = true;
+    Promise.all([].map.call(kutu.querySelectorAll('img'), function (im) {
+      return im.decode ? im.decode().catch(function () {}) : new Promise(function (r) { im.onload = im.onerror = r; });
+    })).then(function () {
+      b.textContent = yazi; b.disabled = false;
+      window.print();
+      // bazı telefonlar afterprint'i erken gönderir; bir sonraki dokunuşta temizle
+      var temizle = function () {
+        document.body.classList.remove('baski'); kutu.remove();
+        removeEventListener('pointerdown', temizle, true); removeEventListener('keydown', temizle, true);
+      };
+      addEventListener('pointerdown', temizle, true); addEventListener('keydown', temizle, true);
+    });
+  }
+  $('y-sayfa').addEventListener('click', function () { yazdir([sayfa()]); });
+  $('y-metin').addEventListener('click', function () { yazdir([sayfa()], true); });
+  $('y-sayi').addEventListener('click', function () { yazdir(S.sayfalar); });
+
   function tamEkran() {
     if (gor.requestFullscreen && !document.fullscreenElement) gor.requestFullscreen().catch(function () { gor.classList.toggle('tam'); setTimeout(boyutla, 0); });
     else if (document.fullscreenElement) document.exitFullscreen();
@@ -401,7 +492,7 @@
   document.addEventListener('fullscreenchange', function () { setTimeout(boyutla, 50); });
 
   document.addEventListener('keydown', function (e) {
-    if (!S || e.target.closest('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
+    if (!S || !(tamMi() || gor.contains(document.activeElement)) || e.target.closest('input,textarea,select') || e.ctrlKey || e.metaKey || e.altKey) return;
     var ks = { ArrowRight: function () { git(sira + 1); }, ArrowLeft: function () { git(sira - 1); },
       PageDown: function () { git(sira + 1); }, PageUp: function () { git(sira - 1); },
       Home: function () { git(0); }, End: function () { git(S.sayfalar.length - 1); },

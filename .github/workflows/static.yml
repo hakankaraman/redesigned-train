@@ -26,8 +26,8 @@ jobs:
       - name: Video listesini YouTube'dan güncelle
         continue-on-error: true
         run: python3 scripts/videolari_cek.py videolar.json
-      - name: Günün resimlerini listele
-        run: python3 scripts/gunun_resmi.py fotograflar.json
+      - name: Görsel arşivi ve haberleri listele
+        run: python3 scripts/icerik_listele.py
       - name: Setup Pages
         uses: actions/configure-pages@v5
       - name: Upload artifact

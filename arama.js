@@ -88,16 +88,16 @@
   var zaman;
   function gecikmeli() { clearTimeout(zaman); zaman = setTimeout(function () { ciz(true); urlGuncelle(); }, 120); }
   function urlGuncelle() {
-    var p = new URLSearchParams();
-    if (q.value.trim()) p.set('q', q.value.trim());
-    if (yazar.value.trim()) p.set('yazar', yazar.value.trim());
-    if (yil.value) p.set('yil', yil.value);
+    var p = new URLSearchParams(location.search); // açık sayının m, s, g, gq değerleri kalır
+    [['q', q.value.trim()], ['yazar', yazar.value.trim()], ['yil', yil.value]].forEach(function (x) {
+      if (x[1]) p.set(x[0], x[1]); else p.delete(x[0]);
+    });
     history.replaceState(null, '', location.pathname + (p.toString() ? '?' + p : ''));
   }
 
   [q, yazar, sMin, sMax].forEach(function (el) { el.addEventListener('input', gecikmeli); });
   yil.addEventListener('change', gecikmeli);
-  $('arama-form').addEventListener('submit', function (e) { e.preventDefault(); ciz(true); urlGuncelle(); });
+  $('arama-form').addEventListener('submit', function (e) { e.preventDefault(); ciz(true); urlGuncelle(); if (!$('gor').hidden) ozet.scrollIntoView(); });
   $('temizle').addEventListener('click', function () { q.value = yazar.value = yil.value = sMin.value = sMax.value = ''; ciz(true); urlGuncelle(); });
   dahaBtn.addEventListener('click', function () { gosterilen += SAYFA; ciz(false); });
   liste.addEventListener('click', function (e) {
@@ -149,7 +149,7 @@
       r.slice(0, sinir).map(function (x) {
         var i = x.a.indexOf(k), bas = Math.max(0, i - 100), son = Math.min(x.t.length, i + k.length + 140);
         var parca = (bas ? '…' : '') + x.t.slice(bas, son) + (son < x.t.length ? '…' : '');
-        return '<a class="bul" href="goruntule.html?m=' + x.s.mag + '&s=' + x.p + '&q=' + encodeURIComponent(ham) + '">' +
+        return '<a class="bul" href="arsiv.html?m=' + x.s.mag + '&s=' + x.p + '&gq=' + encodeURIComponent(ham) + '">' +
           '<small>Sayı ' + esc(x.s.sayi) + ' · ' + esc(x.s.donem + ' ' + x.s.yil) + ' · s. ' + x.p + '</small><span>' + vurgula(parca, k) + '</span></a>';
       }).join('') +
       (r.length > sinir && !hepsi ? '<button type="button" id="ilk-hepsi">Tam metindeki ' + Math.min(r.length, 60) + ' sonucu göster</button>' : '') +
@@ -160,11 +160,12 @@
   q.addEventListener('input', function () { hepsi = false; clearTimeout(z); z = setTimeout(ara, 150); });
   document.getElementById('arama-form').addEventListener('submit', function () { setTimeout(ara, 0); });
   document.getElementById('temizle').addEventListener('click', function () { setTimeout(ara, 0); });
-  fetch('ilk-sayilar.json').then(function (r) { return r.json(); }).then(function (d) {
+  window.kuyetaSayilar.then(function (d) {
     kapaklar.innerHTML = d.sayilar.map(function (s) {
-      return '<a class="kapak" href="sayi.html?m=' + s.mag + '"><img loading="lazy" src="' + esc(s.sayfalar[0].img) + '" alt="Sayı ' + esc(s.sayi) + ' kapağı">' +
+      return '<a class="kapak" data-mag="' + s.mag + '" href="arsiv.html?m=' + s.mag + '"><img loading="lazy" src="' + esc(s.sayfalar[0].img) + '" alt="Sayı ' + esc(s.sayi) + ' kapağı">' +
         '<strong>Sayı ' + esc(s.sayi) + '</strong><span>' + esc(s.donem + ' ' + s.yil) + '</span></a>';
     }).join('');
+    window.kuyetaSeciliKapak();
     d.sayilar.forEach(function (s) {
       s.sayfalar.forEach(function (p) {
         p.metin.forEach(function (t) { t = t.replace(/^# /, ''); parcalar.push({ s: s, p: p.n, t: t, a: sade(t) }); });

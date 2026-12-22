@@ -28,3 +28,63 @@ document.addEventListener('DOMContentLoaded', function () {
     });
   });
 });
+
+// Telif koruması: altbilgi notu, kopyalanan metne kaynak satırı, görsel uyarısı
+(function () {
+  var NOT = '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur; kaynak gösterilmesi şartıyla kısmen kopyalanabilir; tamamı izinsiz çoğaltılamaz.';
+
+  // Sayfanın kaynak satırı. Sayı sayfası window.kuyetaKaynak ile ayrıntı (sayı, ay, yıl) verir.
+  window.kuyetaKaynakSatiri = function (ek) {
+    var k = window.kuyetaKaynak || ('Kuşadası Yerel Tarih (KUYETA), "' + document.title.split(' · ')[0] + '"');
+    var adres = location.href.split('#')[0];
+    return '\n\n— Kaynak: ' + k + (ek ? ', ' + ek : '') + '. ' + adres + '\n' + NOT;
+  };
+
+  function altbilgi() {
+    if (document.querySelector('footer') || document.querySelector('.telif-not')) return;
+    var f = document.createElement('footer');
+    f.className = 'telif-not';
+    f.innerHTML = '<strong>© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz. Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a></strong> Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur. <a href="telif.html">Telif ve kullanım koşulları</a>';
+    document.body.appendChild(f);
+  }
+
+  function uyari(metin) {
+    var u = document.querySelector('.telif-uyari');
+    if (!u) { u = document.createElement('div'); u.className = 'telif-uyari'; u.setAttribute('role', 'status'); document.body.appendChild(u); }
+    u.textContent = metin;
+    u.classList.add('gorunur');
+    clearTimeout(u._t);
+    u._t = setTimeout(function () { u.classList.remove('gorunur'); }, 6000);
+  }
+
+  // Seçip kopyalanan metnin sonuna kaynak satırı eklenir (kısa seçimler hariç)
+  document.addEventListener('copy', function (e) {
+    var sec = String(window.getSelection ? window.getSelection() : '');
+    if (sec.trim().length < 80 || !e.clipboardData) return;
+    var n = window.getSelection().anchorNode, el = n && (n.nodeType === 1 ? n : n.parentElement), bl = el && el.closest('[data-kaynak-ek]');
+    e.clipboardData.setData('text/plain', sec + window.kuyetaKaynakSatiri(bl ? bl.dataset.kaynakEk : ''));
+    e.preventDefault();
+    uyari('Kopyaladığınız metnin sonuna kaynak satırı eklendi. Alıntı yaparken lütfen kaynağı silmeyin.');
+  });
+
+  // Görselde sağ tık: engellemez, yalnızca uyarır
+  document.addEventListener('contextmenu', function (e) {
+    if (e.target.tagName === 'IMG') uyari('Görseller KUYETA arşivine aittir. Kullanmak için kuyeta@kuyeta.org adresinden izin isteyin ve kaynak gösterin.');
+  });
+
+  // Dergi okuma sayfalarında öne çıkan telif uyarısı
+  function okumaUyarisi() {
+    var main = document.querySelector('#sayfalar') ? document.querySelector('main') : document.getElementById('gor');
+    if (!main || main.querySelector('.telif-kutu')) return;
+    var k = document.createElement('div');
+    k.className = 'telif-kutu';
+    k.setAttribute('role', 'note');
+    k.innerHTML = '<strong>Telif uyarısı:</strong> Bu dergideki yazılar, fotoğraflar ve görseller yazarlarımızın ve KUYETA\'nın telif hakkı altındadır. ' +
+      '<strong>İzinsiz kopyalanamaz, çoğaltılamaz, başka bir yerde yayımlanamaz.</strong> ' +
+      'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a> · <a href="telif.html">Koşullar</a>';
+    main.insertBefore(k, main.firstChild);
+  }
+
+  function hazir() { altbilgi(); okumaUyarisi(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', hazir); else hazir();
+})();

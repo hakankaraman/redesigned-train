@@ -492,7 +492,8 @@
         (!bugunMu && b.h ? '<span>' + kucukHava(b.h.k) + (HAVA_AD[b.h.k] || '') + ' ' + derece(b.h.mx) + ' / ' + derece(b.h.mn) + '</span>' : '') + '</p>' +
         (bugunMu && anlikYazi() ? '<dl>' + anlikYazi() + '</dl>' : '') +
         (b.o ? '<div class="olaylar"><h5>Kuşadası tarihinde bu gün</h5><ul>' + b.o.map(function (x) {
-          return '<li><b>' + esc(x.t) + '</b> ' + esc(x.m) + '</li>'; }).join('') + '</ul></div>' : '');
+          return '<li><b>' + esc(x.t) + '</b> ' + esc(x.m) + '</li>'; }).join('') + '</ul></div>' : '') +
+        '<p class="dg-link"><a href="' + KOK + 'dogum-gunu.html">Doğum gününüzde Kuşadası →</a></p>';
     }
     function notCiz() {
       var l = notOku()[tarihS(secili)] || [];

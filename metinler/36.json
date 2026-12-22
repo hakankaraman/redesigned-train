@@ -1,0 +1,652 @@
+{
+ "mag": 36,
+ "sayi": "21",
+ "donem": "Ekim",
+ "yil": "2010",
+ "drive": "https://drive.google.com/file/d/16H5Jsh7ozKqADVz8yTPYYv85OTonwdcr/view",
+ "makaleler": [
+  {
+   "baslik": "Haberleşme ve Posta Tarihi- I. Bölüm",
+   "yazar": "Savaş Keleş",
+   "sayfa": "2"
+  },
+  {
+   "baslik": "İstiklal Madalyası- I Bölüm",
+   "yazar": "Selahattin Dalkılıç",
+   "sayfa": "3"
+  },
+  {
+   "baslik": "Ben Buradayım Ey Tarih- Ekim 1970",
+   "yazar": "Mustafa Veli",
+   "sayfa": "4,5,6,7"
+  },
+  {
+   "baslik": "Kuşadası'nda Spor",
+   "yazar": "Kaya Egel",
+   "sayfa": "8,9"
+  },
+  {
+   "baslik": "Kuşadasına Geliş- II. Bölüm",
+   "yazar": "Müjgan Şavkay",
+   "sayfa": "10,11"
+  },
+  {
+   "baslik": "Aziz Yorgo Katedrali- I. Bölüm",
+   "yazar": "Sedat Onar",
+   "sayfa": "12,13"
+  },
+  {
+   "baslik": "Mahmut Esat Bozkurt'la İlgili Alan Çalışması Sırasında Yapılan Özel Görüşmeler- II. Bölüm",
+   "yazar": "Nail Topal",
+   "sayfa": "14,15"
+  },
+  {
+   "baslik": "Kadıkalesi Ania- III. Bölüm",
+   "yazar": "Levent Kutbay",
+   "sayfa": "16,17,18"
+  },
+  {
+   "baslik": "Dededen Tüccar Bir Aile Mehmet Sarıdedeoğlu. Ticarete Adanmış Bir Ömür- V. Bölüm-",
+   "yazar": "Mehmet Sarıdedeoğlu",
+   "sayfa": "19,20,21"
+  },
+  {
+   "baslik": "Para, Para, Para- I. Bölüm",
+   "yazar": "Talat Turgay",
+   "sayfa": "22"
+  },
+  {
+   "baslik": "Adalı Şairler- Adada Yazılan Şiirler",
+   "yazar": "Kuyeta",
+   "sayfa": ""
+  },
+  {
+   "baslik": "Çile - VIII.Bölüm",
+   "yazar": "Foto Roman",
+   "sayfa": ""
+  }
+ ],
+ "sayfalar": [
+  {
+   "n": 1,
+   "img": "ilk-sayilar/36/1.jpg",
+   "metin": [
+    "# Kuşadası yerel tarih",
+    "Fiyatı: 2.5 TL — KUŞADASI YEREL TARİH ARAŞTIRMALARI GRUBU — Sayı 21 • EKİM 2010",
+    "AZİZ YORGO KATEDRALİ - 1923",
+    "Görsel: (Eski fotoğraf: Kuşadası evleri, kale surları ve yamaçtaki yapılarla deniz kıyısı)",
+    "KADIKALESİ — Kazı Ekibi 2010",
+    "Görsel: (Kadıkalesi kazı ekibinin toplu fotoğrafı; sağda fesli, yelekli, şalvarlı yöresel giysili erkek figürü)",
+    "HABERLEŞME ve POSTA TARİHİ"
+   ],
+   "duzeltildi": true
+  },
+  {
+   "n": 2,
+   "img": "ilk-sayilar/36/2.jpg",
+   "metin": [
+    "# KATKIDA BULUNANLAR",
+    "KUŞADASI BELEDİYESİ",
+    "KUŞADASI TİCARET ODASI",
+    "KUŞADASI ESNAF VE SANATKARLAR ODASI",
+    "KUŞADASI ŞOFÖRLER ODASI",
+    "ADNAN MENDERES ÜNİVERSİTESİ",
+    "MİMARLAR ODASI KUŞADASI ŞUBESİ",
+    "AYDIN SMMM KUŞADASI TEMSİLCİLİĞİ",
+    "KUŞADASI REHBERLER DERNEĞİ",
+    "ATATÜRKÇÜ DÜŞÜNCE DERNEĞİ KUŞADASI ŞUBESİ",
+    "SETUR KUŞADASI MARİNA",
+    "KUŞADASI TURİZM VE TANITMA VAKFI",
+    "KUŞADASI EĞİTİM VE GELİŞTİRME VAKFI (KEGEV)",
+    "KUŞADASI İŞ ADAMLARI DERNEĞİ (KUSİAD)",
+    "KUŞADASI GELİŞİM DERNEĞİ",
+    "KUŞADASI KÜTÜPHANE YAPTIRMA, YAŞATMA, KÜLTÜR VE SANAT DERNEĞİ",
+    "KUŞADASI PAZARCILAR DERNEĞİ",
+    "GÜVERCİNADA GENÇLİK DERNEĞİ"
+   ],
+   "duzeltildi": true
+  },
+  {
+   "n": 3,
+   "img": "ilk-sayilar/36/3.jpg",
+   "metin": [
+    "# KUYETA",
+    "KUŞADASI YEREL TARİH DERGİSİ — SAYI 21 • YIL 2 • EKİM 2010",
+    "KUYETA Kuşadası Yerel Tarih Araştırmaları Grubu adına",
+    "Sahibi ve Sorumlu Müdürü: Ali Ergül",
+    "Yayın Kurulu: Ali Ergül, Müjgan Şavkay, Mustafa Veli, Belma Özgün, Dr. Ali Alkış, Dr. Ayşe Şerifoğlu, Mustafa Dinçoğlu, Av. Kaya Egel, Ali Hüseyin Torun, Sedat Onar, Yrd. Doç. Dr. Eralp Osman Çolakoğlu, Arif Çıkıcı, Oğuz Şahin, Özer Kayalı",
+    "Editör: Nail Topal",
+    "Tasarım: Grafikada Reklam — İlksen Kısacık — Kemal Arıkan Cad. Paşahan İş Merkezi K:2 No: 208 Kuşadası - AYDIN Tel: 0256 614 29 49",
+    "Hukuk Danışmanı: Av. Nail Özazman",
+    "İletişim: Türkmen Mahallesi, Atatürk Bulvarı 301. Sok. No: 1/B Kuşadası - AYDIN — Tel/Faks: 0256 614 20 43 — Ali Ergül: 0532 212 20 31 — kusadasiyereltarih@yahoo.com",
+    "Dağıtım Pazarlama: Ergül Turizm Gıda Maddeleri Ltd. Şti. Türkmen Mahallesi, Atatürk Bulvarı 301. Sok. No: 1/B Kuşadası - AYDIN Tel/Faks: 0256 614 20 43",
+    "Baskı Yeri ve Tarihi: Yeniyol Matbaası 1145/1 Sok. No: 50/A Yenişehir - İZMİR Tel: 0232 449 88 52 Faks: 0232 458 62 86 yeniyolmat@yahoo.com yeniyolmat@hotmail.com",
+    "Bu dergide yer alan yazıların yasal sorumluluğu yazarlara aittir.",
+    "# Bellek",
+    "Osmanlıca yazılmış belgelerin günümüz Türkçesine çevrilmesi uzmanlık isteyen bir konudur. Toplumumuzda yaşı seksenin üzerinde olup, her iki yazıyı da öğrenenlerin sayısı giderek azalmaktadır. Pek çok okuyucumuz ellerinde aile büyüklerinden intikal eden eski yazılı belgelerin varlığından bahsetmekte ve günümüz Türkçesine çevrilmesi hususunda yardım talep etmektedir. Kuşadası Yerel Tarih Dergisi, okuyucularından gelecek bu tür belgelerin bir kopyasını alarak, uzmanlara okutma hizmetini yerine getirecektir.",
+    "Dergimizin sayfa düzenindeki farklılığı mutlaka hissetmişsinizdir. Metin içi yazıların biraz daha büyütülmesi talebi bu sayıdan itibaren yerine getirilmiştir. Daha içerikli ve kaliteli bir yayın için önerileriniz bizim için önemlidir.",
+    "Kuşadası Hikâyeleri yazı dizisi içinde değerli yazarımız Mahmut Özay'ın, Deli Manda hikâye kitabının adı birkaç kere Deli Dana olarak yazılmıştır. Bu önemli maddi hatadan dolayı okuyucularımızdan özür dileriz.",
+    "Ekim 2010 sayısı içinde;",
+    "Nümizmat ve madalya, nişan koleksiyoncusu yazarımız Selahattin Dalkılıç, İstiklal Madalyası hakkında geniş bilgi aktarırken, zengin koleksiyonunu teslim edecek güvenilir bir makam aramaya da devam ediyor.",
+    "Efemerist Savaş Keleş, Evrak-ı Metrukât Haberleri köşesinde, Posta ve Haberleşme Tarihi ile ilgi bilgi ve belgeler sunuyor.",
+    "Mustafa Veli, Ekim 1970 de yaşanan koleralı Kuşadası günlerini Ada Sesi Gazetesinden gün be gün aktarıyor.",
+    "Müjgan Şavkay, nasıl Kuşadalı olduğunun hikâyesini anlatmaya devam ediyor.",
+    "Kaya Egel, kendine has üslubu ile Kuşadası'nda sporu ve Lozanspor, Gençlikspor rekabetini anlatıyor.",
+    "Yerel Tarih Dergisinin bu sayısında da özel konu yine araştırmacı yazarımız Sedat Onar'dan. Aziz Yorgo Katedrali. İçeriği ve fotoğrafları ile ilginizi çekecek bir yazı dizisi.",
+    "Mahmut Esat Bozkurt araştırmasını hazırlayan Nail Topal'ın Kuşadalılarla yaptığı özel görüşmelerin ikinci bölümü Yerel Tarih Dergisi sayfaları arasında.",
+    "Yanı başımızdaki tarihi değer, Kadıkalesi ile ilgili arkeolog Levent Kutbay bizi bilgilendirmeye devam ediyor.",
+    "Dededen Toruna Tüccar bir ailenin hikâyesi Mehmet Sarıdedeoğlu'nun anlatımı ile sürüyor.",
+    "Yeni köşe yazarımız Talat Turgay, hepimizin tanıdığı ve daha da yakından tanıyarak, dost olmak istediği parayı kendine has anlatımı ile bize tanıtıyor.",
+    "Yazılarınızla sizi de yanımızda görmek istiyoruz."
+   ],
+   "dergi": 1,
+   "duzeltildi": true
+  },
+  {
+   "n": 4,
+   "img": "ilk-sayilar/36/4.jpg",
+   "metin": [
+    "# Haberleşme ve Posta Tarihi",
+    "Hüseyin Savaş Keleş — EVRAK-I METRUKÂT HABERLERİ — Efemerist — 1. Bölüm",
+    "İlk insan toplulukları ile birlikte ortaya çıkan haberleşme ihtiyaçları, zaman içinde toplumların büyümesi ve toplumsal ilişkilerin gelişmesi ile artmış, çağımızda gelişen haberleşme imkânlarının da etkisi ile yüksek bir düzeye ulaşmıştır.",
+    "Yeterli bir haberleşmenin taşıdığı önem, ilk insan topluluklarından itibaren, çeşitli haberleşme araç ve yöntemlerinin bulunup geliştirilmesine yol açmıştır. Çağımızda bilim ve teknikteki gelişmeler ve haberleşme araçları günümüzdeki çeşitliliğe ve yaygınlığa erişmiştir.",
+    "İlk çağlarda, haber ulaştırmada, genellikle doğrudan doğruya habercilerden yararlanılmıştır. Daha ziyade, güvenliğin sağlanması ile ilgili olarak, ortaya çıkan haberleşme ihtiyaçları için, yerine göre, akustik veya optik araç ve yöntemler geliştirilmiştir.",
+    "Yazı ve yazı araçlarının bulunması ile haberleşmede önemli bir aşama kaydedilmiş, papirüs kâğıdının bulunması ve baskı makinesinin icadı, haberleşmenin gelişmesinde ve yaygınlaşmasında önemli bir rol oynayarak mektup şeklinde haberleşme ortaya çıkmıştır.",
+    "- Devamı Edecek -",
+    "Görsel: (Kartpostal \"LA POSTE EN TURQUIE\": fesli yaşlı adam, testi taşıyan kadın ve çocuk, köşelerde Osmanlı pulları ve Türk bayrağı; sağda fesli, yelekli, şalvarlı posta tatarı figürü)",
+    "Fotoğraf altı: Posta dağıtıcısı (üstte) Posta tatarı (yanda)"
+   ],
+   "dergi": 2,
+   "duzeltildi": true
+  },
+  {
+   "n": 5,
+   "img": "ilk-sayilar/36/5.jpg",
+   "metin": [
+    "# İstiklal Madalyası",
+    "Selahattin Dalkılıç — İller Bankası Emekli Baş Kontrolörü",
+    "İstiklal Madalyası, Kurtuluş Savaşı'nda yararlılık gösteren askerlere ve sivillere, o dönemde milletvekili olanlara, savaşa katılan alayların sancaklarına, Erzurum ve Sivas kongrelerine katılanlara, İstiklal Madalyası Kanunu adlı özel bir yasaya göre verilen madalyadır.",
+    "Kurtuluş Savaşı sonuçlandıktan sonra, savaş sırasında cephede ve cephe gerisinde yararlılık gösterenlere madalya verilmesi konusu Türkiye Büyük Millet Meclisi'nde görüşüldü. 29 Kasım 1920 günü mecliste kabul edilen 66 sayılı kanun, 4 Nisan 1921 günü Resmi Gazete'de yayımlanarak yürürlüğe girdi.",
+    "Daha sonraki yıllarda çıkarılan bazı kanunlarla ana kanun olan 66 sayılı kanuna ilaveler yapılmıştır. Örneğin 1924'te çıkarılan 525 sayılı kanun, İstiklal Madalyası'nın varislere geçişi ile hükümleri, 1926'da çıkarılan 869 sayılı kanun ise ilk defa madalya alacaklar ile ilgili hükümleri içerir.",
+    "Kanuna göre, İstiklal Madalyası sağ göğüs üzerine her gün takılır, medeni haklarını kaybedenlerle cinayet suçundan hükümlü olanlar İstiklal Madalyası'nı taşıma hakkını kullanamazlar.",
+    "İstiklal Madalyası'nın çıkarılmasından sonra Osmanlı dönemine ilişkin tüm madalya ve nişanlar iptal edilmiştir.",
+    "1 Kasım 1926 tarihine kadar Türkiye Büyük Millet Meclisi'nce verilmiş olan İstiklal Madalyaları'nı, bu tarihten sonra müracat edenlere Millî Savunma Bakanlığı tarafından verilmiş olup toplam 95261 kişiye İstiklal Madalyası verilmiştir.",
+    "# İSTİKLAL MADALYASI KİMLERE VERİLİR?",
+    "15 Mayıs 1919'dan 9 Eylül 1922 tarihine kadar süren Kurtuluş Savaşı'nda cephede veya cephe gerisinde kahramanlık ve fedakârlık gösterenlere;",
+    "30 Ocak 1929 gün ve 3579 sayılı kanun gereğince; Kurtuluş Savaşı'nda milli orduda görev alan alay sancaklarına;",
+    "Türkiye'de, İstiklal Madalyası sahibi iki şehir bulunmaktadır. Bunlar Kahramanmaraş ve Kastamonu (İnebolu ilçesi)'dur.",
+    "Kahramanmaraş, 21 Ocak 1920 – 11 Şubat 1920 arasında kurtuluş mücadelesi vererek şehri Fransız işgalinden kurtaran halkın kahramanlığı nedeniyle 5 Nisan 1925'te kırmızı şeritli istiklal madalyası ile ödüllendirilmiştir. Kurtuluş Savaşı sonrasında Meclis'ten gelen, şehirde Kurtuluş Savaşı'na katılanların bildirilmesi şeklindeki yazı üzerine toplanan şehrin ileri gelenlerinin \"Maraş'ta Milli Mücadele'ye katılmayan tek bir fert bile yoktur\" cevabı üzerine TBMM, madalyayı fertlere değil bütün şehir halkına verme kararı almıştır. 1925'ten beri 12 Şubat'ta gerçekleşen törenlerde şehrin İstiklal Madalyası bayrağa törenle takılarak bu olay canlandırılır.",
+    "İnebolu ise 9 Nisan 1924 tarihli TBMM kararıyla İnebolulu kayıkçıların gayretleri ve başarıları nedeniyle beyaz şeritli istiklal madalyası ile ödüllendirilmiştir. Madalya, İnebolu Belediyesi'nde muhafaza edilmektedir. Her yıl 9 Haziran'da tören alanında istiklal madalyası ile birlikte verilen berat açılıp okunur.",
+    "# MALZEMESİ, BOYUTLARI, SEMBOLÜN TESPİTİ, ANLAMI",
+    "İstiklal Madalyası'nın şeklinin belirlenmesi konusuyla Mustafa Kemal tarafından İstiklal Madalyası yasa tasarısını hazırlamak için görevlendirilen Mustafa Necati Uğural ilgilenmiştir. Darphane tarafından bir tasarım yarışması açılmış, yarışmayı 9 Ocak 1923'te heykeltıraş Mesrur İzzet Bey'in yaptığı tasarım kazanmıştır.",
+    "İstiklal madalyası oval şeklindedir. Pirinç'ten yapılmıştır. Çapı 35x40 mm, ağırlığı 15.55 gramdır.",
+    "- Devam Edecek -",
+    "Görsel: (İstiklal Madalyası'nın ön ve arka yüzü, kurdeleleriyle)"
+   ],
+   "dergi": 3,
+   "duzeltildi": true
+  },
+  {
+   "n": 6,
+   "img": "ilk-sayilar/36/6.jpg",
+   "metin": [
+    "# Ekim 1970'de Kuşadası",
+    "Mustafa Veli — BEN BURADAYIM EY TARİH",
+    "Görsel: (Ada Sesi gazetesinin logosu)",
+    "Ah dilim! Seviniyorsun kapı önü sohbetlerinde Ekim soğuğu ile geldi. Kapı önü sohbetleri kapandı. Artık kapı arkalarından bakılıyor sokağa. Yağmurlu da oluyor gözyaşlarıyla da. Sancılı beklentilerin telaşları da sarıyor yüreğimizi. Çünkü ülke öyle bir değişimin çemberinden geçiyor ki soluksuz kalıyoruz. Yine de bir nefes almak için geçmişe dönüyorum. Nefes alabilecek miyim? Nefes alabilsem de yarına beyaz düşlerim ulaşabilecek mi? Ben buradayım ama ey tarih kapı önü sohbetlerini sen sevmiyor musun yoksa? Bak neler yapmışsın Ekim 1970 yılında Kuşadası'nda.",
+    "# 2 EKİM 1970 CUMA",
+    "♦ İlçemizin Kanalizasyon Projesi İller Bankasınca 4 Milyon 600 Bin Lira keşif bedeli üzerinden ihale edilen ilçemiz kanalizasyon projesinin son yapılan müdürler toplantısında reddedildiğini öğrenmiş bulunuyoruz. Türkiye'de ilk defa ilçemizde tatbik edilecek olan modern sistemli kanalizasyon projesinin bu ikinci defa reddedilişidir. İhaleyi alan firmanın projesinin reddedilmesi ilçemiz kanalizasyon işini aksatmaktadır. Bununla ilgili olarak hazırlanan 3. Proje kabul edildiği takdirde kanalizasyon işine hemen başlanacaktır.",
+    "Ey okuyucu senden özür dileyerek bu notu yazmam lazım. Eskiden Kuşadası'nda evlerin tuvaleti hep dışarılardaydı. Bizim de kapı önünde üzeri kalın bir saçla kaplı foseptik (bok-mal) çukurumuz vardı. İki ayda bir babam içine girer ve temizlerdi. Ben de çocuktum. İçinden bir top çıkınca hemen yıkar sevinerek oynardık arkadaşlarla. Herkesin evinin bahçesinde böyle bir çukur vardı. Ne temizlikten ne de bakterilerden haberimiz vardı. Hiç duymadık lağım kutularını. Şimdi de Kuşadası'nın ortasından geçen dere kokuyor. Kaleiçi'nde çalışanlar mazgalları örtüyor. Lağım kokuları gelmesin diye. Eskiden ne kadar alışıktık ahır kokularına. Düğünler ahır kokulu damlarda yapılırdı. Herkes eğlenirdi. Sana yazmak istedim. Sevgili okuyucu İyi miydi? Ee hiçbir şeyin farkında değildik. Zaman O'nu istiyordu. O zamanı yaşadık. Tuvalette bezlerle silinirdik (taret) . Tuvalet kâğıdı vardı da kullanmadık mı? Bilmiyorduk. Kanalizasyon işi bu yüzden çok önemli. Bakalım ne zaman döşenecek? Umarım 4. projeye varmaz!",
+    "♦ Gemiler kışın da gelecek. İlgili kaynaklardan memnuniyetle istihbar ettiğimize göre şubat ayı sonuna kadar ilçemize gemi seferleri yapılacaktır. Akdeniz Turizm Acentesine bağlı turist gemilerinin kış mevsiminde de ilçemize geleceği ilçemiz esnafı arasında büyük bir sevinç yaratmıştır. Normal gemi seferi ise 15 Kasım'a kadar devam edecektir.",
+    "Keşke bu yıl da böyle olsa 2010 yılında. Deniz boş kalmasın. Gemiler gelsin ışıl ışıl. Kayıklar dolaşsın. Neden bir kendimize özgü kayıklar yapamıyoruz? Gondol misali. Gelen turistleri bunlarla gezdiremiyoruz? Yıllar önce düşünmüştüm bir tişört desenim için. Ön kısmı kuş başlı bir kayık. Gezinsin bu kayıklar Kuşadası Körfezinde. Kim bilir belki bir gün bu hayalim gerçek olur.",
+    "♦ Agora 2'yi Dalgalar Sürükledi. Üç günden beri, yaz günlerini biranda geride bırakan şiddetli poyraz, ilçemizde kış ortalarını hatırlattı. Bu cümleden olarak, kış aylarında dahi nadir rastlanan deniz muhalefeti dolayısıyla balık avı yapılamadı. Bu arada yurdumuzda ilk defa ilçemizde inşa edilen yüzer restoran ve diskotek Agora 2'nin halatlarını koparan şiddetli dalgalar açıklara sürüklenmiştir. Agora 2 Kış Limanı koyuna çekilerek muhafaza altına alınmıştır.",
+    "Bunun öyküsünü daha önceki sayılarda sahibi Şenol Şengü sana yazmıştı sevgili okuyucu.",
+    "# 6 EKİM 1970 SALI",
+    "♦ A.P.'nin Kongresi Cuma Günü Yapıldı! İlçemiz siyasi partilerinden Adalet Partisinin Kongresi geçtiğimiz Cuma günü çay bahçesi kışlık salonunda yapılmıştır. Aydın milletvekili ve Büyük Millet Meclisi Başkan Vekili Fikret Turhangil, Aydın A.P. başkanı Metin Taş ve kalabalık bir seçmen kitlesi ile delegelerin hazır bulunduğu kongre baştan sona kadar samimi ve olgun bir hava içinde geçmiştir. Seçimler yapıldıktan sonra, [okunamadı] esnasında dilek ve temenniler faslında söz alan Kazım Muyti, partiyi bölmek isteyenlere çatmış \"Asil Türk milletinin sinesinde bu gibi parazitler yaşayamaz\" demiş"
+   ],
+   "dergi": 4,
+   "duzeltildi": true
+  },
+  {
+   "n": 7,
+   "img": "ilk-sayilar/36/7.jpg",
+   "metin": [
+    "ve tarihi fıkralarla misaller getirmiştir. Kazım Muyti'den sonra söz alan Tuğrul Kutucu tabak esnafının bugünkü müşkülatına bir çare bulunmasını istemiş, bu işin hükümetçe ele alınması hususunda dilekte bulunmuştur. Son olarak seçmenlerine hitap eden Fikret Turhangil, parti içindeki bölücülerin (41 ler) millet için zararlı olduklarını, hep kendi çıkarlarına çalıştıklarını söylemiş; \"Eğer, Saadettin Bilgiç, Faruk Sükan ve diğer arkadaşlarına bakanlık verilseydi böyle yaparlar mıydı?\" demiştir. Daha sonra Günaydın gazetesinin Demirel hakkında yaptığı menfi yayınlara temas eden Turhangil, \"Demirel, Günaydın gazetesinin kâğıt fabrikası kurma teklifini reddettiği ve gayrimeşru yoldan 2 milyon dolarlık dövizi yurt dışına çıkarmasına müsaade etmediği için Günaydın gazetesince Demirel hakkında veryansın yapılmaktadır. Bütün maksat gayrimeşru menfaat sağlanmasına izin verilmediğinden dolayıdır.\" Demiştir. Son olarak yapılan tasniflerde başkanlığa ekseriyetle Kazım Muyti'nin seçildiği tespit edilmiştir. Yeni idare heyetine de Hüseyin Yakan, Hüsnü Seçer, Mercan Küçükyağcı, Sıtkı Kutucu, Halil Filiz, M. Ali Şengün, Cahit Limoncu ve Muhittin Bilici seçilmişlerdir.",
+    "Bu arada Tuğrul Kutucu'nun tabak esnaflarla ilgili sorunları hükümetçe ele alınmadı demek ki tabaklık sona erdi.",
+    "♦ Devrim Okulunun Bahçe Duvarları Çevriliyor. Yıllardan beri muallakta bulunan ilçemiz Devrim İlkokulu bahçesine duvar çevrileceğini memnuniyetle öğrenmiş bulunuyoruz. Devrim İlkokulu Aile Birliği ile okul müdürü Abdullah Yüce'nin gayretli çalışmaları neticesinde çevrilmesi kesinleşen bahçe duvarlarının inşasına önümüzdeki günlerde başlanılacaktır. Böylelikle Devrim İlkokulunda okuyan yavrularımız mezbelelikten kurtulmuş olacaktır.",
+    "Ah benim güzel okulum. 1968 yılında mezun olmuştum. Okulun önü şimdiki Yunus Emre Parkına kadar bomboştu. Parkın olduğu yerde cuma pazarı kurulurdu. Ne belediye düğün salonu, ne de dükkânlar vardı. Ölçüm yapardık. Aradaki mesafe 100 metre çıkardı. Tek katlı bir binanın çatısı lamarina ile kaplı idi. Yağışlı havalarda yağmur sesleri dersi anlatan öğretmenimizin sesini bastırırdı. Yıkıldığına o kadar çok üzüldüm ki. Öğretmenim Halide Edip Vural'dı. Tanıdığı öğrencilere farklı davranırdı. Diğer öğrencilere dayak. Yine de nur içinde yatsın. Ne oldu duvarlarda çevrildi de? Şimdi o güzelim arka bahçesi aş evi oldu. Ağaçlar kesilmesin diye imza kampanyaları düzenlemiştim. Yine de kesildi hepsi. Gün geliyor ağaçlar da kesiliyor insanlar da yok oluyor. Sahip çıkamıyoruz değerlerimize. Ama şunu isterdim; okuduğum sınıfı görmek. Zaten bir tek Mahmut Esat Bozkurt İlkokulunun sınıfları kaldı. Yedi Eylül İlkokulunun sınıfları kaldı. Yedi Eylül İlkokulu da bitti, Devrim İlkokulu da.",
+    "Fotoğraf altı: Devrim okulu müdürü Abdullah Yüce, Leyla, Bayrak tutan Fahriye, Mustafa Veli, Esin Öge, [okunamadı] Yıldırım (Alp), Halide Edip Vural (Öğretmen), Emine.",
+    "♦ Belediye Meclisi Yarın Toplanıyor. İlçemiz Belediye Meclisi yarın saat 20.00 de belediye koridorunda toplanacaktır. Toplantıda yedi maddelik gündem müzakere edilerek karara bağlanacaktır.",
+    "# 9 EKİM 1970 CUMA",
+    "♦ Sürmanşette yeni kaymakamın fotoğrafı. Kaymakamımız Güzeliş Bugün Göreve Başlıyor! Ve sağda şık bir kadraj içinde Sayın Güzeliş'in Kuşadalılara mesajı yer alıyor. Okuyalım.",
+    "Görsel: (Ada Sesi gazetesinin \"KAYMAKAMIMIZ GÜZELİŞ BUGÜN GÖREVE BAŞLIYOR!\" manşetli sayfası, kaymakamın fotoğrafıyla)",
+    "Fotoğraf altı: Kaymakam İsmail Güzeliş göreve başlıyor haberi",
+    "\"Yeni atandığım Kuşadası Kaymakamlığı görevime bugün başlamış bulunuyorum. Tabii güzelliği ve insanlarının olgunluğu ile daha ilk günden beri bana kendini sevdiren bu güzel ilçede çalışmak benim için büyük bir zevk olacaktır. Kuşadası'nda kaldığım süre içinde, benden evvelki meslektaşlarım gibi birkaç eser bırakmak ve halka güler yüzle hizmet edebilmek en büyük emelimdir. Bu konuda bütün Kuşadalıların bana yardımcı olacaklarına inanıyorum. Bütün Kuşadalıları sevgi ve saygıyla selamlarım.\"",
+    "Ve böylece Kuşadası'nda İsmail Güzeliş devri başlamış oluyor.",
+    "♦ İlçemizde Kasap ve Fırıncılar Yine Zam Talebinde Bulundu! ……Belediye encümeni ise böyle bir neticeye yanaşmamakta ancak diğer il ve ilçelerle temas kurarak ona göre hareket edeceğini kararlaştırmıştır.",
+    "♦ Toplanamadılar. Geçtiğimiz Çarşamba günü riyasetçe belediye meclisine sunulan 7 maddelik gündem ekseriyet sağlanamadığı için müzakere edilmemiştir. Belediye Meclisi pazartesi günü tekrar toplanacaktır.",
+    "♦ Başkan Sağnak Ankara'ya Gitti! Belediye Başkanımız Ö. Taylan Sağnak şehrin sorunları ile ilgili olarak dün Ankara'ya gitmiştir. Belediye sarayı kapsamında bulunan Liman Başkanlığı binası ile eski askerlik şubesi binasının belediyeye intikal ettirilmesi için İmar ve İskân Bakanlığında ve Hazine Genel Müdürlüğünde temaslar yapacak olan Başkan Sağnak muhtemelen Salı günü şehrimize dönecektir."
+   ],
+   "dergi": 5,
+   "duzeltildi": true
+  },
+  {
+   "n": 8,
+   "img": "ilk-sayilar/36/8.jpg",
+   "metin": [
+    "# 13 EKİM 1970 SALI",
+    "♦ Hanım Camii Çevresine 75 Adet Dükkân mı Yapılacak? İtfaiye teşkilatında olan başarısı yanı sıra son günlerde şehrin sorunları üzerinde de olumlu uyarmaları ile dikkatleri üzerine çeviren Ali Özazman, Hanım Camii bahçe duvarlarının yerine dükkânlar yapılması için teklifte bulunmuştur. Ali Özazman'ın bu teklifi Camileri Koruma Derneği üyeleri arasında müspet karşılanmıştır. Önümüzdeki günlerde bu iş ile ilgili bir toplantı yapacak olan Camileri Koruma Derneği Yönetim Kurulu Hanım Camii'nin çevresine dükkân yapılması için faaliyete geçecektir. İlgililerin ifadesine göre dört cephesi yol olan Hanım Camiinin bahçe duvarı yerine 75 adet dükkân yapılacaktır.",
+    "Haber böyle ama maalesef hayata geçirilemedi. Bence iyi de oldu.",
+    "♦ İlçemize 8 Öğretmen Tayin Edildi.",
+    "♦ Kıbrıs Caddesine İstinat Duvarları Yapılacak! İlçemiz İtfaiye amiri Ali Özazman'ın uyarması üzerine Kıbrıs Caddesi istinat duvarlarının yapılacağını memnuniyetle öğrenmiş bulunuyoruz. Özazman'ın uyarısı üzerine durumu müzakere eden belediye encümeni istinat duvarlarının yapılmasını uygun bularak derhal faaliyete geçilmesi için bu işi karar altına almıştır. Yine Ali Özazman'ın teklifi üzerine Yat Limanı şantiyesinden istinat duvarlarında lüzumlu taş temin edilmiştir. Kadastrodan krokileri istenen Kıbrıs Caddesi'nin istinat duvarı işi önümüzdeki günlerde başlayacaktır.",
+    "Haber konusu olan duvarlar yapıldı. Bana ilginç gelen, o yıllarda inşaatı süren Yat Limanından taşların temin edilmesi hem kolaylık hem uyanıklık olmuş. Aferin Belediyeye.",
+    "# 16 EKİM 1970 CUMA",
+    "♦ Kaymakam Güzeliş İlk Toplantısını Halkla Yapacak. Bir hafta önce göreve başlayan ilçemiz Kaymakamı İsmail Güzeliş 26 Ekim pazartesi günü saat 14.00 de çocuk kütüphanesi salonunda bir açık oturum düzenleyecektir. Bununla ilgili olarak önceki gün gazetemizi ziyaret eden Sayın Güzeliş \"Kuşadası'nın pek çok sorunları var, yapılacak açık oturumda herkes fikrini açıkça söyleyebilecektir.\" Demiştir.",
+    "Dediğim gibi Kuşadası'nda İsmail Güzeliş devri başladı.",
+    "♦ Erman Film Şirketi İlçemizde Film Çevirecek! Yerli film şirketlerimizden Erman Filmin İlçemizde film çevireceğini istihbar etmiş bulunuyoruz. Yurdumuzun tarihi ve turistik yerlerini kapsamına alacak olan film özellikle Avrupa sinemalarında gösterilebilecektir. Renkli olarak çevrilecek filme \"Cennet Türkiye\" adı verilecektir. Bununla ilgili olarak Erman Film mensupları önümüzdeki günlerde ilçemize gelerek filmin çekimine başlayacaklardır.",
+    "Erman Film Türkiye'nin en büyük film şirketlerinden biriydi. Bu filmin bugün elimizde olmaması Kuşadası için büyük bir kayıp. İnşallah bir kopyası bugünlere ulaşmıştır.",
+    "Bu arada gazetenin sağ köşesinde şık bir çerçeve içerisinde Kampanya! Adlı bir haber var. Okuyalım bakalım ne kampanyasıymış?",
+    "♦ Kaymakamımız Sayın İsmail Güzeliş'in himayelerinde gazetemiz Gençlikspor için yardım kampanyası açmıştır. Maddi, manevi yardımdan yoksun bulunan ve sahaya çıkacak ayakkabısı dahi olmayan ilçemizin yegane spor kulübü Gençlikspor'un sorunlarını göz önüne alarak açtığımız yardım kampanyasına sayın halkımızın seve seve iştirak edeceklerine kaniiyiz. Kampanyanın öncülüğünü yapan gazetemiz ADASESİ 100 lira ile kampanyaya başlar.",
+    "Nihayet' Hah şöyle! Akılları başlarına gelmiş Kuşadalıların. Neydi o öyle Ankara'ya gidip Gençlik ve Spor Bakanı İsmet Sezgin'in verdiği 22 çift formaya 22 çift ayakkabıya, bir adet kaleci kazağına, tozluk ve çoraba minnet duymak? Umarım kampanya başarıya ulaşır.",
+    "Fotoğraf altı: Kaymakam İsmail Güzeliş, Kuşadası Gençlikspor futbolcuları yöneticiler Şevki Hasırcı ve Lütfi Bakışoğlu (Ekim 1970)",
+    "# 20 EKİM 1970 SALI",
+    "♦ Kolera ile İlgili İlçe Hıfzıssıhha Komisyonu Toplandı. Kaymakam Güzeliş Esnafı Bizzat Kontrol Edecek!.. Kolera hastalığı ile ilgili önleyici tedbirlerin alınması amacıyla ilçe hıfzıssıhha komisyonu dün saat 14 de kaymakamlık makamında ve kaymakam İsmail Güzeliş'in başkanlığında toplanmıştır. Toplantıda özellikle halkla teması olan esnaflar üzerinde durulmuştur, kahveci, lokantacı ve berber esnafının temiz olmak kaydıyla beyaz Ceket giymeleri ve servis yaptıkları kapların temiz olması kararlaştırılmıştır. Bu karara riayet etmeyen esnafın dükkânı kapatılacaktır. Kontroller ise kaymakamımız İsmail Güzeliş tarafından bizzat yapılacaktır.",
+    "Hayda! Ne bu böyle? Kuşadası turizmi şimdi olduğu gibi hastalıklarla mı sekteye uğrayacak? Nitekim öyle olmuş. Alttaki haber turizmin koleradan aldığı darbenin belgesi;",
+    "♦ Gemi Seferleri Kaldırıldı. İstanbul'un Sağmalcılar semtinde görülen kolera hastalığı sebebiyle, yabancı gemiler seferlerini iptal etmişlerdir. Hal böyle olunca ilçemize normal sefer yapan turist gemilerinin dünden itibaren seferleri kaldırılmıştır. Öte yandan şehrimizin turistik otelleri gerek mevsim sonu itibariyle gerekse kolera hastalığından mütevellit turistlerin yurdumuzdan ayrılmaları sebebiyle sezonu kapamışlardır."
+   ],
+   "dergi": 6,
+   "duzeltildi": true
+  },
+  {
+   "n": 9,
+   "img": "ilk-sayilar/36/9.jpg",
+   "metin": [
+    "Al sana hastalık yüzünden Kuşadası turizmine darbe sevgili okuyucu. Hani gemi seferleri kış ayı boyunca da devam edecekti? Haliyle bu gemiler Türkiye'ye sadece Kuşadası için gelmiyorlar, İstanbul'a da gidiyorlar. İstanbul'da görülen hastalık yüzünden seferler iptal olunca Kuşadası turizmi de yara almış oldu.",
+    "Yine şık bir çerçeve içerisinde Gençlikspor'a yardım kampanyası ile ilgili bir haber. Anket demişler ama doğrusu kampanyaya ilgi fazla olmalıydı. Gazetemizin Gençlikspor için açtığı yardım kampanyasına Sayın sporsever halkımız büyük ilgi göstermiştir. Ve mali imkânsızlıklar içinde bulunan Gençlikspor'a gazetemiz aracılığı ile yardımlar devam etmektedir. 4 gün önce başlayan kampanyamıza düne kadar 1130 lira gelmiştir. Kampanyamıza iştirak eden sporsever halkımızın isimlerini ve yaptıkları yardım miktarını önümüzdeki sayıdan itibaren yayınlayacağız. Kampanyamız devam etmektedir.",
+    "Bu kampanya Gençlikspor'a moral oldu demek ki o hafta yaptığı Bozdoğan Gençlikspor'u 3–1 mağlup etmiş. Maçın ilk golünü 10. dakikada Hüseyin, ikinci golünü 31. dakikada Osman atmış. Bozdoğan gole 58. dakikada Kazım ile kavuşmuş. Gençlikspor'un 3. golünü atan futbolcunun adı yok. İlginç olan Gençlikspor futbolcularına 5 üzerinden verilen puanlar. Yazayım ve bu vesile ile o maçtaki futbolcuları öğrenelim. İzzet 3, Oral 2, (Ali)2, Hikmet 3, K. Nedret 3, Ümit 4, Aydoğan 3, Ahmet 3, B. Nedret 3, Ata 3, Hüseyin 3, Osman 3. En yüksek puanı alan hâkim Şefik Bey'in oğlu Ümit Şakrak. Ayağına top değmemiş biri olarak benim futbol haberim ancak bu kadar olur sevgili okuyucu. Kusura bakma.",
+    "# 23 EKİM 1970 CUMA",
+    "♦ İstanbul'dan İlçemize Gelenler Karantina Altına Alınacak. İstanbul'dan İlçemize Gelen Vatandaşları İhbar Ediniz! Bu cümleden olarak ilçemizde de gerekli tedbirlerin alınmasına başlanmıştır. İstanbul'un Sağmalcılar semtinde çıkan kolera salgınının yayılmaması gerekçesiyle alınan bu tedbire riayet edilmesi gerekmektedir. İstanbul'dan ilçemize herhangi vesilelerle gelen vatandaşların hükümet tabipliğine ihbar edilmesi bildirilmektedir. Hangi sıfatla olursa olsun, İstanbul'dan ilçemize gelen vatandaşlar sağlık merkezinde 5 günlük karantina altına alınacaktır. Vatandaşlarımızın bu çok önemli tedbire riayet etmeleri rica olunmaktadır. Bununla ilgili olarak emniyete, jandarmaya ve mahalle muhtarlarına talimat verilmiştir.",
+    "Kolera Günlerinde Kuşadası. İhbarcılık. Karantina. Hem de 5 gün. Korku. Korku hem de ne korku! Şu haberin başlığına bak sevgili okuyucu.",
+    "Dikkat !.. Kadınlar Denizi Çeşmesinde Koli Var. Bundan bir süre önce yapılan tahliller neticesinde Emek Palas Otelini geçtikten sonra yol üzerindeki çeşmenin suyunda koli olduğu görülmüştür. Şehir suyunda ise koli olmadığı açıklanmıştır. Kadınlar Denizindeki çeşmeden su içilmemesi ve suyun kullanılmaması şimdilik kaydıyla tavsiye edilmektedir.",
+    "Koca yaz bu çeşmeden binlerce kişi su içti de bir şey olmadı. Şimdi mi geldi bu koli? Her yerde koli basili aranmaya başlanmış. Daha önce aklınız neredeydi? Suları neden tetkik etmediniz? Koli basili herhalde kışın havası güzel diye Kuşadası'nı tercih etti! Peki, şimdi madem çeşmedeki suda koli basili olduğu anlaşıldı, bunu hangi İstanbullu getirdi? Biz önce kendi şehrimizi temiz tutmaya bakalım. Alın bakalım şehir ne haldeymiş 1970 Ekiminde?",
+    "♦ Hıfzıssıhha Kararına Rağmen Şehir Pislik İçinde…. 15 gün önce yağan yağmurlardan arta kalan molozların cadde ve sokaklardan hala temizlenmediğini, bilhassa Türkmen Mahallesindeki bir umumi helâdan sokağa pisliklerin sızdığını söylemişlerdir. İçinde bulunduğumuz bu nazik durumda ilgililerin lakayt kalmaları ve şehrin temizliğine yönelinmemesi, kontrollerin yapılmaması esefle karşılanmakta, vatandaşlar arasında şikâyet konusu olmaktadır.",
+    "Yazımın başında da belirttim sana ey okuyucu; Fosseptik çukurları vardı diye. Bez kullanırdık diye. Şehir bu haldeyken ne koli kelimesini duyduk ne de kolerayı. Yetkililer neden önlem almıyorlardı? Kanalizasyon neden geç geldi? Ama şu da var; insanlar o şartlarda yamalı da olsa tertemiz giyinirdi.",
+    "♦ Bu arada herkes koleralı insan arayadursun işçilerin grevi ancak arka sayfada yer bulmuş. Okuyalım.",
+    "Yat Limanı Grevi Emniyet Altına Alındı. İlçemizde inşa edilmekte olan Ana yat limanında işin sona ermekte olduğu şu günlerde işveren tarafından 6 işçinin işine son verilmesi üzerine 200 işçiden 60 işçi fiili grev kararı almışlardır. 3 günden beri devam eden 60 işçinin fiili grev kararı ile ilgili olarak bugün Aydın'da Çalışma Müdürlüğünde bir toplantı yapılacaktır. Diğer 140 işçi ise işlerine devam etmektedirler. Yat limanı şantiyesinde herhangi bir olaya meydan verilmemesi için Söke ve Koçarlı'dan jandarma istenmiş ve Yat limanı civarında emniyet tedbirleri alınmıştır.",
+    "Vay vay vay. Bence önemli bir olay bu grev haberi. Bir de bakar mısın ey okuyucu Söke'den, Koçarlı'dan jandarma getiriliyor! Jandarma koli basili aramaya neden çağırılmadı? İşin şakası tabi. Ama jandarma koliyi daha çabuk bulup çaresine bakamaz mıydı? Esprim berbattı kabul ediyorum ama bence bu olay manşet olmalıydı.",
+    "# 27 EKİM 1970 SALI",
+    "♦ Güzeliş'in Düzenlediği Büyük Toplantı Yapıldı!...",
+    "♦ Yayınımız Üzerine Kaymakam Güzeliş, Şehrin Temizlenmesi İçin Talimat Verdi.",
+    "Bu arada Ahmet Tabak kolera ile ilgili bir köşe yazısı yazmış. Devamı da var.",
+    "# 30 EKİM 1970 CUMA",
+    "♦ Cumhuriyetimizin 47. Yılını Dün Heyecanla Kutladık. Bando ekibi takdir topladı.",
+    "Solda Atatürk'ün fotoğrafının yanında bir cümlesi, \"Egemenlik Kayıtsız Şartsız Milletindir.\" Haberi yazmıyorum, çünkü şimdi(lik) Cumhuriyet Bayramları daha güzel kutlanıyor.",
+    "♦ Kaymakam Güzeliş Şehri Taradı! Salı günü beraberinde belediye başkanı Ö. Taylan Sağnak, hükümet tabibi Arif Barutoğlu, emniyet ve belediye zabıta mensupları olduğu halde şehri taramıştır. Gerek şehrin temizliği, gerekse etiket kontrolü amacıyla tek tek esnafı kontrol eden Güzeliş ve beraberindekiler esnafın noksanlarını not alarak, noksanların tamamlanması için ikazda bulunmuşlardır.",
+    "Ekim 1970 kolera günleriyle geçmiş. Kasım 1970'de kolera devam edecek mi? Kanalizasyon gelecek mi? İhbarlar olacak mı? Grev bitecek mi? Kasım ayına soracağım."
+   ],
+   "dergi": 7,
+   "duzeltildi": true
+  },
+  {
+   "n": 10,
+   "img": "ilk-sayilar/36/10.jpg",
+   "metin": [
+    "# Kuşadası'nda Spor — Gençlikspor - Lozanspor Rekabeti",
+    "Av. Kaya Egel — EGELLİ YILLAR",
+    "1933 yılında, Kuşadası İdmanyurdu adı altında bir araya gelen ve muhtemelen futbol başta olmak üzere sportif etkinliklere katılan Kuşadalı gençleri, çektirdikleri grup fotoğraflarından tanıyoruz.",
+    "Kuşadası Gençlikspor, 1934 yılında kurulmuş. O tarihten itibaren, çeşitli takımlarda karşılaşmalar yapmış. Bunların tarihlerini ve hangi takımlar olduğunu, sonuçlarını tam olarak bilemiyoruz. Bu konuda bir araştırma yapılıp \"Tarihçe\" doğru olarak tespit edilerek kayıt altına alınırsa, Kuşadası spor tarihi için büyük bir hizmet yerine getirilmiş olur. İleri tarihlerde, bu eksikliğin giderilmesini temenni ederim.",
+    "Şimdi benim anlatacaklarım, belli bir zaman kesitini içine alıyor. Çocukluk yıllarımda, futbola ilgi duydum. Güzel top oynamak için, gayret gösterdim. 1947–1950 yıllarında, Aydın Orta Okulunda okurken, Aydınspor'un bütün maçlarına giderdim. O dönemde çok iyi oyuncular vardı. Onları örnek aldım. Kuşadası'na gelince, yaşıtlarım arasında oynadığımız çift kale maçlarında, güzel örnekleri hep tatbik ettim. Zamanla, hepimiz aynı güzellikte oynamaya başladık. Fakat bize en büyük engel, ailelerimizden gelirdi. Onlar, top oynamanın, iyi bir şey olmadığını düşünüyorlardı. Bu konuda çok uğraştım. Spor yapmanın faydalarını anlatıyordum. O zamanın düşünceleri böyle idi. Şimdi ise, aileler, küçük yaşta çocuklarını, spor okullarına, kendi elleriyle götürüyorlar.",
+    "Bu arada, şu hatıramı da sizlere aktarmak istiyorum. 1955 yılında, İstanbul Üniversitesi Hukuk Fakültesi'nde öğrenci iken, şöyle bir olay meydana geliyor; Galatasaray takımında futbol oynayan Tarık isimli oyuncu, bir trafik suçu nedeniyle, mahkemeye çıkıyor. Hâkim,",
+    "Fotoğraf altı: Kaya Egel, Kaleci Şenol Keçeci, Yüksel Alkışlı 31. 08. 1952"
+   ],
+   "dergi": 8,
+   "duzeltildi": true
+  },
+  {
+   "n": 11,
+   "img": "ilk-sayilar/36/11.jpg",
+   "metin": [
+    "kimlik tespiti yaparken, soruyor; \"Ne iş yapıyorsun?\" Tarık, kendinden emin bir şekilde, cevap veriyor; \"Galatasaray'da futbol oynuyorum.\"; Hâkim, bir daha soruyor; \"Oğlum işin ne?\" Cevap aynı olunca, bakın hâkim nasıl tepki veriyor; \"Yaz kızım, boş gezer.\" İşte o dönemde, futbol ve futbolcu böyle değerlendiriliyordu. Devir değiştikçe, düşüncelerin, değer yargılarının ne kadar değişebileceğinin güzel bir örneği.",
+    "Biz, kendi hatıralarımıza gelecek olursak, futbol sevgisi, artarak devam ediyor. Kuşadası'nda futbol oynayan gençlerin sayısı çoğalıyor. 1955 yılında, top oynayan gençlerin sayısı artınca Gençlikspor takımı yetersiz kalıyor. Aynı kalitede 25–30 futbolcu, bir takıma sığmaz oluyor. Bunun üzerine, işin doğası gereği, rekabeti, yarışmayı arttırmak için ikinci bir takımın kurulması farz oluyor. İşte Lozanspor, böyle meydana geliyor. Artık Kuşadası'nda iki takım vardır. Top sahasını, bir hafta Gençlikspor, öteki hafta Lozanspor kullanıyor.",
+    "Bu arada, Gençlikspor'un Demokrat Parti, Lozanspor'un Cumhuriyet Halk Partisi ile ilgisini kurmak isteyenler çıkıyor. Bu doğru değildir. Ben her iki takımda da top oynadım. Böyle, siyasi bir ayrımcılık yoktu. Sadece sıkı bir rekabet vardı. Kuşadası'nda futbola siyaset hiç karışmamıştır. Bir yaz sezonu boyunca, her hafta, Kuşadalı sporseverlere \"futbol keyfi\" yaşatılıyordu. Zaten sinemadan başka bir eğlence de yoktu. 1955–1960 yılları arasında, Kuşadası Gençlikspor ve Lozanspor formaları için mücadele ettim ve başarılı sonuçlara imza attım. Gol atamadığım maç enderdi. Her maçta gol atar veya attırırdım.",
+    "Gençlikspor ve Lozanspor, her sezon sonunda bir final maçı yapardı. Bu maçın rövanşı yoktu. Ancak, gelecek sezonu beklemek gerekirdi. Bu itibarla sezon finali çok çekişmeli ve heyecanlı olurdu. Dışarıdan, maçın skoru hakkında tahminde bulunanlar bahse bile tutuşurlardı. Elbette maç bitiminde yenilen takım, yenen takıma Tariş'in karşısında bulunan Sibel gazinosunda rakı balık ısmarlardı. Ben köfte yerdim. İşin en keyifli yanı da bu idi. Bu gelenek iki yıl sürdü. İlk sene Gençlikspor, Lozanspor'a 3–2 galip geldi. Bir sene sonra yapılan rövanş maçı ise 3–3 berabere sonuçlandı.",
+    "Kuşadası'nda siyaset, spor ve sosyal olaylarla ilgili tespit ve değerlendirmelerimi Yerel Tarih Dergisi aracılığı ile sizlerle paylaşacağım. Bu sayıda, bir dönem aktif olarak içinde bulunduğum sporun ve spor anlayışının Kuşadası'nda nerelerden nerelere geldiğine biraz olsun ışık tutmak istedim.",
+    "Fotoğraf altı: Gençlikspor- Lozanspor maçı",
+    "Fotoğraf altı: LOZANSPOR, GENÇLİK SPOR MAÇI — Maç sonucu: 3-3 — Goller: Lozansporda: 2 Kaya Egel, 1 Ergün Sayın. — Soldan sağa Ayaktakiler: Kayhan Suluoğlu, Yılmaz, Ergün Sayın, Terzi Burhan, Nevro İsmet, Şeref, Kaya Egel, Zahireci İbrahim(seyirci), Mehmet Alkışlı, Dündar Özlü — Ayakta sağdan sola; Kemal İnan, Nuri Bilgin (K.G),Haluk Baysal (K.G) — Oturanlar soldan sağa: …. Yağbol, Saahattin, Ahmet, Kaleci Şenol Keçeci(LS), Gündüz Kutucu (KG), Zafer Eryiğit (seyirci), — Sağ başta oturan: Kurupi, Ortada yatan: Sacit Sarıoğlu (K.G)",
+    "Fotoğraf altı: Gençlikspor- Lozanspor maçı sonrası yenilen yemek.",
+    "Fotoğraf altı: Kuşadası İdman Yurdu Sporcuları - 1933"
+   ],
+   "dergi": 9,
+   "duzeltildi": true
+  },
+  {
+   "n": 12,
+   "img": "ilk-sayilar/36/12.jpg",
+   "metin": [
+    "# Kuşadası'na Yerleşmemiz",
+    "Müjgan Şavkay",
+    "Elbirlik Oteli'nde kalıyorduk ancak yazı geçirmek için kiralık bir eve ihtiyacımız vardı. Tanıştığımız herkesten bu konuda bize yardım etmelerini rica ederek bir haftayı bitirdik.",
+    "Kuşadası'nı tanımak çok güzeldi. Sabahları kahvaltı için Kalekapısı'nın yakınındaki Ünivadar'ın pastanesine gidiyorduk. İnanılmaz bir zeytinyağı tadıydı aklımda kalan… Simit, peynir, zeytinyağıyla hazırlanmış poğaçalar, kurabiyeler, adaçayları, salepler çok güzeldi. Şimdilerde bu tatları bulmak maalesef mümkün değil… Sonra ağır ağır sahildeki Toros Gazinosu'na gidiyorduk. Toros Gazinosu'nun sahibi Ahmet Bey, çok kibar ve zarif bir beydi. Elim bir kaza sonucu aramızdan ayrılıncaya kadar, zevkle yemek yediğimiz ve tatlı sohbetiyle güzel zamanlar geçirdiğimiz bir mekandı burası bizim için. Şehrin tanınmış simaları Toros'ta yemek yerken bir taraftan da oltalarını denize atıp yılan balığı avlarlardı. O yıllarda Toros'un önünde yılan balıkları oldukça boldu. Kuşadalı'lar da büyük bir keyifle o sahilde yılan balığı avlarlardı. Tutulan balıklar oltadan bırakılınca taş zemin üzerinde yılan gibi hareket ederlerdi. Balığın sudan çıktığı zamanki hareketlerini Tuğrul küçük çığlıklar atarak izler ve her seferinde mest olurdu.",
+    "Gelişimizin üzerinden bir hafta geçmesine rağmen kiralık bir ev bulamadık. Geri dönüşten başka çaremiz yoktu, vedalaşmak için Şaban Alkışlar'a gittiğimizde tüm aile onlarda kalmamız için ısrar ettiler ama biz yaz boyu başka bir aileyi rahatsız edemeyeceğimizi ve her türlü konfordan uzak bir otelde yaşamamızın da mümkün olmadığını söyledik. Kendilerine içtenlikle teşekkür ederek vedalaştık. Bir taksiye bindik. Taksi sahilde ilerlerken Kaya, şoföre ağır ağır gidin dedi. Şoför Diba Gazinosu'nda pişen balıkları öyle bir anlattı ki, Kaya ayrılmadan bir balık yiyelim istedi. Şoför gazinonun önünde park etti. Genç bir garson kapıyı açtı ve bizi deniz kenarında bir masaya oturttu.",
+    "Vakit öğle üzeriydi, deniz sahildeki kumları minik minik dalgalarla okşuyordu. Pırıl pırıl suların içinde minicik balıklar sürüler halinde dolaşıyordu. Güneş, deniz ve rüzgar öylesine bir sevgiyle kucaklaşıyorlardı ki Tuğrul heyecanla suları, balıkları, rüzgarı yakalamak için çığlıklar atıyordu. O genç garson, Tuğrul'u kucakladı ve suların kıyısına bırakıverdi. Tuğrul sevinçle bir kahkaha attı sonra suyun içinde ayağa kalktı, hayatının ilk adımını attı ve hayatının ilk sözcüklerini sevinçle \"baba - anne\" diye söyledi. Bu Tuğrul'un ilk adımı ve ilk sözcükleriydi. Biz de onun coşkusuna kapılıp, sularda minik balıkları yakalama oyununa katıldık. O sırada gazinonun sahibi masamıza geldi ve \"Hoş geldiniz\" diyerek kendisini tanıttı. Adı Şükrü Demir idi, Diba Gazinosu'nun işletmecisi ve sahibiydi. Sonra Tuğrul ile oynayan garsona \"Raşit gözünü çocuktan ayırma!\" dedi. Raşit ve Tuğrul o yaz birbirinden hiç ayrılmadı. Raşit daha sonraki yıllarda Ferah Gazinosu'nu açtı. Tuğrul çocukluğundan kalma bir sevgiyle her Kuşadası'na gelişte ona koştu. Balıkların seçimini tamamen Şükrü Bey'e bıraktık. Şükrü Bey balıkların ancak saat bir buçukta hazır olacağını söyledi. Biz de onayladık, zira daha çok vaktimiz vardı. Denizin tadına varmalıyız dedik ve su, güneş ve rüzgarla öylesine coştuk ki, yemek hazır demeseler denizden çıkmayacaktık. Yemeğimiz çok şık bir sofrada hazırlanmıştı. Şükrü Bey'e bize eşlik etmesini rica ettik, o da bizi kırmadı. Raşit Tuğrul'u zorla denizden çıkartıp getirdi. Acele giydirip sofraya oturduk, sofra muhteşemdi. Balıklar ızgaraydı ama sanki ateş değmemişti, salata bir sanatçının yaptığı tabloydu sanki…Tuğrul için gelen tabakta balık tamamen kılçıklarından ayrılmış sonra balık şekli verilmişti, balığın çevresine minik minik çiçekler böcekler yapılmıştı özenle. Tuğrul tabağındaki rengarenk çiçekleri böcekleri görünce sevinçle Raşit'i ellerinden çekti, onunda sofraya oturmasını istiyordu, Şükrü Bey",
+    "Fotoğraf altı: Müjgan Şavkay çocukları ile."
+   ],
+   "dergi": 10,
+   "duzeltildi": true
+  },
+  {
+   "n": 13,
+   "img": "ilk-sayilar/36/13.jpg",
+   "metin": [
+    "onaylayınca o da sofraya oturdu. Bir yaz boyu bu sevgi büyüyerek devam etti.",
+    "Kaya, bu güzel yemekleri hazırlayan, özellikle bir çocuk için böyle muhteşem bir tabak düşünen aşçıya teşekkür etmek ve onu kutlamak istedi. Şükrü Bey ile konuşmamızı duyan aşçı yanımıza geldi. Şükrü Bey, Kazım Usta ile bizi tanıştırdı ve kendisinin o yıl Bozdoğan'dan Kuşadası'na taşındığını, ilk defa onlarda çalıştığını ve gelecek yıllarda da birlikte çalışmak istediğini belirtti. Kazım Usta övgülerimizden ötürü memnun olduğu söyleyerek teşekkür etti. Bu beğeni ve bu güzel yemekler yaz boyu devam etti ve birkaç yıl sonra Kazım Usta kendi işyerini açtı ve elli yılı aşkın bir süreden beri aynı özen ve zevkle Kuşadası'nı dünyaya tanıtıyor. Kimbilir belki de Tuğrul'un yemek tutkusu bebekliğinde Kazım Usta'nın onun için hazırladığı tabakların belleğindeki yansımasıdır. Tuğrul ve Kazım Usta yaşamları boyunca, bir araya gelip yemekten konuşmaktan zevk aldılar. Bu yemek boyunca Şükrü Bey bize kendisinden bahsetti ama asıl konu biz olduk. Biz hikayemizi anlattık, bizi üzülerek dinledi ve \"Bizde gerçekten kiralık ev yoktur, onun için de kaymakam, savcı ve hakimden başka tüm memurlar Kuşadalı'dır\" dedi. \"Biz yaz başında alanlara göçeriz, evlerimiz boş kalır ama evlerimizi yaz için kiraya vermeyi düşünmeyiz. Hoş, buraya yaz için hiç gelen veya ev arayan da olmadı sizden başka. Siz bu açıdan ilk gelen yabancısınız, sizi kaybedersek çok üzüleceğim\" dedi.",
+    "O yıllarda ulaşımın sadece trenle yapıldığını söylersem şimdiki gençler nasıl şaşırırlar kimbilir, ancak bu bir gerçekti ve tren sabah Nazilli'den İzmir'e gider, Bir defada İzmir'den Nazilli'ye dönerdi. Biz o trenle Nazilli'ye gitmek için Selçuk'a gitmeliydik ve zaten arabamız da bizi bekliyordu. Biz kalkmak için ayağa kalkınca, Şükrü Bey \"Daha üç saatiniz var, çocuk oralarda sefil olur, bizim çardak karşıda. Çocuk sizi götürsün, tren vakti gidersiniz\" dedi. Raşit'e de \"Koş oğlum Gülfidan Teyze'ne misafir geliyor de Nerminde abları karşılasın\" dedi. Raşit ok gibi koştu, ben kucağımda uyuyan oğlumla yolu geçtim. Bizde tütün yoktur, onun için boyu bir metreye uzanan, toprağı tamamen kaplayan bu bitki benim için ilginçti. Tütünlerin arasından onbeş, onaltı yaşlarında bir genç kız bize doğru geliyordu. Altın renkli saçları omuzlarına dökülmüştü. Bir tütün fidanı gibi incecikti ve soylu bir görünümü vardı. Yanıma gelince \"Ben Nermin!\" dedi \"Çocuğu ben alayım\" diyerek Tuğrul'u kucakladı, başını göğsüne yasladı ve çardağa doğru \"Anne, misafirimiz geldi\" diye seslendi. Kırkbeş - elli yaşlarında bir hanım bana doğru koştu ve beni \"Hoş geldin güzel kızım\" diyerek kucakladı. Nermin'e \"Sen çocuğu yatır kızım\" dedi, beni çardağın önündeki renkli basma minderlerle döşenmiş çardağa oturttu ve bana Kuşadası'nı, ailesini ve tütünü anlattı. Sonra benim kim olduğumu, neden buraya geldiğimi sordu. Tercümanların Şaban Efendi'yi, hanımını, kızları Zeynep Hanım'ı, Karabük'e gelin giden Rahime'yi ve küçük kızlarının nasıl hanım bir kız olduğunu anlattı. Kuşadası'ndan dönmememizi, onlar alanda olduklarına göre pekala onların evinde kalabileceğimizi söyledi. O şimdi Şükrü ile bu konuyu konuşup halederdi, onca yol gelindikten sonra bir dönmemeliydik. Nermin çay yaptı, incir, üzüm, karpuz ikram etti. Tuğrul uyandı, Nermin ile oyun oynadılar, bence bizim trenimizin saati geçmişti. Başımı denize doğru kaldırdım ve birden ayağa fırladım. \"Tanrım\" dedim \"Seni seviyorum, bana bu güzellikleri görmeyi nasip ettiğin için…\"",
+    "Gördüğüm manzara muhteşemdi. Yirmi üç yıllık yaşamımda her gün akşam olmuştu, güneş batmış, gece olmuştu. Her gün her gece yerini yeni bir sabaha bırakmıştı ve bu değişimleri akşam, gece, sabah diye kabul etmiştim. İlk defa hayatımda akşamın nasıl tanrısal bir güzellikte olduğuna tanık oluyordum. Tanrıya bu güzelliği yarattığı için şükrettim. Karşımda deniz kıpır kıpır lacivertten kızıla doğru uzanıyordu ve suyun bitiminde güneş, kızıl bir alev topu gibi denizin koynuna aşkla yavaş yavaş gömülüyordu. Gözlerimden yaşlar akarak bu ilahi manzarayı kutsadım. Bizi akşam yemeği için Diba'ya çağırıyorlardı, tren çoktan gitmişti ve tanrının yazgısı işlemekteydi. Her gün bu manzarayı hiç önemsemeden yaşayanlar benim içimdeki ilahi duyguları anlayamazlardı.",
+    "Aradan elli küsur yıl geçti ve ben güneşin, ayın doğuşunun, batışının kutsal bir ayin olarak yapılmasını isterim. Belki yıllar sonra benim gibi düşünen bir girişimci, Artemis mabedi gibi bir gazino yapar ve orada tapınak kıyafetleriyle böyle ayinler düzenler turistler için…",
+    "O geceyi, ben ve oğlum Gülfidan hanımların çardağında geçirdik. Sabah onlarla tütün kırdık, sonra tütün dizdik ve sonra öğle uykusuna yattık. Sonra Raşit geldi, hepimizi Diba'ya davet etti. Giyindik gittik, çay içtik. Ardından \"Sizi evinize götürelim\" dediler. Şimdiki Özçelik Oteli'nin olduğu yerin, eski Çıfıt Tepesi imiş, tam Diba gazinosunun karşısına kocaman, hasır bir çardak yapılmış…",
+    "Bizim için toprağa kazılmış merdivenlerden ağır ağır çıktık, yataklarımız serilmişti. Batıya bakan cepheye açılan pencereyi bir tül perde örtüyordu. Çardağı Şükrü Bey, gelen ilk yabancılar Kuşadalı olsun diye, marangoz Sezai Usta'ya yaptırmıştı.",
+    "Beğenmemek mümkün değildi. Sezai Usta'ya Kuşadası'nın en güzel çardağını yaptığı için teşekkür ettik. Ondan sonra devam eden hayatımızda her yıl, Sezai Usta biz gelmeden çardağımızı yaptı ve daima dost olarak yaşadık. Şükrü Bey büyük bir incelikle bizi oyalamış ve Kuşadası'na bir dost kazandırmak için yapabileceğinin en iyisini yapmıştı. Kendisine sonsuz teşekkürlerimizi sunduk ve ömür boyu dostluğunu koruduk.",
+    "Yaz su gibi aktı gitti. Her akşam üstü Tuğrul'u arabasına koyup sahilde gezdiriyorduk. Birkaç gün sonra yeni bir dost bize eşlik etmeye başladı; bu iri bir çoban köpeğiydi… Sonraki günlerde çardağımızın kapısında yatarak bağlılığını pekiştirdi.",
+    "Sonra bir sabah Fahriye Hanım beni kahveye davet etti. Fahriye Hanım fırıncı Mehmet Efendi'nin eşiydi ve Denizler'in kızıydı. Onlar zengin oldukları için Diba'nın karşısında kuleleri vardı. Kuşadası'nda deniz kenarında yapılmış yazlık evlere o zamanlar kule deniyordu. Farite Hanım'ın Sümer ve Erol Erdem adlı iki oğlu vardı yeni bir dost daha edinmiş olduk.",
+    "- Devam Edecek -",
+    "Fotoğraf altı: Müjgan ve Kaya Şavkay çifti limanda."
+   ],
+   "dergi": 11,
+   "duzeltildi": true
+  },
+  {
+   "n": 14,
+   "img": "ilk-sayilar/36/14.jpg",
+   "metin": [
+    "# Kuşadası'ndaki Aziz Yorgo Katedrali",
+    "Sedat Onar — KAPAK KONUSU — 1. Bölüm",
+    "Bu sayımızda hemen hemen herkesin gördüğü, ancak içeriğini pek merak etmediği bir fotoğrafa ait öyküyü anlatmaya çalışacağız. Fotoğraf, Kuşadası'nın bilinen en eski fotoğraflarından biri: üzerinde Yunan bayrağı asılı, harabe halinde bir kilisenin fotoğrafı. Arka planda Küçük Ada var.",
+    "Görsel: (Harabe halindeki kilise ve Yunan bayrağı asılı çan kulesi; arka planda deniz ve Güvercinada)",
+    "Fotoğrafın tarihi, kesin olmamakla birlikte, 1922 yılının Nisan ayı ile aynı yılın Eylül ayı arasındaki bir tarihe denk düşmektedir. Zira, Kilise harabesinin çan kulesinde yer alan Yunan bayrağından, bu fotoğrafın Kuşadası'nın Yunan işgalinde olduğu 25 Nisan 1922-07 Eylül 1922 tarihleri arasındaki bir tarihte çekildiğini düşünüyoruz.",
+    "İşte; bu fotoğraftaki kilise, Türklerin Aya Yorgo, Rumların Agios Georgios, Frenklerin de St. George dedikleri kilisedir. Daha doğrusu, ilk başlarda kilise olarak inşa edilen, daha sonra ek binaların yapımı ve Efes Metropolitliğinin merkezinin buraya taşınmasından sonra \"Katedrale\" çevrilen, Kuşadası Rumları için çok büyük bir öneme sahip \"Aziz Yorgo Katedrali\"nin fotoğrafıdır bu gördüğümüz fotoğraf…",
+    "Şimdi yerinde yeller esen bu katedralin ilk kurulduğu yer, Güvercin Ada Caddesi'nin paralelinde yer alan, halk arasında Kaymakam Sokağı olarak da bilinen Hacıfeyzullah Mahallesi'ndeki Bezirgân Sokak'tır. Bezirgân Sokak'ta"
+   ],
+   "dergi": 12,
+   "duzeltildi": true
+  },
+  {
+   "n": 15,
+   "img": "ilk-sayilar/36/15.jpg",
+   "metin": [
+    "yer alan \"Yanıklık\" denilen ve 40 numaralı meskenin karşısındaki otopark olarak kullanılan yer \"Aya Yorgo\" Katedralinin ana katedral binasının inşa edildiği ilk yerdir. Zamanında bu katedrale diğer ek binaların inşa edilmesiyle katedralin kapladığı alan yaklaşık 3,5 dönümlük genişliğe ulaşmıştır. Ancak, şimdi bu katedralin yerini apartmanlar kaplamıştır.",
+    "Aya Yorgo Katedraline ait tek iz, Yanıklık mevkiinde yer alan otoparkın, güney yamacında bulunan duvarlardır. Bunun dışında bu katedrale ait hiçbir iz yoktur. Çevrede oturanlara, bu duvarların ne olduğunu sorarsanız, büyük bir bölümü ne olduğunu bilmediğini söyleyecektir.",
+    "1940'lı yıllara kadar Bezirgân sokağın batı kısmında bulunan, şimdiki Kaymakamlık lojmanlarının bulunduğu yerde, bu katedrale bağlı Rum cemaatinin mezarlığı bulunmaktaydı. Bu mezarlık, 1940'lı yıllara kadar kısmen de olsa ayakta kalmasına rağmen, kentin büyümesine paralel olarak kaldırılmış, daha sonraki yıllarda yerine Kaymakamlık Lojmanları inşa edilmiştir.",
+    "Fotoğraf altı: Aziz Yorgo Katedrali'nin bulunduğu alanın 1960 yılı görüntüsü",
+    "Aya Yorgo Katedrali'nin bulunduğu yere neden \"Yanıklık\" mevkii denildiğine gelince… Bu konuda iki görüş ileri sürülmektedir. Birinci görüş, Türklerin; ikinci görüş ise Yunanlılarındır.",
+    "Türklere göre, bu bölgede bulunan Rum mahallesi 1915 yılı 18 Mayıs'ında Fransız savaş gemisi \"Dupleix\", yine Mayıs ayının 29'unda da Fransız savaş gemisi \"Kleber\" tarafından bombalanmış ve bombardıman sonucunda, buradaki 200'e yakın Rum evinin yanı sıra, Katedral de yanmıştır. Bundan dolayı buraya \"Yanıklık Mevkii\" denmiştir. Hatta 1915 yılındaki bu yangın, üç gün boyunca sürmüş ve bu mahalledeki evlerin tamamı yandığı gibi, yangın daha sonra Türklerin yaşadığı bazı evlere de sirayet ederek, birçok Türk evinin yanmasına neden olmuştur. Aynı katedralden ayakta kalan kısımlar ise 1916 yılının 5 Haziran günü, bu sefer İngiliz savaş gemisi \"Europa\" tarafından yapılan bombardıman sonucunda yıkılmıştır.",
+    "Yunanlılara göre ise, Aya Yorgo Katedralini 1915 yılının Mayıs ayında Türkler yakmıştır. Gerekçe olarak da, Kuşadası'nda yaşayan Rumların, anavatan olarak kabul ettikleri Yunanistan'a bağlanmak için, yurtsever duygularla hareket etmeleri, bu maksatla örgütlenmeleri, propaganda yapmaları gösterilmektedir. Yine Yunanlılara göre, 1915 yılının Mayıs ayında, ilçedeki Türk yöneticilerin Müslüman halkı kışkırtması sonucunda, Türkler Rum Mahallesine saldırarak katedral dâhil, bütün mahalleyi yakıp yıkmış, bundan dolayı buraya \"Yanıklık\" denmiştir.",
+    "Bu konuya araştırmamızın son bölümünde tekrar değinerek açıklığa kavuşturacağız.",
+    "Araştırmamızın başlangıcında, kısa bir sosyolojik analiz yapmamız, konunun farklı bir bakış açısına uygun olarak anlaşılması için yerinde olacaktır.",
+    "Anadolu coğrafyasını, kendine yurt olarak tutmak isteyen hangi kavim olursa olsun, ilk iş olarak, kendinden önce buralarda yaşamış olan kavimlerin izlerini, yok etmekle işe başlamıştır. Bu duruma bazı sosyologlar Vandalizm derken, bazı sosyologlar ortak kültürel değerlerin oluşturulması olarak görmekte ve milletleşmenin önemli bir aşaması olarak kabul etmektedirler. Ardından, ortadan kaldırılan kültürel değerlerin yerine, kendi kültürel değerlerini yayma ve yaşatma aşaması devreye girmektedir. Bu nedenle, yerleşilen topraklarda, kendinden önce başka bir kavim yaşamamış gibi, kendi kültürel değerlerini başlangıç olarak benimsemek, uluslaşmanın kökleşmesi için gereklidir. Karma ve kozmopolit kültürel yapılar, belli bir zaman dilimi sonunda çatışmalara neden olmuştur. Hititler döneminden bu yana, bu toprakları yurt edinmeye çalışmış ve bu topraklarda kalıcı olmak isteyen bütün kavimlerin, ortak davranış formatı bence budur. Bu tarzı benimsemeyenlerin, bu topraklarda kalıcı olması mümkün olmamış; ya bu topraklardan göç etmek, ya da yeni gelen kavimlerin kültürel yapıları içinde erimek zorunda kalmışlardır.",
+    "Bu saptamayı yapmamın nedeni: bazıları bana, unutulmaya ve silinmeye yüz tutmuş Rumlara ait kültürel bir değeri, gün ışığına çıkarmam karşısında tepki duyacak olmasındandır. Aslında araştırmasını yaptığımız yapıt, bize ait, bu toprakların bir değeridir. Ne kadar Efes, Öküz Mehmet Paşa Kervansarayı, Kaleiçi Camii, Kadı Kalesi, Güvercin Ada bize ait bir değerse, Aya Yorgo Katedrali de bize ait bir değerdir. Bunu Rumlar unutmadıktan sonra, bizim unutmamız, bana göre anlamı olmayan bir avunmadan öteye geçemez. Biz ne kadar sahipsiz bırakırsak, Yunanlılar o kadar sahiplenecek, dolayısıyla yeri geldiğinde bu topraklar üzerinde hak iddia edebileceklerdir.",
+    "Araştırmam esnasında, Aya Yorgo Katedralinin varlığına ilişkin, Türkçe herhangi bir kaynağa rastlamadım. Hatta Kuşadası'nda buraya ait en küçük bir iz dahi yoktu. Bu Katedralin varlığını bilen yaşlılardan da, hayatta kalan kimse kalmamıştı. Bulabildiğim kaynakların tamamı, Yunan ve Batı dünyasına ait kaynaklardır. Yunanlıların Küçük Asya dedikleri bu bölge üzerindeki Megalo İdea hedefleri, hepimizin bildiği bir konudur. Kuşadası'nın yerel tarihine ait böyle bir konuyu, gün ışığına çıkarmamız ne bizim uluslaşma sürecimize zarar verebilir, ne de bu toprakların Türklere ait olduğunun bir inkârıdır. Sadece üzerinde yaşadığımız bu topraklarda yaşanan hatıralara, bir hürmettir, gelecek nesillere farklı bir fotoğraf göstermedir. Biz bu konuları gündeme getirsek de, getirmesek de Yunanlılar Megalo İdea emellerinden vazgeçmediği sürece, hiçbir anlam ifade etmez. Bu nedenle araştırmamız, sadece bizlerin bilmediği bu kente ait bir eseri tanıtmaktan ibarettir.",
+    "İşte, elimizde sadece soluk bir fotoğrafı ile halen otopark olarak kullanılan boş bir arsanın, yan duvarı olmaktan öteye geçemeyen taş parçaları bulunan, Aya Yorgo Katedrali'nin bilinmeyen öyküsünü, ulaşabildiğimiz kaynaklara dayanarak anlatmaya çalışacağız.",
+    "- Devam Edecek -"
+   ],
+   "dergi": 13,
+   "duzeltildi": true
+  },
+  {
+   "n": 16,
+   "img": "ilk-sayilar/36/16.jpg",
+   "metin": [
+    "# Mahmut Esat Bozkurt'la İlgili Alan Araştırması Sırasında Yapılan Özel Görüşmeler — 2. Bölüm",
+    "Nail Topal — Emekli Türkçe Öğretmeni, Mahmut Esat Bozkurt Grubu Başkanı",
+    "Mahmut Esat Bozkurt'la ilgili yazdığım Kuşadalı Mahmut Esat Bozkurt adlı kitabın, hazırlık çalışmaları sırasında, Kuşadası'nda belli bir yaşa ve birikime sahip birçok kişiyle yüz yüze görüşmeler yaptım. Bunların kimisinde yalnız, kimilerini de tanıkların yanında yaptım. Bu yazımda tuttuğum notların ikinci bölümünü, yarınlara belge bırakmak adına yayınlıyorum.",
+    "Görüşme Tarihi: 13.07.2007 Cuma, saat 18.00 — Görüşülen Kişi: Mehmet Selam",
+    "1929 doğumlu ve o tarihlerde 78 yaşlarında olan, rahmetli Mehmet Selam'la görüştüm, yanımda Mustafa Dinçoğlu da vardı. Rahmetli Mehmet Selam, duyduklarını ve gördüklerini bizimle paylaştı. Onun anlatımına göre, Kuşadası'nda ulusal mücadele yürütülürken, Mahmut Esat Bozkurt, zeybeklerini giydirmek için, dönemin ünlü çizmecilerinden de yararlanmıştır. Örneğin tanınmış bir çizmeci olan Ahmet Ağa'dan zeybeklere çizme yaptırılmış, çizmeciye yazılı bir kağıt verilerek, çizme bedelinin kurtuluştan sonra ödeneceği yazılmıştır. Benzer uygulamanın 1922 yılında \"Tekalif-i Milliye kanunu\" çıkarılarak Türkiye çapında genelleştirildiğini de söyleyelim. (N.T.'nin notu)",
+    "Kısmet Otel'in karşısında bir evi varmış. Orada yapılan eğlencelerde, Kuva-yı Milliye'ye katılan arkadaşlarını çağırır, yerler, içerler eğlenirlermiş. Ben, oğlu Yüksel'in bir eşekle o sofraya, yiyecek, içecek taşıdığını gördüm, dedi Mehmet Selam. Bu eğlencelerde Kör İlyas adlı bir kişi de yer alırmış. Bu kişi, İngilizler tarafından gözüne mil çektirilerek kör edilen bir eski askermiş. Su kabağından yapılmış bir çeşit saz çalarmış, bu eğlencelerde. Mehmet Selam'ın anlatımına göre, en çok söyledikleri bir türkü de \"göğsü çapraz düğmeli kızlar\" adını taşıyor. Davul zurna eşliğinde eğlenilirmiş. Mahmut Esat Bozkurt, zurnayı kulağına üflettirerek dinlermiş. Mehmet Selam, bu olaydan imrenmiş ve bir düğün sırasında kulağına zurna üfletmiş. Bir ay kulağından zurna sesi gitmedi, dedi.",
+    "Birçok kişiden bir \"Sarı Yani\" öyküsü dinledim. Anlatılanları bir araya getirdim ve onu da Mehmet Selam'ın ağzıyla size aktaracağım. Selam Kamping, eskiden Sarı Yani Kulesi denilen bir yermiş. Yerli bir rum olan Sarı Yani çok zengin bir insandır. Selçuk'ta(Ayasuluğ) Kuyumcu Ovası'nda geniş arazileri varmış ve buğday ekermiş. Kulenin önü, kadınların denize girdiği bir yerdi. O dönemler",
+    "Fotoğraf altı: Mahmut Esat Bozkurt, Atatürk ile Ankara Hukuk Mektebi'nde ders dinlerken…"
+   ],
+   "dergi": 14,
+   "duzeltildi": true
+  },
+  {
+   "n": 17,
+   "img": "ilk-sayilar/36/17.jpg",
+   "metin": [
+    "burası \"kadınlar hamamı\" diye anılırmış. Ahşap özel bölmelerle çevrili olduğu için karadan görünmezmiş.",
+    "Kulenin altı bodrumdur.Mazgallarda, demirden yapılmış bir yerdir.Sarı Yani buraya buğdaylarını depolarmış.. Sarı Yani, 50 tonluk mavnalarla Yunan adalarına buğday kaçırırmış. Mavnaları, kadınlar hamamının önünden yükler, kaçakçılığı görünmezmiş. Bir taraftan da o dönemler yiyecek kıtlığı çekilmektedir. Sarı Yani'nin buğday kaçırdığı, Mahmut Esat'ın babası Hasan Bey'e duyurulur. Hasan Bey, bir gün kale kapısında Sarı Yani'yle karşılaşır. Hasan Bey, Sarı Yani'ye:\" Sen ekmeğini yediğin bu halk, açken nasıl olur da Rumlara, bu buğdayı gönderiyorsun.\" Der. Kızgınlıktan Sarı Yani'ye sert bir tokat atar. Sarı Yani üç gün sonra ölür. Mehmet Selam, burasının (Sarı Yani kulesinin) İtalyanların işgali sırasında, hastane olarak kullanıldığını da sözlerine ekledi. (İki katlı yüksek evlere bu yörede kule denir. N.T.'nin notu)",
+    "Görüşme Tarihi: 03.07.2007 — Görüşülen Kişi: Ali Fuat Bozkurt (Mahmut Esat Bozkurt'un kardeşi Faruk Bozkurt'un torunu)",
+    "Görüşme, anılan tarihte sabah saatlerinde, Ali Fuat Bozkurt'un ayakkabı dükkanında yapıldı. Ali Fuat Bey, ailesinden duyduğu ve başından geçenleri anlattı.",
+    "Anı 1: \"Ortaokul birinci sınıftaydım. Aydın adlı, zayıf, kendi halinde bir çocukla tanıştım, arkadaş olduk. Bu çocuk akordeon çalıyordu. Onunla samimiyeti ilerlettik. Bir de Hüseyin Alp diye bir arkadaşımız var. Bir gün Aydınlara evine gittik. Annesi bizlerle ilgilendi. Ailemizi sordu. Ben, Mahmut Esat Bozkurt'un kardeşi Faruk Bozkurt'un torunu olduğumu söyleyince, kadın, sevinçten ağladı. Bana sarıldı. Uzun süre ağladıktan sonra, büyük amcam Mahmut Esat Bozkurt'un, onu idamdan kurtardığını, büyük bir hukuksal yanlışlığı ortadan kaldırdığını anlattı. Bu kadın, Mahmut Esat Bozkurt'un davasını üstlendiği ve ölümden kurtardığı Müşerref Hanım'dır. (Müşerref Hanım olaydan yıllar sonra, Hüseyin Mumcuoğlu ile evlenmiş ve Aydın adlı çocukları 18 yaşlarındayken böbrek yetmezliğinden ölmüştür. N.T.'nin notu)",
+    "Yrd. Doç. Dr. Şaduman Halıcı, Yeni Türkiye Cumhuriyeti'nin Yapılanmasında Mahmut Esat Bozkurt adlı yapıtında olayı şöyle anlatır:",
+    "\"2 Ağustos 1922 günü Kuşadası Hacıların Kavağı denilen yerde, [okunamadı] bahçesi, şose yolu yakınında, tabanca ve taşla öldürülmüş bir ceset bulunur. Kuşadalı Kodu Rıza'ya aittir ceset. Üvey oğlu İlyas Efendi, Bozdoğanlı ailesinden Mehmet Ağa, eşi Şahver ve 17 yaşındaki kızı Müşerref Hanım'dan şikayetçi olur. Müşerref Hanım'ın ifadesi alınırken, aşırı beyanlarından, katilliğine kanıt sayılır. On beş ay süren mahkeme sonucunda Müşerref Hanım aklanır. Ancak Yargıtay kararı bozar, dava yeniden görülür. Bu karar üzerine, Müşerref Hanım, kendisini Mahmut Esat'ın savunmasını ister. Müşerref Hanım'ın avukatı, Ömer Fuat Bey, Mahmut Esat'la görüşür, Mahmut Esat savunmayı üstlenmeyi kabul eder. Duruşmada, sanığa tüm iddiaları çürütür. 20 Mart 1933 tarihinde, yoksul ve kara yazılı bir Türk kızını beraat ettirerek özgürlüğüne kavuşturur.\"",
+    "Anı 2: \"Teyzemin eşi Hüseyin Cahit Kutucu ve birçok Türk Yunanlılar tarafından çuvallara doldurularak Efes Kalesine götürülür. Yunan askerleri çuvallardaki Türkleri dipçikleyerek öldürürler. Eniştemi de öldü diye bırakmışlar. Ancak Hüseyin Cahit Eniştemin yaraları ölümcül olmadığı için kurtulmuş.\"",
+    "Fotoğraf altı: Atatürk, Afet İnan ve Mahmut Esat Bozkurt",
+    "Anı 3: Mahmut Esat'ın babası Hasan Bey, aynı zamanda İzmir İl Genel Meclisi üyesidir. Özel faytonuyla Selçuk İstasyonuna ulaşır, oradan da trenle İzmir'e gidermiş. Bir gün faytonuyla istasyona gelir.Tren gitmiştir. İstasyondaki görevliye trenin hareket saatini sorar. Beş der görevli. Oysa saatin beş olmasına daha beş on dakika daha vardır. Hasan Bey, direttir. Tren geri çağrılır Selçuk'a ve Hasan Bey trene binerek İzmir'e gider.",
+    "Anı 4: Akyar bölgesinde bulunan arazi Kısmet Otel'in bulunduğu yer ve zeytinliği kapsamaktadır. Bu arazi, Kuşadası'nda devlet tarafından ihaleyle satışa çıkarılmıştır. Mahmut Esat, kardeşi Faruk Bey'i telefonla arar. Ankara'dan kendisine para gönderir. Arazi, o dönemin parasıyla 2000 lira ödenerek alınır. Ancak tapusu Faruk Bey'de kalır. Mahmut Esat'ın ölümüne kadar Faruk Bey tarafından kullanılır. Mahmut Esat'ın ölümünden sonra, eşi Feheda Hanım, Faruk Bey'e başvurarak araziyi asıl mirasçılara vermesini ister. Ailenin bazı bireyleri, madem tapu bizde araziden biz de yararlanırız derler. Faruk Bey, bu arazinin Mahmut Esat'ın parasıyla alındığını, bu yüzden arazinin, Mahmut Esat'ın eşi ve çocuklarının hakkı olduğunu söyleyerek tartışmayı önler. Akyar, çok daha sonra Özbaşlara satılır.",
+    "- Devam Edecek -",
+    "Fotoğraf altı: Atatürk, Afet İnan ve Mahmut Esat Bozkurt"
+   ],
+   "dergi": 15,
+   "duzeltildi": true
+  },
+  {
+   "n": 18,
+   "img": "ilk-sayilar/36/18.jpg",
+   "metin": [
+    "# Kadıkalesi - Anaia — 3. Bölüm",
+    "Levent Kutbay — ARKEOLOJİ — Arkeolog",
+    "Dergimizin geçtiğimiz iki sayısında Kadıkalesi/Anaia Höyüğü'nün tarihi ile ilgili kısa bilgiler verdik. Yazı dizimizin bu son bölümünde; Kadıkalesi bilimsel kazılarının tarihçesi ve 10 yıldır devam eden kazılar ile ilgili elimden geldiği kadar kısalttığım ve sadeleştirdiğim verileri aktarmaya çalışıyorum.",
+    "# KAZI TARİHÇESİ",
+    "2001 yılında Kadıkalesi'nde başlatılan kazılar, Batı Anadolu arkeolojisine yeni veriler kazandırırken, yakın çevresinin doğal güzelliğine tarihi güzellikler katmaktadır. Çevrede yaşayanlar için bir zamanların \"yılanlı kalesi\" kazı çalışmalarıyla, giderek bakımsızlıktan ve \"yan kesicilerin kirli işlerinden\" de arınmıştır. Zira Kadıkalesi'nde 2001'deki çalışmaların ilk buluntuları yerli ve yabancı ziyaretçilerden çalınıp buraya atılmış cüzdanlar, kredi kartları, kimlikler olmuştu. Yine ilk yıllarda arkeolojik çalışmalardan önce açılmış, çok sayıda kaçak kazı çukuruna rastlanılmıştır. Kadıkalesi'nden çıkarılıp pazarlanan kültür varlıklarının sayılarını ve neler olduklarını bilmiyoruz; ama bunca yerleşimin ortasındaki bir tarih mirasının yağmalanması bilimsel kazıların başlamasıyla son bulmuştur.",
+    "Bu bağlamda ilk yıl Prof. Dr. Zeynep Mercangöz bilimsel başkanlığında ve Aydın Müze müdürü Emin Yener'in başkanlığında bir kurtarma kazısı olarak başlayan Kuşadası, Kadıkalesi kazısı, ikinci yıldan itibaren Bakanlar Kurulu kararlı arkeolojik kazılar arasına katılmıştır. Böylelikle Kültür ve Turizm Bakanlığı ve Tübitak destekleri, Kuşadası Belediyesinin ilgileri ile çalışmalarını sürdürmektedir.",
+    "Kazı tarihçesinin kısa olmasına karşın daha şimdiden Bizans ve Bizans öncesi çağlara ilişkin pek çok bilimsel sonuca ulaşılmış ve yayın yapılmıştır. Buluntular bugüne dek altı lisans ve yüksek lisans tezine konu olmuştur. Halen yürümekte olan sanat tarihi doktoralarının yanı sıra, üç arkeometri doktorası da Kadıkalesi buluntuları ile şekillenmeye başlamıştır.",
+    "# KAZILAR",
+    "Kadıkalesi, görkemli burçlarına rağmen daha ikinci yılında ortaya çıkarılan bir mescit ve Hitit döneminden bir bronz figürün ile birlikte sadece bir Ortaçağ savunma yapısı olmadığını ortaya koymuştur.",
+    "Kalkolitik Çağdan, Bizans'a kadar çok geniş bir zaman aralığında zengin buluntu",
+    "Görsel: (Kadıkalesi'nin iki havadan görünümü; sağdakinde \"Kazı çalışmaları Sektörleri\" başlığı ve sektör adları: Kale Surları ve Burçları, I. Dünya Savaşı Mevzileri, Höyük tabakalaması vb.)",
+    "Fotoğraf altı: Kadıkalesi - Anaia - 2004 ve 2010"
+   ],
+   "dergi": 16,
+   "duzeltildi": true
+  },
+  {
+   "n": 19,
+   "img": "ilk-sayilar/36/19.jpg",
+   "metin": [
+    "veren Kadıkalesi/Anaia Höyüğü Batı Anadolu arkeolojisi için önemli bir merkez konumundadır.",
+    "Kazılar sur içinde ve sur dışında olmak üzere iki ana sektörde yürütülmektedir.",
+    "Sur dışı sektör çalışmaları, kalenin önündeki, güney ve batı yamaçlarda yoğunlaşmıştır. Bu alandaki temizlik çalışmalarının amacı, sur önüne birikmiş moloz dolgunun kaldırılarak, kalenin restorasyona hazır hale getirilmesidir.",
+    "2003 yılından itibaren sur önü moloz dolgu temizlikleri yanı sıra güney yamaçta höyük araştırmalarına yönelik sondaj çalışmaları başlatılmıştır. Ele geçen veriler, alandaki iskânın Kalkolitik Döneme kadar gerilere gittiğini göstermektedir.",
+    "Kale içi sektör çalışmaları ise iki alanda sürdürülmektedir.",
+    "Kale girişinin hemen önünde yapılan çalışmaların amacı, kale içindeki mekân organizasyonunu anlamaktır. Bu alanda yapılan çalışmalarda, bir manastır kompleksine ait olduğu düşünülen kilise ve ekleri ortaya çıkartılmıştır. Bunun dışında, Bizans dönemine ait olduğu düşünülen işlikler, sarnıçlar, dini yapının etrafında dağılım göstermektedir.",
+    "Kale içinde yapılan diğer çalışmalar ise, güney ve batı yönde, surların hemen gerisinde devam etmektedir. Bu çalışmaların amacı, içte, sura baskı yapan moloz dolgunun temizlenmesi ve bu alandaki yerleşimin ortaya çıkartılmasıdır. Çalışmalar sırasında batı yönde, 1. Dünya Savaşında yapılmış tabyalar ile karşılaşılmıştır. Bu da bize Kadıkalesi'nin askeri ve stratejik öneminin çağlar boyu devam ettiğini göstermektedir.",
+    "Daha ilk kazı sezonunda, Kadıkalesi/Anaia'nın, özellikle orta Bizans döneminde, limanı denetleyen etrafı sivil konutlarla dolu bir kalekent, içinde çeşitli alanlarda üretim yapılan bir ticaret merkezi ve başkent Konstantinopolis'teki ve çevresindeki piskoposluklarla yakın ilişki içerisindeki önemli bir piskoposluk merkezi olduğu görülmüştür.",
+    "Kalenin içinde 2005 yılında açmaya başladığımız bir kilise-manastır kompleksi savunma yapılarında bulunan şapellerden çok daha anıtsaldır.",
+    "Burası 11. yüzyılda kurulmuş ve 12.-13. yüzyıllarda Anaia piskoposluğunun ikametgâhı yani bir 'piskoposluk sarayı'na dönüşmüş görünmektedir.",
+    "Yapı kompleksinin dışında, kale girişinin güneyinde ve batısında kısmen açılmış plankarelerde ise, buradaki seramik, cam, metal üretimlerinin yapıldığı çok sayıda atölyeye işaret eden küpe kalıpları, üretim gereçleri gibi buluntular ele geçmiştir. 2009 yılındaki çalışmalarda kilisenin güneybatısındaki iki sarnıcın kendi çağında işlevini yitirmesinin ardından, Kadıkalesi'nin Ortaçağ çömlekçileri tarafından çöplüğe dönüştürdükleri görüldü. Burada açığa çıkarılan sayısız üretim atığı ve kullanım kaplarına ilişkin seramik buluntular, tüm Bizans yerleşimlerinde karşımıza çıkan son derece çeşitli Bizans kap kacağına ilişkin zengin bir koleksiyon sunmuştur.",
+    "Fotoğraf altı: Vaftiz Havuzu / Kilise - Manastır Kompleksi - 2010",
+    "Fotoğraf altı: Kazı Ekibi - 2010",
+    "Bugüne dek yaptığımız çalışmalar ise, tüm Akdeniz çanağındaki Ortaçağ yerleşimleriyle ilişkili deniz aşırı alış verişin belgelerini ortaya koymaktadır. Öyle ki Bizans'ın Konstantinopolis, Korinthos gibi önemli merkezlerinden buraya getirilmiş ürünlerin yanında yoğun İslam seramikleri Ortaçağın ticaret dünyasının günümüz küreselliğini aratmayacak düzeyde olduğunu kanıtlar. Tüm bunların yanında, buraya önemli belgelerin gönderildiğini gösteren Bizans kurşun mühürlerinden ikisinin bir imparatoriçe, diğerlerinin Konstantinopolis patriği, Bizans sarayının ve kilisesinin ileri gelenlerine ait olması ise Kadıkalesi'nde oldukça önemli bir yerleşimin varlığını gösterir. Yazılı kaynaklardan, tüm Bizans çağında piskoposluk merkezi olduğunu bildiğimiz Anaia, 13. yüzyılda başpiskoposluğa yükselmiş; Bizans topraklarının büyük bir kısmı Türklerin eline geçtiği dönemde Batı Anadolu'daki Bizans devletinin gümrük kapısı olmuştu. Kazı buluntularından Aydın Müzesi'nde korunan envanterlik eserlerin yanında, sarnıçtan gelen parçalar da zaman içinde tümlendiğinde Kadıkalesi'nin kendi müzesini yaratacak kadar, çok sayıda özgün sırlı ve sırsız seramikler ortaya çıkacağı açıktır. Özellikle 13. yüzyılda bu Bizans taşrasında üretilen ve Anaia limanı aracılığı ile deniz aşırı ticareti yapılan seramiklere ilişkin olarak, Kadıkalesi'nin çok büyük ve önemli üretim merkezinin varlığını söylemek mümkündür. 2007'de bulunan bir ikona kalıbı da Kadıkalesi'nde, sadece manastırlarda üretilen kutsal resimlerin bile, muhtemelen buradaki manastırın himayesinde üretildiğini göstermiştir.",
+    "Son söz: Adet olduğu üzere ülkemizde çeşitli alanlarda (spor, bilim, eğitim, sanat vb.) çalışan ve yeterli desteği, ilgiyi görmeyen"
+   ],
+   "dergi": 17,
+   "duzeltildi": true
+  },
+  {
+   "n": 20,
+   "img": "ilk-sayilar/36/20.jpg",
+   "metin": [
+    "herkes başta Devlet olmak üzere konuyla ilgili kurum, kuruluşlardan ve halkın ilgisizliğinden şikâyet eder. Ama bu yakınmaların bulundukları durumun değişmesine genelde etkisi olamaz.",
+    "2001 yılından bu yana Kuşadası Kadıkalesi/Anaia kazısındaki Sanat Tarihçiler, Arkeologlar, Mimarlar, Antropologlar, Restoratörler, çok sayıda Lisans, Lisans üstü öğrenciler, bilim adına ve Kuşadası için sabah saat 6'da iş başı yaparak, akşam 21'e kadar devam eden zorlu bir çalışmayı şikayet etmeksizin her sene yaz ayları boyunca sürdürmektedirler.",
+    "Buradaki ortak amaç ve bilinç, Kadıkalesinin gizemlerini ortaya çıkarmaktır. Bu çalışmadan ortaya çıkan her sonuç Kuşadası için önemli bir değer oluşturmaktadır.",
+    "Tarihi yerler ve eserler fazladan bir katma değer yaratmak zorunda değildir. Onlar zaten kendileri birer katma değerdir. Yani turizm sektöründeki kullanımla bizlere maddi gelir yaratmak gibi zorunlulukları yoktur. Bu konunun altını özellikle çiziyorum, çünkü Kuşadası'nın günümüzdeki Turizm gelirlerinin büyük bir kısmı, başta Efes olmak üzere yakın civarındaki tarihi yerleri görmeye gelenler tarafından sağlanmaktadır. Dolayısıyla, bazı Kuşadası yaşayanı, Kadıkalesi'nde böyle bir özellik göremeyince, alanı fazla önemsememekte ve sahip çıkmamaktadır. Oysaki durum, bu basit yaklaşımın çok ötesindedir.",
+    "Kadıkalesi'ni bir kez ziyarete gelen herkes (konuyla ilgili bilim insanları dâhil) alanın binlerce yıllık tarihinden, çağlar boyu öneminden ve çıkan buluntuların zenginliğinden çok etkilenmektedir. Kadıkalesi hiç bir zaman Efes kadar ekonomik bir girdi sağlayamaz, ama ondan çok daha önemli bir şey yapabilir. Kadıkalesi/Anaia, bilinen nedenlerden dolayı çok eleştirilen Kuşadası'nın kimliğinde yeni bir sayfa olabilir, ayrıca tanıtım için benzersiz bir fırsat yaratabileceği gibi, sahip olduğu özelliklerle o çok aranılan maddi katma değeri de fazlasıyla oluşturabilir.",
+    "Böyle bir tanımlamada bulunmak çok acı olsa da, tarihi öneminin yanı sıra Kuşadası'ndan – Davutlar'a kadar olan yaklaşık 50 km.lik sahil şeridinde yapılaşmadan kalan tek yeşil alan olması bile Kadıkalesi' nin değerini fazlasıyla artırmaktadır.",
+    "Burada yapılacak bir müze, arkeo park ve rekreasyon alanlarının, devam eden kazılar ile birlikte Kuşadası'na getireceği artılar tartışılmaz. (Bu öneriyi son on yıldır kaç yönetici ve ilgiliye çeşitli ortamlarda kaç kere söyledim, kaç proje yazdım sayması zor, ama ümit ediyorum \" bir şeyi 1000 kere söylersen olurmuş\" deyimi gerçek olur. Sadece söylemek ve ümit etmek yetmez doğal olarak, yetkililerle çalışmalara da başladık ama daha yolun başındayız. Bu konuda tüm Kuşadalıların desteğine ihtiyacımız var.)",
+    "Çok bilinen öğreti gereğince; Tarihin derinliklerinden çıkan bilgiler, tarihte yaşananlardan ders almamız gerektiği sonucunu ortaya çıkarsa da, insanın doğasıyla pek uyuşmadığı için bu durum çoğu zaman gerçekleşmez.",
+    "Aslında tarihin bize sunduğu en önemli şey; \"bugünü anlamak ve anlamlandırmak\" için tanıdığı fırsattır.",
+    "Fotoğraf altı: Kazı alanındaki Pitosların Restorasyonu",
+    "Fotoğraf altı: Sarnıç"
+   ],
+   "dergi": 18,
+   "duzeltildi": true
+  },
+  {
+   "n": 21,
+   "img": "ilk-sayilar/36/21.jpg",
+   "metin": [
+    "# Mehmet Sarıdedeoğlu ve Ticarete Adanmış Bir Ömür — Sosyal Faaliyetler, Çevreye Saygı",
+    "Mehmet Sarıdedeoğlu — DEDEDEN TÜCCAR BİR AİLE — 5. Bölüm",
+    "Terhisten sonra işi yüklendim. 1950'de kardeşimle kolektif şirket kurdum. O yıllarda Selçuk'ta bir numaralı vergi mükellefi idik.",
+    "Ayasuluk'ta büyük arazi sahipleri: Hamit, Nadir Yusuf, Necati, Hasan İzmirli, Giritli Vebakı, Mustafa Bey, Mehmet Ali, Şeşbeşler, Yayla kardeşler(babası doktor) idi.",
+    "Ayasuluk, 1942'ye kadar Kuşadası'na bağlı bir köydü. Belediyelik Şirince'de idi. Ayasuluk, Akıncılar adını aldı ve yine Kuşadası'na bağlı nahiye oldu. 1957' de Kuşadası'ndan ayrıldı ve İzmir'e bağlı ilçe oldu.",
+    "# SELÇUK'TA İMAM KRİZİ",
+    "Selçuk'ta namaz kılınan tek yer İshak Bey Camii idi. Ramazanlarda teravih namazı, Halil Sarıdede, Hamdi Eren ve Kamil Subaşı'nın mağaralarında, Bayram namazı ise şimdiki Ahmet Ferahlı parkının bulunduğu alanda kılınırdı. O yıllarda Selçuk'ta 1000–1500 kişi yaşıyordu. İshak Bey Caminin imam kadrosu yoktu. Belediyenin 8–10 lira maaşlı fakir kişileri gömen mezarlık imamı, camide namaz kıldırırdı. Mezarlık imamı Arap Hoca ölmüştü. Yerine birisi alınacaktı. Selçuk'ta işe talip 4 aday vardı. Ancak bu kişiler, davranışları nedeni ile halk tarafından sevilmiyor, cami cemaati bunların imamlığını istemiyordu. Selçuk'ta imam arandığı Kuşadası'nda duyulmuş ve terzi Cahit'in babası Ali Bıçakçı müracaat etmişti. Gerek dini bilgisi ve gerekse ahlakı ile Ali Hocayı herkes çok beğenirdi. Ancak Şerif Hoca, Molla Mehmet, Hafız Veysel, birinci aza Cemal Özkaynak, Fethi Bey, Rıfat Baran, Faruk Kantar, Kuşadalı Ali Hocayı İstemiyorlardı.",
+    "Fotoğraf altı: Adnan Menderes'in ailesine yardım hesabına para yatırırken.",
+    "Muhtar Alasonyalı Halil Efendi, meseleyi Kuşadası kaymakamına iletir. Kaymakam, muhtardan devamlı namaz kılan 18 kişinin ismini ister. Adadan bir memur tayin edilir ve babam Halil'in başkanlığında oylama yapılır. 12 kişi Kuşadalı Ali Hocayı ister. İstemeyenlerin sayısı 6 da kalır. İshak Bey Camiine bülbül sesli Kuşadalı Ali Hoca imam olur.",
+    "Olay burada kapanmaz. Oylamayı kaybedenler Muhtar Halil Efendiye diş bilerler. Adanalı olan Muhtar bir gün şalvar ile köy odasına gelir. Eski yakılan muhtarlık binasına çıkarken merdivenlerde kâtip Fethi marifetiyle odacı Faruk Kantar, jiletle Halil Efendinin şalvarını yukarıdan aşağıya doğru keser. Bu halde eve gitmesi mümkün değildir. Etrafta da kimsecikler yoktur. Kıyafet aldırmak için odacıyı eve gönderir. Ancak evde kimse yok cevabını alır. Halil Efendi dört dörtlük bir insandı. Ertesi gün olayı kaymakama anlatır ve istifa dilekçesini verir. Tahkikattan bir sonuç çıkmaz. Olayı gören kimse olmamıştır. Halil Efendi bu olaydan sonra, çarşıya dahi çıkmadan Adana'ya gider ve bir daha da Selçuk'a dönmez. Ali Hoca vefat edinceye kadar Selçuk'ta"
+   ],
+   "dergi": 19,
+   "duzeltildi": true
+  },
+  {
+   "n": 22,
+   "img": "ilk-sayilar/36/22.jpg",
+   "metin": [
+    "Fotoğraf altı: Mehmet Sarıdedeoğlu'nun şehitlik ziyareti.",
+    "imamlık yapmıştır. Kendisine oy vermeyenler ise arkasında namaza durmamışlardır.",
+    "# MERYEMANA EVİ",
+    "1924 Yılından sonra, Meryem Ana'ya gitmek için trenle Selçuk'a gelen turistler, buradan eşekler ile çalılıklar arasından, patika yoldan Meryem Ana'ya gidip gelirlerdi. Yol yoktu. Demokrat Parti zamanında yol ihaleye çıkarıldı. Müteahhit yolun yarısında iflas etti. Greyder ve dozer yoktu. Dinamit delikleri elle açılıyor, yol kürek ve el arabası ile yapılıyordu. Yarım kalan yolu, yine Demokrat Parti zamanında, Tahsin Çelik tamamladı. Meryem Ana'da papaz ve bekçi evi yapmak için inşaat malzemeleri develerle taşınmıştı. Su tesisat boruları kısaltılıp develere yüklenir yukarıda birleştirilirdi.",
+    "# SELÇUK'UN SUYU",
+    "O yıllarda Selçuk'ta, DDY İstasyon arkasında, halkevi önünde, İshak Bey camiinde, şimdiki Kırhan Pansiyon önünde ve hastanenin arkasında demirci Muharrem Ustanın dükkânının bitişiği, jandarma karakolu önünde olmak üzere toplam 5 adet çeşme vardı. Halk içecek ve kullanma suyu ihtiyacını bu çeşmelerden karşılıyordu. Bu çeşmelerin suyu, İngiliz işletmesi döneminden beri Çamlık tren istasyonundan geliyordu. Evlerde su yoktu. Karşı mahallede suyu yavan bir çeşme vardı hayvanlar buradan su içerdi.",
+    "Şimdi müzenin olduğu yer bademlikti. Ahmet Ferahlı Parkı, yoldan 2 metre çukurdu. Çevre yolu, DDY ve belediye binası ve otoyol incir bahçesi idi. Akıncılar nahiyesinin bütün yağmur suları burada toplanırdı.",
+    "Babam Halil, evimizin su ihtiyacını karşılamak üzere, avluya bir kuyu kazdırmıştı. Ancak su son derece kireçli idi. Çamaşır da, bulaşık da yıkanmazdı. Su köpürmez, ancak yazın büyük varillerin içinde çocuklar duş yaparlardı. Su çok soğuktu. Kuyuya küfe içerisinde teneke ya da testi salardık. Akşamüstü komşular kaplarla soğuk su alırlardı. Akşam veya gündüz artan yemekler tenekelere konur, suya değecek şekilde kuyuya salınırdı. O dönemde kuyumuz elektriksiz buzdolabı gibi idi.",
+    "Zamanın Halk Partili milletvekili Sedat Dikmen'in gayreti ile Çamlık eski yol üzerindeki çınar ağaçlarının dibindeki su, Selçuk'a getirildi. 1950 seçimlerinde, Selçuk'a su getirilmesi büyük propaganda vesilesi oldu. Sedat Dikmen'e Selçuk'a su getirmesi seçimi kazandıramadı. Halk partisi ülke genelinde olduğu gibi 1950 seçimlerinde Selçuk'ta da seçimi kaybetti.",
+    "# SOSYAL YARDIM İŞLERİ",
+    "Selçuk'ta mübadillerin de gelmesi ile her yıl nüfus artmaktaydı. 1957'ye kadar tek İshak Bey cami vardı. 2 yeni camii ibadete açıldı. İshak Bey camiinin kiremit kubbesi yağmurdan akıyordu. Kaymakam Nejdet Erdem \"Kubbeyi beton yapar mısın?\" dedi. Ben de hemen beton yaptırdım. 1975 yılında yine ilçe kaymakamı camiye yakışır, abdest almak için bir şadırvan istedi onu da yaptırdım. Camiye yapılan bütün bu ilaveler daha sonra yıkıldı ve Vakıflar Belediye ile birlikte camiyi orijinal olarak restore etti.",
+    "Sultaniye köyüne 1 km uzaktan su getirttim. 27 Mayıs 1990 günü Selçuk Kaymakamından takdir ve teşekkür belgesi aldım.",
+    "1957 yılına kadar Selçuk'ta sadece İshak Bey camiinde namaz kılınırdı. Cami cemaati Ramazanda hatim okutmak için 2 hoca tutardı. Bu hocalara sıra ile cemaat içinden kişiler yemek verirlerdi. Yemek vereceklerin listesini yapar ve paralarını toplardım. Ramazan ve Kurban Bayramı namazlarından sonra karakoldaki askerlere ve kimsesi olmayanlara yemek ikramı ve bayramlaşma yapılırdı. 1960 yılından sonra askerlere ikram yasaklandı.",
+    "1960 ihtilalinden sonra oluşan Yassıada mahkemeleri sona ermiş ve hüküm giyenler Kayseri Cezaevine nakledilmişlerdi. Babam Halil ve arkadaşı Arnavut Tahsin hem ziyaret hem de yardım için para vermek üzere Kayseri'ye gittiler. Onlardan beş ay sonra ben ve Şirince'den Mehmet Adıyaman ile birlikte Yassıada mağdurlarını ziyarete gittik. Garnizon kapısında zorla izin aldık. Cezaevi salonunda mahkûmlar toplanmıştı. Selçuk'un selamlarını tebliğ ettik. Celal Bayar'ın odasından inmesini bekliyorlarmış. Celal Bayar geldi herkes ayakta karşıladı. Bizden evvel gelen gruplarla görüştü. Sonra Selçuk heyeti diye bizi takdim ettiler ve Cumhurbaşkanımıza Selçukluların selamlarını sunduk. \"Geçmiş olsun\" dedik.",
+    "# ÇEVREYE DUYARLI SARIDEDEOĞLU",
+    "Üzerinde durduğum konulardan biri de ülkemizde gördüğüm çarpıklar, bakımsız ve pis mezarlıklar. Gezdiğim yedi Avrupa ülkesindeki vatandaşların çöplerini nasıl, nerelere depoladıklarını ve mevcut mezarlıkların tertemiz ve düzenli olduğunu gördüm. O milletlerin parkları ve mezarlıklarının yanında, bizimkiler sönük kalıyordu. Mezarlıklarımızın terk edilmiş tarla gibi bakımsız olması, beni çok üzüyordu. Bir kente gittiğimde, öncelikle mezarlıkları ziyaret ederim. Ölülerine saygılı olan insanlar yaşayanlara karşı da saygılı olurlar. Gördüğüm çarpıklıklar ile ilgili pek çok il ve ilçelerin bürokratlarına yazılar yazdım.",
+    "Ayrıca Gelibolu ordu komutanlığına, Çanakkale şehitliğinin içler acısı, çöplük ve pislik içinde olmasından dolayı yazılar yazdım. Tenkitli yazılarımla bir nebze de olsa Çanakkale şehitliklerimizin temizlendiğini, ağaçların [okunamadı], mezar duvarlarının tamir edildiğini, kuru otların temizlendiğini gördüm ve çok mutlu oldum. Ayrıca başka bölgelerde yer alan bürokratlarımıza, bulundukları bölgede mezarlıklarımızın bakımsız olduğu yönünde yazılar yazdım ve tüm yazılarıma da duyarlılığımdan dolayı teşekkür cevapları geldi. Yazmış olduğum tüm bölgelerin mezarlıklarının durumunu halen takip etmekteyim."
+   ],
+   "dergi": 20,
+   "duzeltildi": true
+  },
+  {
+   "n": 23,
+   "img": "ilk-sayilar/36/23.jpg",
+   "metin": [
+    "Ülke genelinde mezarlıklarımızın bakımı konusunda 2001 yılında TC Başbakanlık Diyanet İşleri Başkanlığına yazı yazdım. 13 Temmuz 2002 tarihli yazıları ile tüm teşkilatın bu konu hakkında uyarıldığı bilgisini aldım.",
+    "Çanakkale şehitliğinin durumu ile ilgili Çanakkale valiliğine 9 Mayıs 2005 ve 10 Mayıs 2005 tarihlerinde yazdığım yazıların cevabı 10 Haziran 2004 tarihinde geldi.",
+    "Bursa otogarında alaturka tuvaletlerin sayıları azdı, temizlik ve bakım iyi değildi. 24 Aralık 2005 tarihli yazıma belediye yetkilileri uyarılarımı dikkate alacaklarına dair cevapları 29 Aralık 2005 tarihinde geldi.",
+    "Kaz Dağlarını ziyaret ederken zorunlu rehber almamız istendi. Bu konuyu Balıkesir Valiliğine 10 Haziran 2004 tarihinde yazdığım bir yazı ile aktardım. Zorunlu rehberlik uygulamasının yönetmelik gereği olduğu tarafıma 7 Temmuz 2004 günü yazı ile bildirildi.",
+    "Dazkırı, Dinar ve Sandıklı mezarlığının durumunu ve pazarda olumsuz koşullarda açıkta gıda maddesi satılmasının uygun olmadığını, Dinar ve Sandıklı belediye başkanları ile kaymakamlarına 17 Kasım 2003 tarihli dilekçemde bildirdim. Uzun süre cevap gelmemesi üzerine 25 Ocak 2004 tarihinde yeniden yazdım. Durumu bu sefer de Afyon Valiliğine bildirdim. Dazkırı mezarlığının bakımsızlığı üzerine 28 Ekim 2003 tarihinde yazdığım yazıya, kaymakam Mehmet Ali Özkan yanıt verdi.",
+    "Nasrettin Hocanın mezarını ziyaret edenlerin tuvalet ihtiyaçları için alafranga tuvalet yapılması ile ilgili yazımı Akşehir belediye başkanlığına, T.C Kültür ve Turizm Bakanlığı, Akşehir Kaymakamlığı, Kirazbahçe Opet tesislerine 30 Mayıs 2003 tarihinde yazdım. Cevap alamayınca 25 Eylül 2003 tarihinde doğrudan Turizm Bakanına yazdım. Bu yazılar üzerine 19 Şubat 2004 tarihinde Akşehir belediyesi ses veriyor \" Gerekli düzenleme yapılmıştır. Duyarlılığınıza teşekkür ederiz.\"",
+    "Yazdığım yazıları takip ediyorum. Cevap gelmeyenleri yeniden uyarıyorum ve bir üst makama durumu bildiriyorum. Benim yaptığım gammazlık değil. Duyarlı vatandaş olmak. Hakkını aramak.",
+    "Bölgeyi de ihmal etmiyorum. 31 Ağustos 2002 tarihinde Muğla mezarlıklarının durumu ile ilgili yazdığım yazıya Muğla belediyesinden 16 Ekim 2002 cevap geliyor; \" Teşekkür ederiz. Bakım onarım yapılmıştır.\"",
+    "Hasta yatağımda Kuşadası Devlet Hastanesi yanındaki Gazi Beğendi parkında gürültülü müzik rahatsız ediyor. Sadece beni mi bütün hastaları, belki de bütün Kuşadası'nı. Durumu 28 Ağustos 2003 tarihli yazı ile Kuşadası Kaymakamlığına bildiriyorum.",
+    "Karacasu, Yenipazar, Koçarlı, Bağarası, Söke mezarlıklarının durumunu 24 Temmuz 2002 de Aydın valisi Muharrem Göktayoğlu'na, 2006 yılında ise Mustafa Malay'a yazıyorum.",
+    "Kirazlı, Burgaz yolunun genişletilmesi bakım ve onarımının yapılması gerektiğini 14 Haziran 2007 de Aydın Valiliğine bildiriyorum.",
+    "İzmir'de karayolunda araçları durdurarak soyanları, 10 Haziran 2004 tarihli yazım ile İzmir valiliğine bildiriyorum. Önlem alınmasını istiyorum.",
+    "Doğduğum yeri de ihmal etmedim. Tavas'ta neden fenni tuvalet yok diye sorduğum kişiler \"Gâvur icadı olduğu için konulmadı\" dediler. Tavas Kaymakamlığına yazarak 16 Mayıs 2007 tarihinde durumu bildirdim. Cevap kısa zamanda belediye başkanı Bayram Sarun'dan geldi. \"En kısa zamanda yapacağız\". Ben de en kısa zamanda gidip bakacağım. Yapıldı ise teşekkür edeceğim. Yapılmadı ise vay belediye başkanının haline.",
+    "Camilerde mevlitlerin ehil olmayan kişiler tarafından okunması, büyücülük, muska yazma konularını Diyanet İşleri Başkanı Mehmet Altunkaya'ya yazdım. Kısa zamanda cevap verdiler.",
+    "Eskiden manifatura dükkânım vardı. Mevsimine göre yazın pamuklu, kışın pazen kumaşları zekât olarak dağıtırdık. Bir sene fakir çocuklar için 100 takım elbise, İkinci sene 100 banyo takımı, üçüncü sene 60 nevresim takımı, bir sene çatal bıçak seti dağıttım. Benim zekâtımı bu şekilde dağıtmam bazı kişileri rahatsız etmiş olacak ki beni reklâm yapmakla suçladılar. Diyanet İşleri Başkanlığına: \"Zekât için ille de para vermek gerekiyor mu? Bazı hacı hoca takımının tenkitleri yüzünden bu sene Uşak'a ısmarladığım 100 adet battaniyeyi iptal ettirdim. Çok hasta ihtiyaç sahibi bir kişiye zekâtımı verdim. Sizce bu hareketim doğru mudur? Diye sordum. Diyanet İşleri Başkanı Ali Bardakoğlu'na.",
+    "Mehmet Sarıdedeoğlu'nun anlatacağı ve yazacağı daha pek çok hatırası var. Gelecek sayılarda onları da paylaşmak üzere kendisine sağlıklı nice uzun ömürler dileriz.",
+    "# SELÇUK'TAN HABERLER",
+    "Görsel: (Yeni Asır gazetesi kupürü) B.Menderes için Selçuk ve Antalya'da hesap açıldı — Berrin Menderes için, Ege bölgesinde girişilen para kampanyası, büyük bir alâka toplamaktadır. Bu cümleden olarak, dün de Zeki Selçuk isminde bir vatandaş, Türkiye Tütüncüler bankasında 2602 numaralı bir hesap açarak, para yatırmıştır. Ayrıca bankanın Akhisar ve Selçuk şubelerinde de Berrin Menderes için hesap açtırılmış ve para yatırmalara başlanmıştır. ★ SONU Sa. 5 Sü. 6 da",
+    "Fotoğraf altı: 13 Ocak 1962 Yeni Asır Gazetesi",
+    "Görsel: (Yeni Asır gazetesi kupürü: \"Selçuk Sağlık Merkezi bugün hizmete giriyor\" başlıklı haber; metni okunamayacak kadar bulanık)",
+    "Fotoğraf altı: 2 Şubat 1962 Yeni Asır Gazetesi"
+   ],
+   "dergi": 21,
+   "duzeltildi": true
+  },
+  {
+   "n": 24,
+   "img": "ilk-sayilar/36/24.jpg",
+   "metin": [
+    "# Para Para Para...",
+    "Talat Turgay — TARİHİN İÇİNDEN — 1. Bölüm",
+    "\"Para\"yı irdeleme merakı bende Necmettin Hoca ile başladı. Koalisyon marifetiyle iktidar olunca, iktidara gelen tüm liderler gibi onu da korkunç bir \"Ekonomik Dar Boğaz\" ahtapot kollarıyla kucaklamış \"Gel evladım, gel yavrucum\" diyerek dizine oturtup okşamaya başlamıştı.",
+    "Üstelik bu ekonomik dar boğaz öyle akıl almaz bir yapıya sahip ki, şimdiye kadar hiç kimse bu boğazın giriş yerini hatırlayamadığı gibi en zengin ülkelerde dahi çıkışına ne kadar kaldığı bir türlü kestirilemiyor. Babam da \"Ekonomik Dar Boğaz\" derdi, babamın babası da... Geriye sarıp kaç kuşak giderseniz gidin yine bu \"Dil Tesbihi\"nin yaygın kullanımı görülüyor. Ezelden gelip ebediyete uzanan bir boru sanki… Bu da insana, hızın hiçbir anlam taşımadığı borudan bir bileziğin içinde yolculuk ediyormuş hissi veriyor ki, kendinizi CERN hızlandırıcısının içinde konu mankeni elektron gibi hissedebilirsiniz. Sonucu ise şimdiden görebiliyorum. 0 ile 1 arasını sonsuza bölebiliyoruz ve hiçbir zaman 2 olmama becerisini kazanıyoruz. \"Dar Boğaz\"ın darlığını da böyle bölüp koparamama becerisine sahibiz.",
+    "İşte bu ekonomik dar boğazın en dar yerinde \"Kızılca Kıyamet\" kopararak savaşa giren, yıllarca tüm milli gelirlerini ve birikimlerini bu uğurda harcayan ülkeler bile onu en incelen yerinden koparamamıştır. Anlaşılıyor ki ne kadar daralırsa daralsın kopacağı yok. Bu doğrultuda kopmayan bir şey daha var. O da kemerini ne kadar sıkarlarsa sıksınlar, halkının beli!.. Halkının beli de ekonomik dar boğaz ile başa baş bir performans gösterirken bu konuda Arjantin en cesur girişimi yaptı ve \"Biz bu dar boğazı genişletmek için ilelebet çalışacağımıza şunu koparalım, baştan başlayıp bize uygun bir genişliğe getirelim, bir daha da yanımıza yaklaşmasın\" dediler ve makası vurup kestirip attılar. Dar boğazı değil!.. Vatandaşın belini… O kopunca zaten kemer boşa çıkıyor ve dar boğaz da kendiliğinden kopuyor. Haksız değiller. Bazı şeyleri yeniden başlayıp yapmak onu onarmaktan daha ekonomik ve kolaydır. Fabrika bandlarında bu tür hatalı üretimlere \"Lemon\" derler, onarılmaz. Ya yarı fiyatından da düşük bir bedele satılır ya da hurdaya atılır.",
+    "Çoğumuz, \"Para\" denen o güçlü materyalin nasıl icat edildiğini bilmiyor. Bunun kısa bir araştırmasını yapacak paranın temeli \"Altın\"a dayanıyor. İnsanlar, bayraklar altında toplanmadan önce \"Klan\" olarak yaşamlarını sürdürürken kendi üretemedikleri temel ihtiyaç maddelerini komşu klanlardan sağlıyorlardı. \"Komşuluk\" dediysek günümüzdeki gibi al gülüm/ver gülüm durumları, ya da elindeki kahve fincanı ile komşunun kapısını çalan çocuğun \"Aniden misafirimiz geldi, annem bir fincan ödünç kahve istiyor\" ezberlemesini söyleyecek durumlar yok. 10 çuval buğdaya 1 koyun tarzında Klanlar arasında eğer \"Takas\" yapacak bir durum yoksa \"Altın\" çalışıyor. Klan reisi alınan mala karşılık kendi klanının altın külçesinden bir miktar kırarak hesabı ödüyor. Terazi yok, gram yok. Kimin hakkı kime geçiyor belli değil ama yapacak başka bir şey de yok. Yeter ki ihtiyaç görülsün.",
+    "İşte bu klanlar çeşitli bayraklar altında toplanmaya, krallıklar oluşturmaya başlayınca iş içinden çıkılmaz durumlara giriyor. Kim ortaya ne kadar altın koydu, karşılığında ne kadar mal çekti, ne kadar hakkı kaldı falan derken bürokrasi ve kırtasiye işleri alıp başını gidiyor. Klanın içinden söz sahibi \"Ben bu işi yoluna koyarım\" diyebilen en uyanık, kurnaz, güçlü olanlar asaleti soy silsilesi ile Kral oluyor, halkının elindeki altınları toplayıp en küçük ihtiyacının bedeli olabilecek minik minik senetler bastırıyor, karşılığında makbuz gibi bunları dağıtıyor.",
+    "- Devam Edecek -",
+    "Fotoğraf altı: Sahte 100 Lira (ön ve arka yüzü)"
+   ],
+   "dergi": 22,
+   "duzeltildi": true
+  },
+  {
+   "n": 25,
+   "img": "ilk-sayilar/36/25.jpg",
+   "metin": [
+    "# Gönderilmeyen Şiirler (2) — Mavi İnsandan",
+    "Mustafa Veli — ADALI ŞAİRLER, ADA'DA YAZILAN ŞİİRLER",
+    "Yerel tarih dergisinin bu sayfasında Kuşadalı şairlerin, Kuşadası'nda yazdıkları şiirleri ve elbette sevgililere gönderilemeyen şiirlerini okuyacaksınız. Belki dizeler bu yolla tarihin içinden kendileri için yazılanlara ulaşır.",
+    "Galiba 1995 yılı idi. Vita Lita spor salonuna gidiyordum. Üstümde bir aşk da vardı. Kurtulmak için belki. Hep ağırlık kaldırıyordum. Salona gelen çok genç bir çocuk vardı. Adı, Mesut. On yedi yaşındaydı. Ne çok güler yüzlü ne çok efendi. Saygılıydı. O gülen yüzünü unutamıyorum. Bir akşamüstü gittiğimde salona, yokluğunu fark ettim. Sordum Mesut gelmiyor mu diye!.. Aldığım yanıtla donup kaldım. Mesut motosikleti ile Candan Tarhan Bulvarına çevre yolundan girerken, aşırı hız yüzünden kaza yapmış, ayakları ezilmiş ve kan kaybından vefat etmiş. Yıllarca etkisi altında kaldım bu olayın. Gepegenç, gülen bir yüz ve diri bir vücut. Kadınlar bana hasta oluyor Abi diyen bir dil. Hasta olurlar haliyle, çok yakışıklı bir çocuktu. Tanrı O'nu yanına çağırdı, başkalarından kıskanarak. Ve yıllar sonra amcası ile tanıştım. Tesadüf. O'nun için yazdığım şiiri vermek istedim. Memnun olurum dedi. Araya zaman girdi her daim olduğu gibi. Gönderemedim o şiiri. Şiir bende saklı kalan defterimden senin okumanı istiyorum.",
+    "# MESUT",
+    "Neden kımıldıyorsun bunca yıl girdiğin topraklardan?\nÖlüm sana da çok genç geldi değil mi Mesut?\nGirdiğin zifaf gecesinden erken uyandın.\nSeni unuttuğumu sanma yanılırsın!..\nMezarını bilmediğim toprağında yeşeren gül\nOn yedi yapraklı.\nYedi yıl geçse de üstünden uğramaz vefasızlık,\nÇünkü o dosta saygılı.\nÇocuk kelimelerinde çözemediğim kareler içimde, bulmacalı.\nErken gitmeyi hazmedemediğinden,\nÇıkarıyorsun karşıma senin teninden yoğrulan parçaları.\nZaman şık elbisesini giydiriyor sevdiği insana.\nKefen yakışmasa da toprak kıskanıp kendine yar ediyor.\nBir sabah ayazında çınlayınca ezanlar\nAklıma seni getiriyor!\nOn yedisinde motosikletinde ölüme merhaba diyen seni,\nToprağında bekleyen çıyanlar emmek istemiyor.\nİşte böyle azarık sokaklarla sevişiliyor.\nZamlar geliyor, politikacılar yerlerinden oluyor.\nÇok da mesut yaşanmıyor.\nMesut dilimizde bir parça tatlı söz oluyor.\nGüneş uzuyor, uzuyor Mesutsuz yarınlara…",
+    "Şiir burada bitiyor. O dönem tahminim Mesut Yılmaz başbakandı. Berbat bir dönemdi. Hangi zaman Türkiye berbat bir dönem yaşamadı ki? Ben de Mesut'un yokluğunu Mesutsuz yarınlara yormuşum. Ve bilmişim de Mesut Yılmazsız bugünlerdeyiz. Var mı?",
+    "Bir de insana gönderemediğim şiirim var. Anlayana.",
+    "Dalgın vakitlerimin\nMevlana kelimeli yaşamına zincirli\nVe hep Hayyam'dan kayan dizeler.\nGeniş ömürlerin tasarımlarını çizer ceviz ağacına.\nNe güzel meyvelerini verirler, sunarlar ağaçlar yaşama!\nGirilmeyen günahlarda gözler temizlenir.\nGünahlar kör eden ışığın emrindedir.\nGözleri, açılan kapılarda\nDüşlemez açan okyanus perisini.\nÖyle kendi duvarlarında susar yaşam.\nBorçlar beyaz sayfalara sıvanır.\nZordan süzülen insanlık damarlarına yadanır.\n\nAldın mı şiirimi şimdi ey insan! Utanırsan insansın!\n\nMustafa VELİ",
+    "# KADER",
+    "Bir dert içimde yıllardır\nGönlüme düşen o sevdan.\nBilemedim masum bakışlarının\nNe gelecek ardından.\n\nKader deyip çektim de,\nDert yanmadım hiç senden.\nMutlu isen sorma\nÇektir daha istersen.\n\nDüşünce bir dert gönüle,\nBin dert de olsa çeker.\nYaşarken bitmeyen dertler,\nÖlünce elbet biter.\n\nŞenol Şengü, 1992",
+    "# PİS YILAN",
+    "İlk önce seni tanımıştım, bunu biliyorsun\nGözümde bir ilahtın o zamanlar\nSaniyelerim dahi seninle her vakit\nÇok erken anladılar.\nHangisine yanarım, bilmem ki!\nGeçen günlerim hep hicran.\nKıvrandığım bu yarayı saracak kimsem yok\nYaşamak bana haram.\nSenin de zamanın geçti, artık.\nGit uzaklaş bana sokulma pis yılan\nAşkı senden öğrendim, beni zehirledin\nYeter artık, git uzaklaş karşımdan.\nİstemiyorum ne seni, ne de sesini duymak\nYalnızlık daha güzel bu dünyada\nSeni sevmiyorum artık, itiraf ettim bak\nNe duruyorsun, karşımda çekil artık\nPİS YILAN\n\nNuman ERSÜREN"
+   ],
+   "dergi": 23,
+   "duzeltildi": true
+  },
+  {
+   "n": 26,
+   "img": "ilk-sayilar/36/26.jpg",
+   "metin": [
+    "# Çile",
+    "Reji ve Senaryo: Nuri Koyunsev Kamera: Atilla Arslan — Oyuncular: AYSEL, ÜNVER",
+    "Görsel: (Fotoroman, 24 kare. Baskı kalitesi düşük olduğundan balonların çoğu okunamıyor; yalnız okunabilenler aşağıdadır.)",
+    "[okunamadı]",
+    "AYAĞA KALKTI",
+    "Hoşça kal Hakan, seni bekleyeceğim!",
+    "Geleceğim [okunamadı]",
+    "VE KEZBAN KALKTI GİTTİ!",
+    "[okunamadı]",
+    "GÜL...",
+    "[okunamadı]",
+    "BİRAZ SONRA",
+    "İyileşmiyor bana yalan söylüyor",
+    "GÜL ÖKSÜREREK KONUŞTU",
+    "Sadece biraz öksürük o kadar",
+    "[okunamadı]",
+    "SAVAŞ VE HAKAN MEKTUPTAN BİRŞEY ANLAYAMAMIŞLARDI",
+    "[okunamadı]",
+    "ERTESİ GÜN HAKAN NOTERE GELMİŞTİ",
+    "Buyrun oturun Hakan bey.",
+    "[okunamadı]",
+    "Fotoğraf altı: Tamamen yerel imkan ve oyuncularla 35 yıl önce Kuşadası'nda çekilen ilk fotoroman. (1974-1975) Ege Ekspres Gazetesi'nde yayımlanmıştır."
+   ],
+   "dergi": 24,
+   "duzeltildi": true
+  },
+  {
+   "n": 27,
+   "img": "ilk-sayilar/36/27.jpg",
+   "metin": [
+    "# KATKIDA BULUNANLAR",
+    "ADA BAŞARI DERSHANESİ — ADA BESLER KURUYEMİŞ — ADA YAPI DENETİM — DR. ALİ ALKIŞ — AKDENİZ ŞİRKETLER GRUBU — ALİ RIZA ARIN — ALİ RIZA TÜRKŞEN — ANKER TURİZM — AS EV GALERİSİ — AZİM TOUR — DEĞİRMEN RESTAURANT — DERİCİ OTEL — DİANA TURİZM — EKİZ EKMEK — EMRE OPTİK — FATİH HELVACI — AV. GALİP KARŞİT — KARADENİZ GIDA — KAVRAM DERSHANELERİ — AV. KAYA EGEL — KUAFÖR ORHAN — KUTES KAFE — MEANDER TURİZM — METİN AKAR — MET MEKANİK — MUSTAFA DİNÇOĞLU — AV. NAİL ÖZAZMAN — ÖMER GÜNEL — ÖZ KIRTASİYE — ÖZEN AKTEN — PASTACI — PINE BAY HOLIDAY RESORT — RIZA SARAÇ AİLESİ — SEVİM TÜREMEN — SINAIA TOUR — SMIRNA TESİSAT — STUDIO AC — ŞEFİK SÖZER — TUĞRUL KUTUCU — TUSAN BEACH RESORT — YILMAZLAR YAPI MARKET — YÖRÜK FIRIN & BAKERY"
+   ],
+   "duzeltildi": true
+  },
+  {
+   "n": 28,
+   "img": "ilk-sayilar/36/28.jpg",
+   "metin": [
+    "Görsel: (Arka kapak, yan çevrilmiş eski fotoğraf: kalabalık plaj, kıyıda kayıklar ve tekneler, arkada ağaçlık bir burun; köşede KUYETA logosu)",
+    "Fotoğraf altı: Kuşadası Fransız Tatil Köyü (Club Cet - Med) Plajı 1968"
+   ],
+   "duzeltildi": true
+  }
+ ]
+}

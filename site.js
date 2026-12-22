@@ -31,7 +31,7 @@ document.addEventListener('DOMContentLoaded', function () {
 
 // Telif koruması: altbilgi notu, kopyalanan metne kaynak satırı, görsel uyarısı
 (function () {
-  var NOT = '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur; kaynak gösterilerek alıntı yapılabilir; yazıların tamamı izinsiz çoğaltılamaz.';
+  var NOT = '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur; kaynak gösterilmesi şartıyla kısmen kopyalanabilir; tamamı izinsiz çoğaltılamaz.';
 
   // Sayfanın kaynak satırı. Sayı sayfası window.kuyetaKaynak ile ayrıntı (sayı, ay, yıl) verir.
   window.kuyetaKaynakSatiri = function (ek) {
@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (document.querySelector('footer') || document.querySelector('.telif-not')) return;
     var f = document.createElement('footer');
     f.className = 'telif-not';
-    f.innerHTML = '<strong>© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz.</strong> ' + NOT.replace(/^© 2003–2027 KUYETA ve yazarları\. Tüm hakları saklıdır\. /, '') + ' <a href="telif.html">Telif ve kullanım koşulları</a>';
+    f.innerHTML = '<strong>© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz. Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a></strong> ' + NOT.replace(/^© 2003–2027 KUYETA ve yazarları\. Tüm hakları saklıdır\. /, '') + ' <a href="telif.html">Telif ve kullanım koşulları</a>';
     document.body.appendChild(f);
   }
 
@@ -81,7 +81,7 @@ document.addEventListener('DOMContentLoaded', function () {
     k.setAttribute('role', 'note');
     k.innerHTML = '<strong>Telif uyarısı:</strong> Bu dergideki yazılar, fotoğraflar ve görseller yazarlarımızın ve KUYETA\'nın telif hakkı altındadır. ' +
       '<strong>İzinsiz kopyalanamaz, çoğaltılamaz, başka bir yerde yayımlanamaz.</strong> ' +
-      'Yalnızca kaynak gösterilerek alıntı yapılabilir. <a href="telif.html">Koşullar</a>';
+      'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a> · <a href="telif.html">Koşullar</a>';
     main.insertBefore(k, main.firstChild);
   }
 

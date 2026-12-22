@@ -2,9 +2,11 @@
 """Klasörlere bırakılan dosyalardan sitenin görsel arşiv ve haber listelerini yazar.
 
 gorsel-arsivi/<bölüm>/<ad>.jpg + <ad>.txt  -> gorsel-arsivi.json
+gunun-fotografi/AA-GG.jpg ya da YYYY-AA-GG.jpg (+ .txt) -> gorsel-arsivi.json "gunun"
 haberler/YYYY-AA-GG-<ad>.txt (+ aynı adlı .jpg) -> haberler.json
 
-.txt biçimi: "Başlık: …", "Tarih: …", "Kaynak: …", "Not: …", "Bağlantı: …" satırları;
+.txt biçimi: "Başlık: …", "Tarih: …", "Kaynak: …", "Not: …", "Bağlantı: …", "Gönderen: …"
+(günün fotoğrafı) ve "Ay: 2027-01" (o ayın "Eski Kuşadası" fotoğrafı) satırları;
 boş satırdan sonrası haber metnidir. Yazılmayan alan sitede uydurulmaz, eksik olduğu belirtilir.
 """
 import json
@@ -14,7 +16,8 @@ import re
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 BOLUMLER = ["fotograflar", "gravurler", "haritalar", "panoramalar"]
 RESIM = re.compile(r"\.(jpe?g|png|webp)$", re.I)
-ALANLAR = {"başlık": "baslik", "tarih": "tarih", "kaynak": "kaynak", "not": "not", "bağlantı": "baglanti"}
+ALANLAR = {"başlık": "baslik", "tarih": "tarih", "kaynak": "kaynak", "not": "not", "bağlantı": "baglanti",
+           "gönderen": "gonderen", "ay": "ay"}
 
 
 def oku(yol):
@@ -54,6 +57,16 @@ def gorseller():
     return out
 
 
+def gunun():
+    klasor = os.path.join(KOK, "gunun-fotografi")
+    out = {}
+    for ad in sorted(os.listdir(klasor)) if os.path.isdir(klasor) else []:
+        m = re.match(r"^((?:\d{4}-)?\d{2}-\d{2})\.(?:jpe?g|png|webp)$", ad, re.I)
+        if m:
+            out[m.group(1)] = {"img": f"gunun-fotografi/{ad}", **oku(os.path.join(klasor, m.group(1) + ".txt"))}
+    return out
+
+
 def haberler():
     klasor = os.path.join(KOK, "haberler")
     adlar = sorted(os.listdir(klasor), reverse=True) if os.path.isdir(klasor) else []
@@ -71,7 +84,7 @@ def haberler():
 
 
 NOT = "Bu dosya scripts/icerik_listele.py ile otomatik üretilir. Elle düzenlemeyin; dosyayı klasöre ekleyin."
-g, h = gorseller(), haberler()
-yaz("gorsel-arsivi.json", {"not": NOT, "bolumler": g})
+g, h, f = gorseller(), haberler(), gunun()
+yaz("gorsel-arsivi.json", {"not": NOT, "bolumler": g, "gunun": f})
 yaz("haberler.json", {"not": NOT, "haberler": h})
-print(", ".join(f"{len(v)} {k}" for k, v in g.items()), "·", len(h), "haber")
+print(", ".join(f"{len(v)} {k}" for k, v in g.items()), "·", len(h), "haber ·", len(f), "günün fotoğrafı")

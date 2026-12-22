@@ -36,10 +36,6 @@
     "baglanti": "arsiv.html?m=11&s=14"
    },
    {
-    "img": "gorsel-arsivi/fotograflar/gun-batimi.jpg",
-    "baslik": "Gün batımı"
-   },
-   {
     "img": "gorsel-arsivi/fotograflar/guvercinada.jpg",
     "baslik": "Güvercinada",
     "kaynak": "Kuşadası Yerel Tarih, Sayı 25 (Şubat 2011), arka kapak",
@@ -142,5 +138,11 @@
     "baglanti": "arsiv.html?m=14&s=14"
    }
   ]
+ },
+ "gunun": {
+  "12-17": {
+   "img": "gunun-fotografi/12-17.jpg",
+   "baslik": "Gün batımı"
+  }
  }
 }

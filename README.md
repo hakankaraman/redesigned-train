@@ -3,7 +3,10 @@
 Kuyeta web sitesinin test sürümü (düz HTML). GitHub Pages ile yayınlanır.
 
 - index.html: ana sayfa
-- arsiv.html: dergi arşivi
+- guncel.html: haberler (haberler/ klasörü, bkz. haberler/BENIOKU.md)
+- arsiv.html: dergi arşivi; kapaklardan seçilen sayı aynı sayfadaki görüntüleyicide açılır (goruntule.js; eski goruntule.html yönlendirir)
+- gorsel-arsiv.html: fotoğraflar, gravürler, haritalar, panoramalar (gorsel-arsivi/ klasörü, bkz. gorsel-arsivi/BENIOKU.md)
+- scripts/icerik_listele.py: iki klasörden haberler.json ve gorsel-arsivi.json üretir (yayında otomatik çalışır)
 - onemli-gunler.html: önemli günler
 - site.css / site.js: ortak stil, telefon menüsü
 - ilk-sayilar.html / sayi.html / ilk-sayilar.js: ilk 13 sayının (2003 Sayı 1-2, 2008 Sayı 3-13) sayfa fotoğrafları ve OCR ile çıkarılmış tam metni

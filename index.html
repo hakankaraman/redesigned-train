@@ -7,10 +7,10 @@
 <title>Kuyeta org test sayfası</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261222k">
-<link rel="stylesheet" href="tema.css?v=20261217t5">
-<script src="zaman.js?v=20261217t5"></script>
-<script src="site.js?v=20261222k" defer></script>
+<link rel="stylesheet" href="site.css?v=20261222m">
+<link rel="stylesheet" href="tema.css?v=20261222m">
+<script src="zaman.js?v=20261222m"></script>
+<script src="site.js?v=20261222m" defer></script>
 </head>
 <body>
 <div class="test-bandi">Test sayfasıdır · içerikler örnektir</div>
@@ -24,7 +24,9 @@
 </a>
 <button type="button" class="menu-btn" aria-controls="ana-menu" aria-expanded="false"><span aria-hidden="true"></span>Menü</button>
 <nav id="ana-menu" aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-weight: 500; font-size: 16px">
+<a href="guncel.html" style="text-decoration: none; padding: 10px 0">Güncel</a>
 <a href="arsiv.html" style="text-decoration: none; padding: 10px 0">Dergi arşivi</a>
+<a href="gorsel-arsiv.html" style="text-decoration: none; padding: 10px 0">Görsel arşiv</a>
 <a href="videolar.html" style="text-decoration: none; padding: 10px 0">Videolar</a>
 <a href="takvim.html" style="text-decoration: none; padding: 10px 0">Önemli günler</a>
 <a href="#grup" style="text-decoration: none; padding: 10px 0">Grubumuz</a>
@@ -53,6 +55,14 @@
 </figure>
 </section>
 
+<section aria-labelledby="guncel-baslik" class="ana-bolum">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px">
+<h2 id="guncel-baslik" style="margin: 0; font-size: 28px">Güncel</h2>
+<a href="guncel.html" style="font-weight: 500">Tüm haberler →</a>
+</div>
+<div class="haberler" data-haberler="3"></div>
+</section>
+
 <section aria-labelledby="ay-baslik" class="ana-takvim" style="max-width: 1200px; margin: 0 auto; padding: 32px 32px 40px; display: flex; flex-direction: column; gap: 16px">
 <div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px">
 <h2 id="ay-baslik" style="margin: 0; font-size: 28px">Kuşadası takvimi: ay ve önemli günler</h2>
@@ -60,6 +70,13 @@
 </div>
 <div class="at-izgara">
 <div id="ay-takvimi" class="ay-takvimi" style="scroll-margin-top: 16px"></div>
+<section aria-labelledby="gorsel-baslik" class="ana-gorsel">
+<div style="display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 8px">
+<h2 id="gorsel-baslik" style="margin: 0; font-size: 20px">Görsel arşiv</h2>
+<a href="gorsel-arsiv.html" style="font-weight: 500">Tüm görseller →</a>
+</div>
+<div class="gorsel-bolumler" data-gorsel-bolumler></div>
+</section>
 </div>
 </section>
 
@@ -121,6 +138,7 @@
 </footer>
 
 </div>
-<script src="videolar.js?v=20261222k"></script>
+<script src="icerik.js?v=20261222m"></script>
+<script src="videolar.js?v=20261222m"></script>
 </body>
 </html>

@@ -1,0 +1,123 @@
+{
+ "not": "Bu dosya scripts/icerik_listele.py ile otomatik üretilir. Elle düzenlemeyin; dosyayı klasöre ekleyin.",
+ "bolumler": {
+  "fotograflar": [
+   {
+    "img": "gorsel-arsivi/fotograflar/akyar-koyu-1967.jpg",
+    "baslik": "Akyar Koyu, Kısmet Oteli, havadan",
+    "tarih": "1967",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 9 (Ekim 2009), arka kapak; Atilla Arslan, Studio AC arşivi",
+    "baglanti": "arsiv.html?m=24&s=24"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/balikci-barinagindan-kusadasi-1963.jpg",
+    "baslik": "Balıkçı barınağından Kuşadası",
+    "tarih": "1963",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 6 (Mayıs 2008), arka kapak",
+    "baglanti": "arsiv.html?m=8&s=15"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/cifit-tepesinden-kusadasi-sahili.jpg",
+    "baslik": "Çıfıt Tepesi'nden Kuşadası sahili",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 8 (Eylül 2009), arka kapak; Mustafa Veli arşivi",
+    "baglanti": "arsiv.html?m=23&s=24"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/dag-mahallesi-1963.jpg",
+    "baslik": "Kaleiçi Camii minaresinden Dağ Mahallesi",
+    "tarih": "1963",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 7 (Haziran 2008), arka kapak",
+    "baglanti": "arsiv.html?m=9&s=14"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/gazi-begendiden-kusadasi.jpg",
+    "baslik": "Gazi Beğendi'den Kuşadası",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 9 (Ağustos 2008), arka kapak",
+    "baglanti": "arsiv.html?m=11&s=14"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/gun-batimi.jpg",
+    "baslik": "Gün batımı"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/guvercinada.jpg",
+    "baslik": "Güvercinada",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 25 (Şubat 2011), arka kapak",
+    "not": "Kapaktaki yazıda \"19??\", dergi dizininde 1970 yazıyor; tarih kesinleşmedi.",
+    "baglanti": "arsiv.html?m=40&s=26"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/iskele-1962.jpg",
+    "baslik": "Kuşadası iskelesi, liman yapımı",
+    "tarih": "1962'ler",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 13 (Aralık 2008), arka kapak",
+    "baglanti": "arsiv.html?m=15&s=14"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/kahvehane-1850.jpg",
+    "baslik": "Kuşadası'nda bir kahvehane",
+    "tarih": "1850",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 17 (Haziran 2010), arka kapak",
+    "baglanti": "arsiv.html?m=32&s=28"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/kaleici-camii.jpg",
+    "baslik": "Kaleiçi Camii",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 5 (Nisan 2008), arka kapak",
+    "baglanti": "arsiv.html?m=7&s=15"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/kucukada-kusadasi-hatirasi.jpg",
+    "baslik": "Kuşadası hatırası, Küçükada",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 16 (Mayıs 2010), arka kapak; Savaş Keleş koleksiyonu",
+    "baglanti": "arsiv.html?m=31&s=24"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/kusadasi-limani.jpg",
+    "baslik": "Kuşadası Limanı",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 24 (Ocak 2011), arka kapak",
+    "not": "Kapaktaki yazıda 1967, dergi dizininde 1930'lu yıllar yazıyor; tarih kesinleşmedi.",
+    "baglanti": "arsiv.html?m=39&s=26"
+   },
+   {
+    "img": "gorsel-arsivi/fotograflar/kusadasi-sahili.jpg",
+    "baslik": "Kuşadası sahili",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 8 (Temmuz 2008), arka kapak",
+    "baglanti": "arsiv.html?m=10&s=14"
+   }
+  ],
+  "gravurler": [
+   {
+    "img": "gorsel-arsivi/gravurler/kusadasi-1702.jpg",
+    "baslik": "Kuşadası gravürü",
+    "tarih": "1702",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 11 (Ekim 2008), arka kapak",
+    "baglanti": "arsiv.html?m=13&s=14"
+   },
+   {
+    "img": "gorsel-arsivi/gravurler/scala-nova-gorunumu-1750.jpg",
+    "baslik": "Kuşadası Körfezi, Richard Chandler",
+    "tarih": "1750",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 10 (Kasım 2009), arka kapak",
+    "baglanti": "arsiv.html?m=25&s=24"
+   },
+   {
+    "img": "gorsel-arsivi/gravurler/scalanova-renkli-1702.jpg",
+    "baslik": "Scalanova, renkli gravür",
+    "tarih": "1702",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 20 (Eylül 2010), arka kapak",
+    "not": "Alt yazısı: \"Veüe de Scalanova proche de Smyrne\".",
+    "baglanti": "arsiv.html?m=35&s=27"
+   }
+  ],
+  "haritalar": [],
+  "panoramalar": [
+   {
+    "img": "gorsel-arsivi/panoramalar/kese-dagindan-kusadasi.jpg",
+    "baslik": "Kese Dağı'ndan Kuşadası",
+    "kaynak": "Kuşadası Yerel Tarih, Sayı 12 (Kasım 2008), arka kapak",
+    "baglanti": "arsiv.html?m=14&s=14"
+   }
+  ]
+ }
+}

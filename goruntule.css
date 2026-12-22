@@ -1,5 +1,7 @@
-/* Dergi görüntüleyici (goruntule.html): küçük resimler, yakınlaştırma, metin görünümü, görüntüde arama vurgusu */
+/* Dergi görüntüleyici (arsiv.html içinde): küçük resimler, yakınlaştırma, metin görünümü, görüntüde arama vurgusu */
 .gizli{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.gor[hidden]{display:none}
+.gor:focus{outline:none}
 .gor{max-width:1600px;margin:0 auto;padding:16px 24px 24px;display:flex;flex-direction:column;gap:10px;color:var(--metin)}
 .gor button,.gor input{font:inherit;font-size:14px;color:var(--metin)}
 .gor-ust{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px 24px}
@@ -7,15 +9,18 @@
 .gor-kimlik a{font-weight:500;font-size:14px}
 .gor-kimlik strong{font-size:20px;font-weight:500}
 .gor-kimlik span{font-size:14px;color:var(--soluk)}
-.gor-ara{display:flex;gap:8px;flex:0 1 420px;min-width:0}
+.gor-ara{display:flex;gap:8px;flex:0 1 500px;min-width:0}
 .gor-ara input{flex:1;min-width:0;height:40px;padding:0 12px;border:1px solid var(--cizgi2);border-radius:6px;background:var(--kart)}
 .gor-ara button{height:40px;padding:0 18px;border:0;border-radius:6px;background:var(--dugme);color:#fff!important;font-weight:500;cursor:pointer}
 
 .gor-arac{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;background:var(--yuzey);border:1px solid var(--cizgi);border-radius:8px;padding:6px 8px}
 .gor-grup{display:flex;align-items:center;gap:4px}
 .gor-sag{margin-left:auto}
-.gor-arac button,.gor-dugme{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--cizgi2);border-radius:6px;background:var(--kart);cursor:pointer;white-space:nowrap}
-.gor-arac button:hover{border-color:var(--vurgu)}
+.gor-arac button,.gor-arac .gor-dugme{min-width:36px;height:36px;padding:0 10px;border:1px solid var(--cizgi2);border-radius:6px;background:var(--kart);cursor:pointer;white-space:nowrap}
+.gor-arac a.gor-dugme{display:inline-flex;align-items:center;justify-content:center;font-size:14px;color:var(--metin);text-decoration:none}
+.gor-arac a.gor-dugme[hidden]{display:none}
+.gor-ara #gor-kapat{background:none;border:1px solid var(--cizgi2);color:var(--metin)!important}
+.gor-arac button:hover,.gor-arac a.gor-dugme:hover{border-color:var(--vurgu)}
 .gor-arac button:disabled{opacity:.4;cursor:default}
 .gor-arac button[aria-pressed="true"]{background:var(--dugme);border-color:var(--dugme);color:#fff}
 .gor-mod button{border-radius:0;margin-left:-1px}
@@ -97,4 +102,19 @@
   .gor-arac button{padding:0 8px}
   .gor-yan{position:absolute;left:0;top:0;bottom:0;z-index:20;width:min(300px,86%);box-shadow:0 8px 30px rgba(0,0,0,.3)}
   .gor-metin{padding:16px;text-align:justify;hyphens:auto}
+}
+
+/* Yazdırma: yalnız hazırlanan sayfalar basılır (goruntule.js yazdir) */
+#gor-baski{display:none}
+@media print{
+  body.baski{background:#fff}
+  body.baski>*:not(#gor-baski){display:none!important}
+  body.baski #gor-baski{display:block;color:#000;font-size:11pt;line-height:1.5}
+  #gor-baski section{break-after:page}
+  #gor-baski section:last-child{break-after:auto}
+  #gor-baski img{display:block;margin:0 auto;max-width:100%;max-height:calc(100vh - 24mm)}
+  #gor-baski h2{font-size:12pt;font-weight:500;margin:0 0 4mm}
+  #gor-baski h3{font-size:13pt;font-weight:500;margin:4mm 0 2mm;break-after:avoid}
+  #gor-baski p{margin:0 0 3mm;text-align:justify}
+  #gor-baski footer{margin-top:3mm;padding-top:2mm;border-top:.3mm solid #999;font-size:8pt;line-height:1.4;color:#333;text-align:center;break-inside:avoid}
 }

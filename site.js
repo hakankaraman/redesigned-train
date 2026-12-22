@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (document.querySelector('footer') || document.querySelector('.telif-not')) return;
     var f = document.createElement('footer');
     f.className = 'telif-not';
-    f.innerHTML = NOT + ' <a href="telif.html">Telif ve kullanım koşulları</a>';
+    f.innerHTML = '<strong>© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz.</strong> ' + NOT.replace(/^© 2003–2027 KUYETA ve yazarları\. Tüm hakları saklıdır\. /, '') + ' <a href="telif.html">Telif ve kullanım koşulları</a>';
     document.body.appendChild(f);
   }
 
@@ -72,5 +72,19 @@ document.addEventListener('DOMContentLoaded', function () {
     if (e.target.tagName === 'IMG') uyari('Görseller KUYETA arşivine aittir. Kullanmak için kuyeta@kuyeta.org adresinden izin isteyin ve kaynak gösterin.');
   });
 
-  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', altbilgi); else altbilgi();
+  // Dergi okuma sayfalarında öne çıkan telif uyarısı
+  function okumaUyarisi() {
+    var main = document.querySelector('#sayfalar') ? document.querySelector('main') : document.getElementById('gor');
+    if (!main || main.querySelector('.telif-kutu')) return;
+    var k = document.createElement('div');
+    k.className = 'telif-kutu';
+    k.setAttribute('role', 'note');
+    k.innerHTML = '<strong>Telif uyarısı:</strong> Bu dergideki yazılar, fotoğraflar ve görseller yazarlarımızın ve KUYETA\'nın telif hakkı altındadır. ' +
+      '<strong>İzinsiz kopyalanamaz, çoğaltılamaz, başka bir yerde yayımlanamaz.</strong> ' +
+      'Yalnızca kaynak gösterilerek alıntı yapılabilir. <a href="telif.html">Koşullar</a>';
+    main.insertBefore(k, main.firstChild);
+  }
+
+  function hazir() { altbilgi(); okumaUyarisi(); }
+  if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', hazir); else hazir();
 })();

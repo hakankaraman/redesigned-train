@@ -44,7 +44,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (document.querySelector('footer') || document.querySelector('.telif-not')) return;
     var f = document.createElement('footer');
     f.className = 'telif-not';
-    f.innerHTML = '<strong>© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz. Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a></strong> ' + NOT.replace(/^© 2003–2027 KUYETA ve yazarları\. Tüm hakları saklıdır\. /, '') + ' <a href="telif.html">Telif ve kullanım koşulları</a>';
+    f.innerHTML = '<strong>© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz. Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a></strong> Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur. <a href="telif.html">Telif ve kullanım koşulları</a>';
     document.body.appendChild(f);
   }
 

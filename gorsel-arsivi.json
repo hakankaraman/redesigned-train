@@ -110,7 +110,30 @@
     "baglanti": "arsiv.html?m=35&s=27"
    }
   ],
-  "haritalar": [],
+  "haritalar": [
+   {
+    "img": "gorsel-arsivi/haritalar/kent-merkezi.jpg",
+    "baslik": "Kuşadası kent merkezi tarihi ve kültürel yerler haritası",
+    "kaynak": "Kuşadası Yerel Tarih Ajandası 2027"
+   },
+   {
+    "img": "gorsel-arsivi/haritalar/kiepert-1916.jpg",
+    "baslik": "Kuşadası ve çevresinin antik dönem haritası, Heinrich Kiepert",
+    "tarih": "1916",
+    "kaynak": "Kuşadası Yerel Tarih Ajandası 2027"
+   },
+   {
+    "img": "gorsel-arsivi/haritalar/kusadasi-ilcesi.jpg",
+    "baslik": "Kuşadası ilçesi tarihi ve kültürel yerler haritası",
+    "kaynak": "Kuşadası Yerel Tarih Ajandası 2027"
+   },
+   {
+    "img": "gorsel-arsivi/haritalar/philippson-1911.jpg",
+    "baslik": "Batı Anadolu jeolojik haritası, Alfred Philippson",
+    "tarih": "1911",
+    "kaynak": "Kuşadası Yerel Tarih Ajandası 2027"
+   }
+  ],
   "panoramalar": [
    {
     "img": "gorsel-arsivi/panoramalar/kese-dagindan-kusadasi.jpg",

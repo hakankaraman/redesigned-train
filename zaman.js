@@ -565,7 +565,7 @@
       var g = gunler[ts] || gunler[ts.slice(5)] || sirayla(Object.keys(gunler).sort().map(function (k) { return gunler[k]; }), Math.round(Date.UTC(yil, ay, secili) / 86400000));
       var a = eski.filter(function (x) { return x.ay === ts.slice(0, 7); })[0] || sirayla(eski, yil * 12 + ay);
       var h = kart('Günün fotoğrafı', 'Sizden gelenler', g, g ? KOK + g.img : '', 'İlk fotoğrafı siz gönderin', '<a href="' + GONDER + '">Siz de gönderin</a>') +
-        kart('Ayın fotoğrafı', 'Eski Kuşadası', a, KOK + 'gorsel-arsiv.html#fotograflar', 'Yakında', '<a href="' + KOK + 'gorsel-arsiv.html">Görsel arşiv</a>');
+        kart('Ayın fotoğrafı', 'Eski Kuşadası', a, KOK + 'arsiv.html#fotograflar', 'Yakında', '<a href="' + KOK + 'arsiv.html#gorsel">Görsel arşiv</a>');
       var kap = kutu.querySelector('.foto-kartlar');
       if (kap.dataset.h !== h) { kap.dataset.h = h; kap.innerHTML = h; }
     }

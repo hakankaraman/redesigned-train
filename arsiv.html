@@ -4,14 +4,15 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Dergi arşivi · Kuyeta org test sayfası</title>
+<title>Arşiv · Kuyeta org test sayfası</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261223p">
-<link rel="stylesheet" href="goruntule.css?v=20261223p">
-<link rel="stylesheet" href="tema.css?v=20261223p">
-<script src="zaman.js?v=20261223p"></script>
-<script src="site.js?v=20261223p" defer></script>
+<link rel="stylesheet" href="site.css?v=20261223q">
+<link rel="stylesheet" href="goruntule.css?v=20261223q">
+<link rel="stylesheet" href="tema.css?v=20261223q">
+<script src="zaman.js?v=20261223q"></script>
+<script src="arsiv.js?v=20261223q"></script>
+<script src="site.js?v=20261223q" defer></script>
 </head>
 <body>
 <div class="test-bandi">Test sayfasıdır · içerikler örnektir</div>
@@ -28,10 +29,10 @@
 <a href="guncel.html" style="text-decoration: none; padding: 10px 0">Güncel</a>
 <details class="alt-menu"><summary>Arşiv</summary>
 <div>
-<a href="arsiv.html" aria-current="page">Dergi arşivi</a>
-<a href="gorsel-arsiv.html">Görsel arşiv</a>
+<a href="arsiv.html#dergi" data-bolum-link="dergi">Dergi arşivi</a>
+<a href="arsiv.html#video" data-bolum-link="video">Video arşivi</a>
+<a href="arsiv.html#gorsel" data-bolum-link="gorsel">Görsel arşiv</a>
 </div></details>
-<a href="videolar.html" style="text-decoration: none; padding: 10px 0">Videolar</a>
 <a href="takvim.html" style="text-decoration: none; padding: 10px 0">Önemli günler</a>
 <a href="index.html#grup" style="text-decoration: none; padding: 10px 0">Grubumuz</a>
 <a href="index.html#iletisim" style="text-decoration: none; padding: 10px 0">İletişim</a>
@@ -39,11 +40,28 @@
 </div>
 </header>
 
-<div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 0; display: flex; flex-direction: column; gap: 28px">
-<div style="display: flex; flex-direction: column; gap: 8px">
-<h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; line-height: 1.1">Dergi arşivi</h1>
-<p style="margin: 0; color: var(--metin2); font-size: 20px">2003'ten bugüne <span id="toplam">…</span> makale. Bir kelime yazın; başlıkta ya da yazar adında geçen makaleler hemen listelenir. İlk 59 sayıda kelime metnin içinde de aranır.</p>
+<div class="arsiv-bas">
+<h1>Arşiv</h1>
+<nav class="gorsel-sekme" aria-label="Arşiv bölümleri">
+<a href="arsiv.html#dergi" data-bolum-link="dergi">Dergi arşivi</a>
+<a href="arsiv.html#video" data-bolum-link="video">Video arşivi</a>
+<a href="arsiv.html#gorsel" data-bolum-link="gorsel">Görsel arşiv</a>
+</nav>
 </div>
+
+<section data-bolum="video" class="arsiv-bolum" aria-label="Video arşivi">
+<p class="arsiv-giris">KUYETA'nın söyleşi, belgesel ve eski televizyon kayıtları. Kapağa tıklayın, video bu sayfada oynar. Tüm videolar <a href="https://www.youtube.com/@KUYETA09/videos" target="_blank" rel="noopener">YouTube kanalımızda</a>.</p>
+<div class="video-izgara" data-videolar></div>
+</section>
+
+<section data-bolum="gorsel" class="arsiv-bolum" aria-label="Görsel arşiv">
+<p class="arsiv-giris">Kuşadası'nın fotoğrafları, gravürleri, haritaları ve panoramaları. Büyütmek için görsele tıklayın.</p>
+<div id="gorsel-arsiv"></div>
+</section>
+
+<div data-bolum="dergi">
+<div style="max-width: 1200px; margin: 0 auto; padding: 20px 32px 0; display: flex; flex-direction: column; gap: 28px">
+<p class="arsiv-giris">2003'ten bugüne <span id="toplam">…</span> makale. Bir kelime yazın; başlıkta ya da yazar adında geçen makaleler hemen listelenir. İlk 59 sayıda kelime metnin içinde de aranır.</p>
 
 <form id="arama-form" role="search" style="display: flex; flex-wrap: wrap; gap: 12px">
 <label for="q" style="position: absolute; width: 1px; height: 1px; overflow: hidden">Arama</label>
@@ -172,7 +190,10 @@
 </div>
 </div>
 </div>
-<script src="goruntule.js?v=20261223p"></script>
-<script src="arama.js?v=20261223p"></script>
+</div>
+<script src="goruntule.js?v=20261223q"></script>
+<script src="arama.js?v=20261223q"></script>
+<script src="videolar.js?v=20261223q"></script>
+<script src="icerik.js?v=20261223q"></script>
 </body>
 </html>

@@ -19,6 +19,7 @@ document.addEventListener('DOMContentLoaded', function () {
     });
     nav.querySelectorAll('a').forEach(function (a) {
       a.addEventListener('click', function () {
+        if (alt) alt.open = false;
         nav.classList.remove('acik');
         btn.setAttribute('aria-expanded', 'false');
       });

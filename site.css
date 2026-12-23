@@ -11,7 +11,18 @@ img{max-width:100%}
 .menu-btn{display:none;align-items:center;gap:8px;min-height:44px;padding:0 14px;border:1px solid var(--cizgi2);border-radius:6px;background:transparent;color:var(--metin);font-weight:500;font-size:16px;cursor:pointer}
 .menu-btn span{display:block;width:20px;height:2px;background:var(--koyu-bant);box-shadow:0 6px 0 var(--metin),0 -6px 0 var(--metin)}
 
-/* Menüde Arşiv: altında Dergi arşivi ve Görsel arşiv */
+/* Arşiv sayfası: üç bölüm, aynı anda biri görünür (arsiv.js) */
+.arsiv-bas{max-width:1200px;margin:0 auto;padding:40px 32px 0;display:flex;flex-direction:column;gap:16px}
+.arsiv-bas h1{margin:0;font-size:40px;line-height:1.1;font-weight:500}
+.arsiv-bas .gorsel-sekme a[aria-current]{background:var(--dugme);border-color:var(--dugme);color:#fff}
+.arsiv-bolum{max-width:1200px;margin:0 auto;padding:20px 32px 64px;display:flex;flex-direction:column;gap:28px}
+.arsiv-giris{margin:0;color:var(--metin2);font-size:16px;max-width:none}
+html[data-bolum="dergi"] [data-bolum]:not([data-bolum="dergi"]),
+html[data-bolum="video"] [data-bolum]:not([data-bolum="video"]),
+html[data-bolum="gorsel"] [data-bolum]:not([data-bolum="gorsel"]){display:none}
+@media (max-width:640px){.arsiv-bas,.arsiv-bolum{padding-left:18px;padding-right:18px}.arsiv-bas .gorsel-sekme{flex-wrap:nowrap;gap:6px}.arsiv-bas .gorsel-sekme a{flex:1 1 auto;justify-content:center;padding:0 6px;font-size:14px;white-space:nowrap}}
+
+/* Menüde Arşiv: altında Dergi arşivi, Video arşivi, Görsel arşiv */
 .alt-menu{position:relative}
 .alt-menu summary{display:flex;align-items:center;gap:6px;padding:10px 0;color:var(--link);cursor:pointer;list-style:none}
 .alt-menu summary::-webkit-details-marker{display:none}

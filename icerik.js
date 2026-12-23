@@ -32,7 +32,7 @@
   al('gorsel-arsivi.json').then(function (d) {
     if (ana) ana.innerHTML = BOLUM.map(function (b) {
       var l = d.bolumler[b[0]] || [];
-      return '<a class="gorsel-bolum" href="gorsel-arsiv.html#' + b[0] + '">' +
+      return '<a class="gorsel-bolum" href="arsiv.html#' + b[0] + '">' +
         (l.length ? '<img src="' + esc(l[0].img) + '" alt="" loading="lazy">' : '<span class="bos-kapak">Hazırlanıyor</span>') +
         '<strong>' + b[1] + '</strong><span>' + (l.length ? l.length + ' ' + b[2] : 'Yakında') + '</span></a>';
     }).join('');

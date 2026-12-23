@@ -17,6 +17,10 @@ img{max-width:100%}
 .arsiv-bas .gorsel-sekme a[aria-current]{background:var(--dugme);border-color:var(--dugme);color:#fff}
 .arsiv-bolum{max-width:1200px;margin:0 auto;padding:20px 32px 64px;display:flex;flex-direction:column;gap:28px}
 .arsiv-giris{margin:0;color:var(--metin2);font-size:16px;max-width:none}
+/* Dergi bölümünün eski başlığı gizli: adını düğme söylüyor. HTML'deki satırlara dokunma, scripts/yayinla.py oradaki sayıyı günceller */
+.arsiv-dergi>div:first-child{padding-top:20px!important}
+.arsiv-dergi>div:first-child h1{display:none}
+.arsiv-dergi>div:first-child h1+p{font-size:16px!important}
 html[data-bolum="dergi"] [data-bolum]:not([data-bolum="dergi"]),
 html[data-bolum="video"] [data-bolum]:not([data-bolum="video"]),
 html[data-bolum="gorsel"] [data-bolum]:not([data-bolum="gorsel"]){display:none}

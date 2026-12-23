@@ -65,7 +65,7 @@
     var f = veri.fotograflar.length ? veri.fotograflar[sira % veri.fotograflar.length] : null;
     var h = '';
     if (f) {
-      h += '<figure><a href="' + esc(f.baglanti || 'gorsel-arsiv.html') + '"><img src="' + esc(f.img) + '" alt="' + esc(f.baslik || 'Kuşadası') + '"></a>' +
+      h += '<figure><a href="' + esc(f.baglanti || 'arsiv.html#gorsel') + '"><img src="' + esc(f.img) + '" alt="' + esc(f.baslik || 'Kuşadası') + '"></a>' +
         '<figcaption><strong>' + esc(f.baslik || 'Kuşadası') + (f.tarih ? ', ' + esc(f.tarih) : '') + '</strong>' +
         (f.kaynak ? esc(f.kaynak) + '. ' : '') + 'Gününüz için arşivimizden seçildi; o gün çekilmiş değildir.</figcaption></figure>';
     }

@@ -4,8 +4,8 @@ Kuyeta web sitesinin test sürümü (düz HTML). GitHub Pages ile yayınlanır.
 
 - index.html: ana sayfa
 - guncel.html: haberler (haberler/ klasörü, bkz. haberler/BENIOKU.md)
-- arsiv.html: dergi arşivi; kapaklardan seçilen sayı aynı sayfadaki görüntüleyicide açılır (goruntule.js; eski goruntule.html yönlendirir)
-- gorsel-arsiv.html: fotoğraflar, gravürler, haritalar, panoramalar (gorsel-arsivi/ klasörü, bkz. gorsel-arsivi/BENIOKU.md)
+- arsiv.html: tek arşiv sayfası, üç bölüm (arsiv.js): dergi (#dergi), video (#video), görsel (#gorsel). Dergide kapaklardan seçilen sayı aynı sayfadaki görüntüleyicide açılır (goruntule.js; eski goruntule.html yönlendirir)
+- gorsel-arsiv.html / videolar.html: arşiv sayfasındaki bölümlere yönlendirir. Görseller: gorsel-arsivi/ klasörü (bkz. gorsel-arsivi/BENIOKU.md)
 - scripts/icerik_listele.py: iki klasörden haberler.json ve gorsel-arsivi.json üretir (yayında otomatik çalışır)
 - onemli-gunler.html: önemli günler
 - site.css / site.js: ortak stil, telefon menüsü

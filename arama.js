@@ -126,7 +126,7 @@
   });
 })();
 
-// Dergi arşivi: ilk 128 sayının kapakları ve tam metninde arama (ilk-sayilar.json)
+// Dergi arşivi: ilk 129 sayının kapakları ve tam metninde arama (ilk-sayilar.json)
 (function () {
   var kapaklar = document.getElementById('ilk-kapaklar'), bulunan = document.getElementById('ilk-bulunan'), q = document.getElementById('q');
   if (!kapaklar) return;
@@ -145,7 +145,7 @@
     var r = parcalar.filter(function (x) { return x.a.indexOf(k) > -1; });
     var sinir = hepsi ? 60 : 4;
     bulunan.className = 'ilk-bulunan';
-    bulunan.innerHTML = '<h3>İlk 128 sayının tam metninde ' + (r.length ? r.length + ' yerde geçiyor' : 'bulunamadı') + '</h3>' +
+    bulunan.innerHTML = '<h3>İlk 129 sayının tam metninde ' + (r.length ? r.length + ' yerde geçiyor' : 'bulunamadı') + '</h3>' +
       r.slice(0, sinir).map(function (x) {
         var i = x.a.indexOf(k), bas = Math.max(0, i - 100), son = Math.min(x.t.length, i + k.length + 140);
         var parca = (bas ? '…' : '') + x.t.slice(bas, son) + (son < x.t.length ? '…' : '');

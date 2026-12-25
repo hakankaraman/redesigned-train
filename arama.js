@@ -61,12 +61,16 @@
     });
   }
 
+  // Arama varken kapak şeridi ve tanıtım gizlenir, sonuçlar kutunun hemen altına gelir
+  function arananGoster(ac) { document.querySelector('.arsiv-dergi').classList.toggle('araniyor', ac); }
+
   function ciz(sifirla) {
+    if (q.value.trim()) arananGoster(true); else if (!yazar.value && !yil.value && !sMin.value && !sMax.value) arananGoster(false);
     if (sifirla) gosterilen = SAYFA;
     var r = filtrele();
     var hamKel = q.value.toLocaleLowerCase('tr').split(/\s+/).filter(Boolean);
     var bos = !q.value.trim() && !yazar.value.trim() && !yil.value && !sMin.value && !sMax.value;
-    ozet.innerHTML = '<strong style="color:var(--metin)">' + r.length.toLocaleString('tr') + ' makale</strong>' +
+    $('mak-say').innerHTML = '<strong style="color:var(--metin)">' + r.length.toLocaleString('tr') + ' makale</strong>' +
       (bos ? ' · tüm arşiv, en yeni sayı önce' : (q.value.trim() ? ' · “' + esc(q.value.trim()) + '”' : ''));
     liste.innerHTML = r.slice(0, gosterilen).map(function (m) {
       var yerel = m.mag >= 3 && m.mag <= 15;
@@ -97,7 +101,7 @@
 
   [q, yazar, sMin, sMax].forEach(function (el) { el.addEventListener('input', gecikmeli); });
   yil.addEventListener('change', gecikmeli);
-  $('arama-form').addEventListener('submit', function (e) { e.preventDefault(); ciz(true); urlGuncelle(); if (!$('gor').hidden) ozet.scrollIntoView(); });
+  $('arama-form').addEventListener('submit', function (e) { e.preventDefault(); ciz(true); urlGuncelle(); if (!$('gor').hidden) ozet.scrollIntoView(); else if (innerWidth <= 820) { q.blur(); $('arama-form').scrollIntoView(); } });
   $('temizle').addEventListener('click', function () { q.value = yazar.value = yil.value = sMin.value = sMax.value = ''; ciz(true); urlGuncelle(); });
   dahaBtn.addEventListener('click', function () { gosterilen += SAYFA; ciz(false); });
   liste.addEventListener('click', function (e) {
@@ -119,10 +123,11 @@
     if (p.get('q')) q.value = p.get('q');
     if (p.get('yazar')) yazar.value = p.get('yazar');
     if (p.get('yil')) yil.value = p.get('yil');
+    if (p.get('yazar') || p.get('yil')) arananGoster(true);
     $('toplam').textContent = veriler.length.toLocaleString('tr');
     ciz(true);
   }).catch(function () {
-    ozet.textContent = 'Makale listesi yüklenemedi. Sayfayı yenileyin.';
+    $('mak-say').textContent = 'Makale listesi yüklenemedi. Sayfayı yenileyin.';
   });
 })();
 
@@ -130,49 +135,69 @@
 (function () {
   var kapaklar = document.getElementById('ilk-kapaklar'), bulunan = document.getElementById('ilk-bulunan'), q = document.getElementById('q');
   if (!kapaklar) return;
-  var HARF = { 'ç': 'c', 'ğ': 'g', 'ı': 'i', 'İ': 'i', 'ö': 'o', 'ş': 's', 'ü': 'u', 'â': 'a', 'î': 'i', 'û': 'u' };
-  function sade(s) { return String(s || '').toLocaleLowerCase('tr').replace(/[çğıöşüâîû]/g, function (c) { return HARF[c]; }); }
+  var A = window.kuyetaArama, ADIM = 20, YOL = 'İlk 142 sayının tam metninde ';
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
-  function vurgula(metin, k) {
-    var s = sade(metin), out = '', i = 0, j;
-    while (k && (j = s.indexOf(k, i)) > -1) { out += esc(metin.slice(i, j)) + '<mark>' + esc(metin.slice(j, j + k.length)) + '</mark>'; i = j + k.length; }
-    return out + esc(metin.slice(i));
+  var sayfalar = null, hata = false, sinir = 4, sonuc = [], sonHam = null;
+  function bul(c) { // yan yana geçenler önce, sonra aynı paragrafta, sonra aynı sayfada geçenler
+    var r = [];
+    sayfalar.forEach(function (x, i) {
+      var d = A.derece(x.a, c);
+      if (d > -1) r.push({ x: x, d: d, i: i, k: d ? c.tek : c.ifade });
+    });
+    if (!r.length) sayfalar.forEach(function (x, i) { // kelime başında yoksa kelime içinde
+      if (x.a.some(function (t) { return A.araliklar(t, c.parca).length; })) r.push({ x: x, d: 0, i: i, k: c.parca });
+    });
+    return r.sort(function (a, b) { return a.d - b.d || a.i - b.i; });
   }
-  var parcalar = [], hepsi = false;
+  function parca(o) { // kalıpların en çoğunun geçtiği paragraftan kısa bölüm
+    var en = -1, puan = 0;
+    o.x.a.forEach(function (t, i) {
+      var p = o.k.filter(function (k) { return A.araliklar(t, [k]).length; }).length;
+      if (p > puan) { puan = p; en = i; }
+    });
+    var t = o.x.t[en], l = A.araliklar(o.x.a[en], o.k)[0], bas = Math.max(0, l[0] - 100), son = Math.min(t.length, l[1] + 140);
+    return A.vurgula((bas ? '…' : '') + t.slice(bas, son) + (son < t.length ? '…' : ''), o.k);
+  }
   function ara() {
-    var ham = q.value.trim(), k = sade(ham);
-    if (k.length < 2 || !parcalar.length) { bulunan.innerHTML = ''; bulunan.className = ''; return; }
-    var r = parcalar.filter(function (x) { return x.a.indexOf(k) > -1; });
-    var sinir = hepsi ? 60 : 4;
+    var ham = q.value.trim(), c = A.coz(ham), say = document.getElementById('tam-say');
+    if (!c) { bulunan.innerHTML = ''; bulunan.className = ''; say.innerHTML = ''; return; }
     bulunan.className = 'ilk-bulunan';
-    bulunan.innerHTML = '<h3>İlk 142 sayının tam metninde ' + (r.length ? r.length + ' yerde geçiyor' : 'bulunamadı') + '</h3>' +
-      r.slice(0, sinir).map(function (x) {
-        var i = x.a.indexOf(k), bas = Math.max(0, i - 100), son = Math.min(x.t.length, i + k.length + 140);
-        var parca = (bas ? '…' : '') + x.t.slice(bas, son) + (son < x.t.length ? '…' : '');
+    if (!sayfalar) {
+      var d = hata ? 'Tam metinler yüklenemedi. Sayfayı yenileyin.' : 'Tam metinde aranıyor…';
+      bulunan.innerHTML = '<h3>' + d + '</h3>'; say.textContent = ' · ' + d; return;
+    }
+    if (ham !== sonHam) { sonuc = bul(c); sonHam = ham; }
+    var r = sonuc;
+    say.innerHTML = ' · <a href="#ilk-bulunan">tam metinde ' + (r.length ? r.length.toLocaleString('tr') + ' sayfa' : 'sonuç yok') + '</a>';
+    bulunan.innerHTML = '<h3>' + YOL + (r.length ? r.length.toLocaleString('tr') + ' sayfada geçiyor' : 'bulunamadı') + '</h3>' +
+      r.slice(0, sinir).map(function (o) {
+        var x = o.x;
         return '<a class="bul" href="arsiv.html?m=' + x.s.mag + '&s=' + x.p + '&gq=' + encodeURIComponent(ham) + '">' +
-          '<small>Sayı ' + esc(x.s.sayi) + ' · ' + esc(x.s.donem + ' ' + x.s.yil) + ' · s. ' + x.p + '</small><span>' + vurgula(parca, k) + '</span></a>';
+          '<small>Sayı ' + esc(x.s.sayi) + ' · ' + esc(x.s.donem + ' ' + x.s.yil) + ' · s. ' + x.p + '</small><span>' + parca(o) + '</span></a>';
       }).join('') +
-      (r.length > sinir && !hepsi ? '<button type="button" id="ilk-hepsi">Tam metindeki ' + Math.min(r.length, 60) + ' sonucu göster</button>' : '') +
-      (hepsi && r.length > 60 ? '<p class="ocr-not">İlk 60 sonuç gösteriliyor; aramayı daraltın.</p>' : '');
+      (r.length > sinir ? '<button type="button" id="ilk-hepsi">Daha fazla göster (' + (r.length - sinir).toLocaleString('tr') + ' kaldı)</button>' : '');
   }
-  bulunan.addEventListener('click', function (e) { if (e.target.id === 'ilk-hepsi') { hepsi = true; ara(); } });
+  bulunan.addEventListener('click', function (e) { if (e.target.id === 'ilk-hepsi') { sinir += ADIM; ara(); } });
   var z;
-  q.addEventListener('input', function () { hepsi = false; clearTimeout(z); z = setTimeout(ara, 150); });
+  q.addEventListener('input', function () { sinir = 4; clearTimeout(z); z = setTimeout(ara, 200); });
   document.getElementById('arama-form').addEventListener('submit', function () { setTimeout(ara, 0); });
   document.getElementById('temizle').addEventListener('click', function () { setTimeout(ara, 0); });
+  if (!q.value) { var q0 = new URLSearchParams(location.search).get('q'); if (q0) q.value = q0; }
+  ara();
   window.kuyetaSayilar.then(function (d) {
     kapaklar.innerHTML = d.sayilar.map(function (s) {
-      return '<a class="kapak" data-mag="' + s.mag + '" href="arsiv.html?m=' + s.mag + '"><img loading="lazy" src="' + esc(s.sayfalar[0].img) + '" alt="Sayı ' + esc(s.sayi) + ' kapağı">' +
+      return '<a class="kapak" data-mag="' + s.mag + '" href="arsiv.html?m=' + s.mag + '"><img loading="lazy" src="' + esc(s.sayfalar[0].img.replace(/\/(\d+)\.jpg$/, '/k/$1.jpg')) + '" alt="Sayı ' + esc(s.sayi) + ' kapağı">' +
         '<strong>Sayı ' + esc(s.sayi) + '</strong><span>' + esc(s.donem + ' ' + s.yil) + '</span></a>';
     }).join('');
     window.kuyetaSeciliKapak();
+    sayfalar = [];
     d.sayilar.forEach(function (s) {
       s.sayfalar.forEach(function (p) {
-        p.metin.forEach(function (t) { t = t.replace(/^# /, ''); parcalar.push({ s: s, p: p.n, t: t, a: sade(t) }); });
+        var t = p.metin.map(function (x) { return x.replace(/^#+ /, ''); });
+        sayfalar.push({ s: s, p: p.n, t: t, a: t.map(A.sade) });
       });
     });
-    if (!q.value) { var q0 = new URLSearchParams(location.search).get('q'); if (q0) q.value = q0; }
     ara();
     if (location.hash === '#ilk-sayilar') document.getElementById('ilk-sayilar').scrollIntoView();
-  });
+  }).catch(function () { hata = true; ara(); });
 })();

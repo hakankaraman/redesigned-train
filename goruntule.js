@@ -15,20 +15,48 @@
     return String(s || '').replace(/İ/g, 'i').replace(/I/g, 'ı').toLowerCase().replace(/[çğıöşüâîû]/g, function (c) { return HARF[c]; });
   }
   function kelimeSade(s) { return sade(s).replace(/[^0-9a-z]/g, ''); }
-  function vurgula(metin, k) {
-    var e = esc(metin);
-    if (!k) return e;
-    var s = sade(metin), out = '', i = 0, j;
-    while ((j = s.indexOf(k, i)) > -1) {
-      out += esc(metin.slice(i, j)) + '<mark>' + esc(metin.slice(j, j + k.length)) + '</mark>';
-      i = j + k.length;
-    }
+  // Arama kuralı (arşiv araması da bunu kullanır): kelimeler başından eşleşir, sıraları önemli değildir.
+  // Sayfada yan yana geçiyorlarsa yalnız o yerler, yoksa kelimelerin her biri işaretlenir.
+  var ARA = '[^\\p{L}\\p{N}]';
+  function sorguCoz(ham) {
+    var kel = sade(ham).replace(new RegExp(ARA + '+', 'gu'), ' ').trim().split(' ').filter(function (w, i, l) { return w && l.indexOf(w) === i; });
+    if (kel.join('').length < 2) return null;
+    function kalip(govde, bas) { return new RegExp((bas ? '(^|' + ARA + ')' : '()') + '(' + govde + ')', 'gu'); }
+    var tum = sade(ham).replace(new RegExp(ARA + '+', 'gu'), ' ').trim().split(' ').join(ARA + '+');
+    return { kelimeler: kel, ifade: [kalip(tum, true)], tek: kel.map(function (w) { return kalip(w, true); }), parca: [kalip(tum, false)] };
+  }
+  function araliklar(s, kaliplar) { // sadeleştirilmiş metinde [başlangıç, bitiş] listesi
+    var l = [];
+    kaliplar.forEach(function (r) {
+      var m; r.lastIndex = 0;
+      while ((m = r.exec(s))) l.push([m.index + m[1].length, m.index + m[0].length]);
+    });
+    return l.sort(function (a, b) { return a[0] - b[0]; });
+  }
+  function varMi(s, r) { r.lastIndex = 0; return r.test(s); }
+  // paragraflar: sadeleştirilmiş. 0: yan yana, 1: aynı paragrafta, 2: aynı sayfada, -1: yok
+  function sayfaDerece(paragraflar, c) {
+    if (!c.kelimeler.every(function (w) { return paragraflar.some(function (t) { return t.indexOf(w) > -1; }); })) return -1;
+    if (paragraflar.some(function (t) { return varMi(t, c.ifade[0]); })) return 0;
+    if (c.tek.length < 2) return -1;
+    if (paragraflar.some(function (t) { return c.tek.every(function (r) { return varMi(t, r); }); })) return 1;
+    return c.tek.every(function (r) { return paragraflar.some(function (t) { return varMi(t, r); }); }) ? 2 : -1;
+  }
+  function vurgula(metin, kaliplar) {
+    if (!kaliplar) return esc(metin);
+    var out = '', i = 0;
+    araliklar(sade(metin), kaliplar).forEach(function (a) {
+      if (a[0] < i) return;
+      out += esc(metin.slice(i, a[0])) + '<mark>' + esc(metin.slice(a[0], a[1])) + '</mark>';
+      i = a[1];
+    });
     return out + esc(metin.slice(i));
   }
+  window.kuyetaArama = { sade: sade, coz: sorguCoz, araliklar: araliklar, derece: sayfaDerece, vurgula: vurgula };
 
   var gor = $('gor'), bakis = $('gor-bakis'), sahne = $('gor-sahne'), img = $('gor-img');
   var url = new URLSearchParams(location.search), baslik0 = document.title;
-  var hepsi = [], S, sira = 0, q = '', k = '', konum = null, konumSoz = null, eslesmeler = [], secili = -1;
+  var hepsi = [], S, sira = 0, q = '', c = null, parcali = false, konum = null, konumSoz = null, eslesmeler = [], secili = -1;
   var gorunum = url.get('g') || (innerWidth > 1100 ? 'yanyana' : 'goruntu');
   var z = 1, tx = 0, ty = 0, W = 971, H = 1334, kip = 'sigdir'; // kip: sigdir | en | serbest
 
@@ -70,7 +98,7 @@
     ['m', 's', 'g', 'gq'].forEach(function (x) { u.delete(x); });
     kapat();
     history.pushState(null, '', location.pathname + (u.toString() ? '?' + u : ''));
-    $('ilk-sayilar').scrollIntoView();
+    $('arama-form').scrollIntoView();
   });
   document.addEventListener('click', function (e) {
     var a = e.target.closest('a[href^="arsiv.html?m="]');
@@ -171,7 +199,7 @@
     var p = sayfa();
     var ic = p.metin.length ? p.metin.map(function (t) {
       var h = t.indexOf('# ') === 0;
-      var x = vurgula(h ? t.slice(2) : t, k).replace(/\[okunamadı\]/g, '<span class="okunamadi">[okunamadı]</span>');
+      var x = vurgula(h ? t.slice(2) : t, sayfaKalibi(sayfa())).replace(/\[okunamadı\]/g, '<span class="okunamadi">[okunamadı]</span>');
       return h ? '<h3>' + x + '</h3>' : '<p>' + x + '</p>';
     }).join('') : '<p class="gor-bos">Bu sayfada okunabilir metin yok (fotoğraf ya da görsel ağırlıklı sayfa).</p>';
     $('gor-metin').innerHTML = '<div class="metin-ust"><span>Sayfa ' + p.n + (p.dergi ? ' · dergi sayfa ' + p.dergi : '') + ' · ' +
@@ -286,31 +314,39 @@
   var rz; addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(boyutla, 80); });
 
   // ---------- arama ----------
+  function sadeSayfa(p) { return p.metin.map(function (t) { return sade(t.replace(/^#+ /, '')); }); }
+  function sayfaKalibi(p) { // bu sayfada işaretlenecek kalıplar; eşleşme yoksa null
+    if (!c) return null;
+    if (parcali) return c.parca;
+    var d = sayfaDerece(sadeSayfa(p), c);
+    return d < 0 ? null : d === 0 ? c.ifade : c.tek;
+  }
   function ara(deger, ilk) {
-    q = (deger || '').trim(); k = sade(q);
+    q = (deger || '').trim(); c = sorguCoz(q); parcali = false;
     var kutu = $('sk-bulunan');
     $('sk-sayfalar').querySelectorAll('.gor-kucuk b').forEach(function (b) { b.remove(); });
     eslesmeler = []; secili = -1;
-    if (k.length < 2) {
-      q = k = ''; $('gor-bul-say').textContent = '';
+    if (!c) {
+      q = ''; $('gor-bul-say').textContent = '';
       kutu.innerHTML = '<p class="gor-bos">Üstteki kutuya bir kelime yazın. Bulunan yerler sayfa görüntüsünde de işaretlenir.</p>';
       if (S) { metniYaz(); isaretle(); durum(); }
       return;
     }
+    // hiçbir sayfada kelime başında yoksa kelime içinde ara
+    parcali = !S.sayfalar.some(sayfaKalibi);
     var toplam = 0, satirlar = [];
     S.sayfalar.forEach(function (p, i) {
-      var adet = 0, parca = '';
+      var adet = 0, parca = '', kal = sayfaKalibi(p);
+      if (!kal) return;
       p.metin.forEach(function (t) {
-        t = t.replace(/^# /, '');
-        var a = sade(t), j = a.indexOf(k);
-        while (j > -1) {
-          if (!parca) { var bas = Math.max(0, j - 60), son = Math.min(t.length, j + k.length + 80); parca = (bas ? '…' : '') + t.slice(bas, son) + (son < t.length ? '…' : ''); }
-          adet++; j = a.indexOf(k, j + k.length);
-        }
+        t = t.replace(/^#+ /, '');
+        var l = araliklar(sade(t), kal);
+        if (l.length && !parca) { var bas = Math.max(0, l[0][0] - 60), son = Math.min(t.length, l[0][1] + 80); parca = (bas ? '…' : '') + t.slice(bas, son) + (son < t.length ? '…' : ''); }
+        adet += l.length;
       });
       if (adet) {
         toplam += adet;
-        satirlar.push('<a class="gor-bul" data-i="' + i + '"><strong>Sayfa ' + p.n + ' · ' + adet + ' kez</strong>' + vurgula(parca, k) + '</a>');
+        satirlar.push('<a class="gor-bul" data-i="' + i + '"><strong>Sayfa ' + p.n + ' · ' + adet + ' kez</strong>' + vurgula(parca, kal) + '</a>');
         var b = $('sk-sayfalar').querySelector('[data-i="' + i + '"]');
         if (b) b.insertAdjacentHTML('beforeend', '<b>' + adet + '</b>');
       }
@@ -345,14 +381,18 @@
   // sayfadaki kutular: sorgunun kelimeleri ardışık kelimelerde geçiyorsa (ilk ve son kelime parça olabilir)
   function sayfaEslesmesi(i) {
     var p = S.sayfalar[i], kutular = konum && konum[String(p.n)];
-    if (!kutular || !k) return [];
-    var parcalar = k.split(/\s+/).map(kelimeSade).filter(Boolean), out = [];
+    var kal = kutular && sayfaKalibi(p);
+    if (!kal) return [];
+    if (kal === c.tek) return kutular.filter(function (b) { // kelimeler ayrı yerlerde
+      return c.kelimeler.some(function (w) { return kelimeSade(b[0]).indexOf(kelimeSade(w)) === 0; });
+    }).map(function (b) { return [b]; });
+    var parcalar = sade(q).split(/\s+/).map(kelimeSade).filter(Boolean), out = [];
     if (!parcalar.length) return out;
     var ks = kutular.map(function (b) { return kelimeSade(b[0]); });
     for (var j = 0; j + parcalar.length <= ks.length; j++) {
       var tamam = parcalar.every(function (t, x) {
         var w = ks[j + x];
-        if (parcalar.length === 1) return w.indexOf(t) > -1;
+        if (parcalar.length === 1) return parcali ? w.indexOf(t) > -1 : w.indexOf(t) === 0;
         if (x === 0) return w.slice(-t.length) === t || w === t;
         if (x === parcalar.length - 1) return w.indexOf(t) === 0;
         return w === t;

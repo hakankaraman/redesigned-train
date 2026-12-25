@@ -72,7 +72,7 @@
     var p = new URLSearchParams(location.search);
     var s = sayilar.filter(function (x) { return String(x.mag) === p.get('m'); })[0] || sayilar[0];
     var k = sade((p.get('q') || '').trim());
-    document.title = etiket(s) + ' · Kuyeta org test sayfası';
+    document.title = etiket(s) + ' · KUYETA';
     window.kuyetaKaynak = 'Kuşadası Yerel Tarih (KUYETA), Sayı ' + s.sayi + ', ' + s.donem + ' ' + s.yil;
     var i = sayilar.indexOf(s), onceki = sayilar[i - 1], sonraki = sayilar[i + 1];
     $('baslik').innerHTML = '<h1 style="margin:0;font-family:\'Source Serif 4\',Georgia,serif;font-size:40px;line-height:1.1">Sayı ' + esc(s.sayi) + '</h1>' +

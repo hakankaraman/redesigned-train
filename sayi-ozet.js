@@ -24,7 +24,7 @@ window.kapakYazi = kapakYazi;
       var hepsi = v[0].sayilar.slice().sort(sira);
       var s = hepsi.filter(function (x) { return x.mag === m; })[0];
       if (!s) { $('baslik').innerHTML = '<h1 style="margin:0;font-size:40px;line-height:1.1">Sayı bulunamadı</h1><p><a href="arsiv.html">Dergi arşivine dön</a></p>'; return; }
-      document.title = ad(s) + ' · ' + tarih(s) + ' · Kuyeta org test sayfası';
+      document.title = ad(s) + ' · ' + tarih(s) + ' · KUYETA';
       var i = hepsi.indexOf(s), onceki = hepsi[i - 1], sonraki = hepsi[i + 1];
       $('geri').innerHTML = '← Dergi arşivi'; $('geri').href = 'arsiv.html';
       $('baslik').innerHTML = '<h1 style="margin:0;font-size:40px;line-height:1.1">' + esc(ad(s)) + '</h1>' +

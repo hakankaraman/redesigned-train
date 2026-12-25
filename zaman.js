@@ -732,6 +732,7 @@
     el.querySelector('.m-pencere').title = 'Halk takvimi tarihleri yaygın halk takviminden ve Wikiderya fırtına takviminden alınmıştır; kaynağa göre bir iki gün oynayabilir.';
     var sayfa = el.querySelector('.m-sayfa'), pencere = el.querySelector('.m-pencere'), noktalar = el.querySelectorAll('.m-noktalar button');
     var su = 0, zaman = null, dur = false, bitis = 0, az = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (document.body.classList.contains('ana-sayfa')) az = true; // ana sayfa durağan: satır kendiliğinden değişmez, noktalara tıklayınca değişir
     function goster(i) {
       su = (i + sayfalar.length) % sayfalar.length;
       sayfa.style.animation = 'none'; sayfa.style.transform = '';

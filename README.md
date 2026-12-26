@@ -8,6 +8,7 @@ Kuyeta web sitesinin test sürümü (düz HTML). GitHub Pages ile yayınlanır.
 - gorsel-arsiv.html / videolar.html: arşiv sayfasındaki bölümlere yönlendirir. Görseller: gorsel-arsivi/ klasörü (bkz. gorsel-arsivi/BENIOKU.md)
 - scripts/icerik_listele.py: iki klasörden haberler.json ve gorsel-arsivi.json üretir (yayında otomatik çalışır)
 - onemli-gunler.html: önemli günler
+- dinle.js: sesli okuma (tarayıcının Türkçe sesi); sayi.html ve arşiv görüntüleyicisindeki "Dinle" düğmeleri
 - site.css / site.js: ortak stil, telefon menüsü
 - ilk-sayilar.html / sayi.html / ilk-sayilar.js: ilk 13 sayının (2003 Sayı 1-2, 2008 Sayı 3-13) sayfa fotoğrafları ve OCR ile çıkarılmış tam metni
 - ilk-sayilar.json + ilk-sayilar/: bu sayıların verisi ve sayfa görselleri (kaynak: kuyeta.org'daki Google Drive PDF'leri)

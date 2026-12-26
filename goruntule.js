@@ -84,7 +84,7 @@
     setTimeout(function () { scrollTo(0, gor.getBoundingClientRect().top + scrollY - 4); gor.focus({ preventScroll: true }); }, 0);
   }
   function kapat() {
-    gor.hidden = true; S = null; seciliKapak();
+    gor.hidden = true; S = null; kuyetaDinle.kapat(); seciliKapak();
     document.title = baslik0;
   }
   function seciliKapak() {
@@ -138,9 +138,9 @@
       S.sayfalar.forEach(function (x) { if (x.dergi && x.dergi <= no && no - x.dergi <= fark) { en = x.n; fark = no - x.dergi; } });
       return Math.min(S.sayfalar.length, en + fark);
     }
-    $('sk-icindekiler').innerHTML = S.makaleler.length ? '<ol>' + S.makaleler.map(function (m) {
+    $('sk-icindekiler').innerHTML = S.makaleler.length ? '<ol>' + S.makaleler.map(function (m, i) {
       var ilk = parseInt(String(m.sayfa).split(/[,\-.]/)[0], 10);
-      return '<li><a' + (ilk ? ' data-n="' + foto(ilk) + '"' : '') + '>' + esc(m.baslik) + '</a><small>' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</small></li>';
+      return '<li><a' + (ilk ? ' data-n="' + foto(ilk) + '"' : '') + '>' + esc(m.baslik) + '</a><small>' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</small>' + (ilk ? '<button type="button" class="dinle-yazi" data-dinle="' + i + '" aria-label="Dinle: ' + esc(m.baslik) + '">Dinle</button>' : '') + '</li>';
     }).join('') + '</ol>' : '<p class="gor-bos">Bu sayının içindekiler listesi yok.</p>';
 
     gorunumSec(gorunum);
@@ -208,7 +208,19 @@
     $('gor-metin').scrollTop = 0;
     var m = $('gor-metin').querySelector('mark');
     if (m && gorunum !== 'goruntu') icineKaydir($('gor-metin'), m, true);
+    kuyetaDinle.yenilendi(S, sira);
   }
+  // ---------- sesli okuma (dinle.js) ----------
+  function dinleKaynagi() {
+    var kutu = $('gor-metin');
+    if (!kutu.offsetParent) gorunumSec(dar.matches ? 'metin' : 'yanyana'); // okunan cümle görünsün
+    return {
+      sayi: S,
+      goster: function (i) { if (i !== sira) git(i); return kutu.querySelectorAll('.metin-ust ~ h3, .metin-ust ~ p'); },
+      kap: function () { return kutu; }
+    };
+  }
+  $('b-dinle').addEventListener('click', function () { kuyetaDinle.sayfadan(dinleKaynagi(), sira); });
   function sayfaMetni(p) { return p.metin.map(function (t) { return t.replace(/^# /, ''); }).join('\n\n'); }
   function kaynak(p) {
     return 'Kaynak: Kuşadası Yerel Tarih (KUYETA), ' + etiket() + (p ? ', sayfa ' + p.n : '') + '. ' + location.origin + location.pathname.replace(/[^/]*$/, '') +
@@ -454,6 +466,8 @@
   if (dar.matches) yanAc(false);
   $('b-yan').addEventListener('click', function () { yanAc($('gor-yan').hidden); });
   $('gor-yan').addEventListener('click', function (e) {
+    var d = e.target.closest('[data-dinle]');
+    if (d) { if (dar.matches) yanAc(false); kuyetaDinle.yazidan(dinleKaynagi(), +d.dataset.dinle); return; }
     var t = e.target.closest('[data-i],[data-n]');
     if (!t) return;
     if (t.dataset.n) git(+t.dataset.n - 1); else git(+t.dataset.i, t.classList.contains('gor-bul'));

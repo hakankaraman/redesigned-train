@@ -90,10 +90,10 @@
       s.sayfalar.forEach(function (x) { if (x.dergi && x.dergi <= no && no - x.dergi <= fark) { en = x.n; fark = no - x.dergi; } });
       return Math.min(s.sayfalar.length, en + fark);
     }
-    $('icindekiler').innerHTML = s.makaleler.length ? '<section class="icindekiler"><h2>İçindekiler</h2><ol>' + s.makaleler.map(function (m) {
+    $('icindekiler').innerHTML = s.makaleler.length ? '<section class="icindekiler"><h2>İçindekiler</h2><ol>' + s.makaleler.map(function (m, mi) {
       var ilk = parseInt(String(m.sayfa).split(/[,\-.]/)[0], 10);
       var hedef = ilk ? ' href="#s' + foto(ilk) + '"' : '';
-      return '<li><a' + hedef + '>' + esc(m.baslik) + '</a> <span style="color:var(--soluk)">· ' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</span></li>';
+      return '<li><a' + hedef + '>' + esc(m.baslik) + '</a> <span style="color:var(--soluk)">· ' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</span>' + (ilk ? ' <button type="button" class="dinle-yazi" data-dinle="' + mi + '" aria-label="Dinle: ' + esc(m.baslik) + '">Dinle</button>' : '') + '</li>';
     }).join('') + '</ol></section>' : '';
     $('icindekiler').insertAdjacentHTML('beforeend', '<p class="atif"><strong>Nasıl kaynak gösterilir:</strong> Yazar, "Yazı başlığı", ' + esc(window.kuyetaKaynak) + ', s. … , ' + esc(location.href.split(/[?#]/)[0]) + '?m=' + esc(s.mag) + '. Kısa alıntılar kaynak gösterilerek serbesttir; tamamını çoğaltmak için <a href="telif.html">izin gerekir</a>.</p>');
     $('sayfa-nav').innerHTML = s.sayfalar.map(function (x) { return '<a href="#s' + x.n + '" aria-label="Fotoğraf ' + x.n + '">' + x.n + '</a>'; }).join('');
@@ -106,14 +106,26 @@
         : '<p style="color:var(--soluk)">Bu sayfada okunabilir metin bulunamadı (fotoğraf ya da görsel ağırlıklı sayfa).</p>';
       return '<section class="sayfa" id="s' + x.n + '" data-kaynak-ek="' + (x.dergi ? 'dergi sayfa ' + x.dergi : 'fotoğraf ' + x.n) + '">' +
         '<figure><img loading="lazy" src="' + esc(x.img) + '" alt="Sayı ' + esc(s.sayi) + ', fotoğraf ' + x.n + '"></figure>' +
-        '<div><h2><span>Fotoğraf ' + x.n + (x.dergi ? ' <small style="font:400 14px \'Source Sans 3\',sans-serif;color:var(--soluk)">· dergi sayfa ' + x.dergi + '</small>' : '') + '</span>' + '<span style="display:flex;gap:8px;flex-wrap:wrap"><a class="gor-ac" href="goruntule.html?m=' + s.mag + '&s=' + x.n + (k ? '&q=' + encodeURIComponent(p.get('q').trim()) : '') + '">Görüntüleyicide aç</a>' + (x.metin.length ? '<button type="button" data-kopya="' + x.n + '">Metni kopyala</button>' : '') + '</span>' + '</h2>' +
+        '<div><h2><span>Fotoğraf ' + x.n + (x.dergi ? ' <small style="font:400 14px \'Source Sans 3\',sans-serif;color:var(--soluk)">· dergi sayfa ' + x.dergi + '</small>' : '') + '</span>' + '<span style="display:flex;gap:8px;flex-wrap:wrap"><a class="gor-ac" href="goruntule.html?m=' + s.mag + '&s=' + x.n + (k ? '&q=' + encodeURIComponent(p.get('q').trim()) : '') + '">Görüntüleyicide aç</a>' + (x.metin.length ? '<button type="button" data-dinle-sayfa="' + (x.n - 1) + '">Dinle</button><button type="button" data-kopya="' + x.n + '">Metni kopyala</button>' : '') + '</span>' + '</h2>' +
         '<p class="kaynak-not">' + (x.duzeltildi ? 'Metin sayfa fotoğrafından okunarak düzeltildi.' : 'Otomatik OCR metni; harf hataları olabilir.') + '</p>' +
         '<div class="metin">' + metin + '</div></div></section>';
     }).join('');
     var hedefId = location.hash || (parseInt(p.get('s'), 10) ? '#s' + foto(parseInt(p.get('s'), 10)) : '');
     if (hedefId) { var h = document.querySelector(hedefId); if (h) h.scrollIntoView(); }
 
+    var kaynak = {
+      sayi: s,
+      goster: function (i) { return $('s' + s.sayfalar[i].n).querySelectorAll('.metin > h3, .metin > p'); },
+      kap: function (el) { var k = el.closest('.metin'); return k && k.scrollHeight > k.clientHeight + 1 ? k : null; }
+    };
+    $('icindekiler').addEventListener('click', function (e) {
+      var d = e.target.closest('[data-dinle]');
+      if (d) kuyetaDinle.yazidan(kaynak, +d.dataset.dinle);
+    });
+
     $('sayfalar').addEventListener('click', function (e) {
+      var ds = e.target.closest('[data-dinle-sayfa]');
+      if (ds) return kuyetaDinle.sayfadan(kaynak, +ds.dataset.dinleSayfa);
       var b = e.target.closest('[data-kopya]');
       if (b) {
         var t = s.sayfalar[+b.dataset.kopya - 1].metin.map(function (x) { return x.replace(/^# /, ''); }).join('\n\n') + window.kuyetaKaynakSatiri(b.closest('.sayfa').dataset.kaynakEk);

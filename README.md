@@ -12,3 +12,4 @@ Kuyeta web sitesinin test sürümü (düz HTML). GitHub Pages ile yayınlanır.
 - site.css / site.js: ortak stil, telefon menüsü
 - ilk-sayilar.html / sayi.html / ilk-sayilar.js: ilk 13 sayının (2003 Sayı 1-2, 2008 Sayı 3-13) sayfa fotoğrafları ve OCR ile çıkarılmış tam metni
 - ilk-sayilar.json + ilk-sayilar/: bu sayıların verisi ve sayfa görselleri (kaynak: kuyeta.org'daki Google Drive PDF'leri)
+- ceviri-en/: sayıların İngilizce çevirisi (scripts/ceviri_kur.py üretir ve Türkçesiyle karşılaştırır); sayi.html?m=<mag>&dil=en ile okunur

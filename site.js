@@ -93,6 +93,12 @@ document.addEventListener('DOMContentLoaded', function () {
     k.innerHTML = '<strong>Telif uyarısı:</strong> Bu dergideki yazılar, fotoğraflar ve görseller yazarlarımızın ve KUYETA\'nın telif hakkı altındadır. ' +
       '<strong>İzinsiz kopyalanamaz, çoğaltılamaz, başka bir yerde yayımlanamaz.</strong> ' +
       'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a> · <a href="telif.html">Koşullar</a>';
+    if (new URLSearchParams(location.search).get('dil') === 'en') {
+      k.lang = 'en';
+      k.innerHTML = '<strong>Copyright notice:</strong> The articles, photographs and images in this magazine are the copyright of our authors and KUYETA. ' +
+        '<strong>They may not be copied, reproduced or published elsewhere without permission.</strong> ' +
+        'Short extracts may be copied if the source is given. For permission: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a>';
+    }
     main.insertBefore(k, main.firstChild);
   }
 

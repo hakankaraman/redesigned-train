@@ -56,6 +56,7 @@
 
   var gor = $('gor'), bakis = $('gor-bakis'), sahne = $('gor-sahne'), img = $('gor-img');
   var url = new URLSearchParams(location.search), baslik0 = document.title;
+  var ingilizce = null;
   var hepsi = [], S, sira = 0, q = '', c = null, parcali = false, konum = null, konumSoz = null, eslesmeler = [], secili = -1;
   var gorunum = url.get('g') || (innerWidth > 1100 ? 'yanyana' : 'goruntu');
   var z = 1, tx = 0, ty = 0, W = 971, H = 1334, kip = 'sigdir'; // kip: sigdir | en | serbest
@@ -116,9 +117,14 @@
   function kur(onceki, sonraki, sorgu) {
     document.title = etiket() + ' · ' + baslik0;
     $('gor-ad').textContent = 'Sayı ' + S.sayi;
-    $('gor-tarih').innerHTML = esc(S.donem + ' ' + S.yil) + ' · ' + S.sayfalar.length + ' sayfa · <a href="sayi.html?m=' + S.mag + '">Okuma sayfası</a>' +
+    $('gor-tarih').innerHTML = esc(S.donem + ' ' + S.yil) + ' · ' + S.sayfalar.length + ' sayfa · <a href="sayi.html?m=' + S.mag + '">Okuma sayfası</a><span id="gor-en"></span>' +
       (onceki ? ' · <a href="arsiv.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
       (sonraki ? ' · <a href="arsiv.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '');
+    var mag = S.mag; // İngilizce çevirisi varsa okuma sayfasına bağlantı
+    ingilizce = ingilizce || fetch('ceviri-en/liste.json').then(function (r) { return r.json(); }).catch(function () { return []; });
+    ingilizce.then(function (l) {
+      if (S && S.mag === mag && l.indexOf(mag) > -1) $('gor-en').innerHTML = ' · <a href="sayi.html?m=' + mag + '&dil=en" lang="en" hreflang="en">English</a>';
+    });
     $('gor-top').textContent = '/ ' + S.sayfalar.length;
     $('gor-no').max = S.sayfalar.length;
     $('b-pdf').href = S.drive || '#';

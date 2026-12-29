@@ -27,7 +27,7 @@
     var id = b.parentNode.getAttribute('data-id');
     var f = document.createElement('iframe');
     f.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(id) + '?autoplay=1&rel=0';
-    f.title = b.getAttribute('aria-label').replace('Oynat: ', '');
+    f.title = b.getAttribute('aria-label').replace(/^(Oynat|Play): /, '');
     f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen';
     f.allowFullscreen = true;
     b.replaceWith(f);

@@ -29,7 +29,7 @@
     // İngilizce çeviri (scripts/ceviri_kur.py üretir): ceviri-en/liste.json çevrilmiş sayılar, ceviri-en/<mag>.json metin
     var u = new URLSearchParams(location.search), m = u.get('m') || d.sayilar[0].mag;
     return fetch('ceviri-en/liste.json').then(function (r) { return r.json(); }).catch(function () { return []; }).then(function (ingilizce) {
-      if (u.get('dil') !== 'en' || ingilizce.indexOf(+m) < 0) return okuyucu(d.sayilar, ingilizce);
+      if (window.kuyetaDil !== 'en' || ingilizce.indexOf(+m) < 0) return okuyucu(d.sayilar, ingilizce);
       return fetch('ceviri-en/' + (+m) + '.json').then(function (r) { return r.json(); }).then(function (c) { okuyucu(d.sayilar, ingilizce, c); });
     });
   }).catch(function () {
@@ -83,11 +83,11 @@
   function okuyucuEn(sayilar, ingilizce, c, s, p) {
     var adEn = function (x) { return x.sayi ? 'Issue ' + x.sayi : donemEn(x.donem); };
     var tarih = (s.sayi ? donemEn(s.donem) + ' ' : '') + s.yil;
-    var k = sade((p.get('q') || '').trim()), tr = 'sayi.html?m=' + s.mag;
+    var k = sade((p.get('q') || '').trim()), tr = 'sayi.html?m=' + s.mag + '&dil=tr';
     document.title = adEn(s) + ' · ' + tarih + ' · KUYETA';
     document.querySelector('main').lang = 'en';
     window.kuyetaKaynak = 'Kuşadası Yerel Tarih (KUYETA), ' + adEn(s) + ', ' + tarih + ' (English translation)';
-    if ($('geri')) $('geri').textContent = '← Magazine archive (in Turkish)';
+    if ($('geri')) $('geri').textContent = '← Magazine archive';
     document.querySelector('main > .ocr-not').textContent = 'The Turkish text was transcribed from photographs of the printed magazine. Passages that could not be read are shown as [illegible].';
     var sirali = sayilar.filter(function (x) { return ingilizce.indexOf(x.mag) > -1; }), i = sirali.indexOf(s), onceki = sirali[i - 1], sonraki = sirali[i + 1];
     $('baslik').innerHTML = '<h1 style="margin:0;font-family:\'Source Serif 4\',Georgia,serif;font-size:40px;line-height:1.1">' + esc(adEn(s)) + '</h1>' +
@@ -135,6 +135,7 @@
     $('baslik').innerHTML = '<h1 style="margin:0;font-family:\'Source Serif 4\',Georgia,serif;font-size:40px;line-height:1.1">Sayı ' + esc(s.sayi) + '</h1>' +
       '<p style="margin:0;color:var(--metin2);font-size:20px">' + esc(s.donem + ' ' + s.yil) + ' · ' + s.sayfalar.length + ' sayfa · <a href="goruntule.html?m=' + s.mag + (k ? '&q=' + encodeURIComponent(p.get('q').trim()) : '') + '">Görüntüleyicide aç</a> · <a href="' + esc(s.drive) + '" target="_blank" rel="noopener">PDF\'i aç</a></p>' +
       '<p style="margin:0;display:flex;gap:16px;flex-wrap:wrap;font-weight:500">' +
+      (window.kuyetaDil === 'en' && ingilizce.indexOf(s.mag) < 0 ? '<span>Bu sayının İngilizce çevirisi henüz hazır değil; Türkçe metin gösteriliyor.</span>' : '') +
       (ingilizce.indexOf(s.mag) > -1 ? '<a href="sayi.html?m=' + s.mag + '&dil=en" hreflang="en" lang="en">Read in English</a>' : '') +
       (onceki ? '<a href="sayi.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
       (sonraki ? '<a href="sayi.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '<a href="sayi.html?m=127">2009 sayıları →</a>') + '</p>';

@@ -1,4 +1,5 @@
 // Dergi görüntüleyici, arşiv sayfasının içinde: arsiv.html?m=<mag>&s=<sayfa>&gq=<sayı içi arama>&g=<goruntu|yanyana|metin>
+// &md=<tr|en>: metnin dili (yoksa sitenin dili). İngilizce metin ceviri-en/<mag>.json dosyasından gelir.
 // (?q= arşivin kendi aramasıdır.) Sayfadaki her arsiv.html?m=… bağlantısı sayıyı sayfa yenilenmeden burada açar.
 // Veriler: ilk-sayilar.json (sayfa görüntüsü + düzeltilmiş metin), konumlar/<mag>.json (kelime kutuları,
 // scripts/kelime_konumlari.py üretir), küçük resimler ilk-sayilar/<mag>/k/<n>.jpg (scripts/yayinla.py üretir).
@@ -56,7 +57,12 @@
 
   var gor = $('gor'), bakis = $('gor-bakis'), sahne = $('gor-sahne'), img = $('gor-img');
   var url = new URLSearchParams(location.search), baslik0 = document.title;
-  var ingilizce = null;
+  var ingilizce = null, SITE = window.kuyetaDil || 'tr', metinDil = url.get('md') === 'en' || url.get('md') === 'tr' ? url.get('md') : SITE;
+  var cev = null, cevSoz = {}; // cev: açık sayının İngilizcesi, yalnız gösterilirken dolu
+  window.kuyetaIngilizce = function () { // çevirisi olan sayıların numaraları
+    return ingilizce = ingilizce || fetch('ceviri-en/liste.json').then(function (r) { return r.json(); }).catch(function () { return []; });
+  };
+  function metni(p) { return cev ? cev.sayfalar[S.sayfalar.indexOf(p)] : p.metin; } // sayfanın gösterilen dildeki metni
   var hepsi = [], S, sira = 0, q = '', c = null, parcali = false, konum = null, konumSoz = null, eslesmeler = [], secili = -1;
   var gorunum = url.get('g') || (innerWidth > 1100 ? 'yanyana' : 'goruntu');
   var z = 1, tx = 0, ty = 0, W = 971, H = 1334, kip = 'sigdir'; // kip: sigdir | en | serbest
@@ -77,7 +83,7 @@
     // tam metni henüz olmayan sayı: kendi sayfasına git
     if (!yeni) { location.replace('sayi.html?m=' + encodeURIComponent(m) + (s ? '&s=' + s : '')); return; }
     gor.hidden = false;
-    S = yeni; konum = konumSoz = null; kip = 'sigdir';
+    S = yeni; konum = konumSoz = cev = null; kip = 'sigdir';
     sira = Math.max(0, Math.min(S.sayfalar.length - 1, (s || 1) - 1));
     var i = hepsi.indexOf(S);
     kur(hepsi[i - 1], hepsi[i + 1], sorgu);
@@ -117,14 +123,9 @@
   function kur(onceki, sonraki, sorgu) {
     document.title = etiket() + ' · ' + baslik0;
     $('gor-ad').textContent = 'Sayı ' + S.sayi;
-    $('gor-tarih').innerHTML = esc(S.donem + ' ' + S.yil) + ' · ' + S.sayfalar.length + ' sayfa · <a href="sayi.html?m=' + S.mag + '">Okuma sayfası</a><span id="gor-en"></span>' +
+    $('gor-tarih').innerHTML = esc(S.donem + ' ' + S.yil) + ' · ' + S.sayfalar.length + ' sayfa · <a href="sayi.html?m=' + S.mag + '">Okuma sayfası</a>' +
       (onceki ? ' · <a href="arsiv.html?m=' + onceki.mag + '">← Sayı ' + esc(onceki.sayi) + '</a>' : '') +
       (sonraki ? ' · <a href="arsiv.html?m=' + sonraki.mag + '">Sayı ' + esc(sonraki.sayi) + ' →</a>' : '');
-    var mag = S.mag; // İngilizce çevirisi varsa okuma sayfasına bağlantı
-    ingilizce = ingilizce || fetch('ceviri-en/liste.json').then(function (r) { return r.json(); }).catch(function () { return []; });
-    ingilizce.then(function (l) {
-      if (S && S.mag === mag && l.indexOf(mag) > -1) $('gor-en').innerHTML = ' · <a href="sayi.html?m=' + mag + '&dil=en" lang="en" hreflang="en">English</a>';
-    });
     $('gor-top').textContent = '/ ' + S.sayfalar.length;
     $('gor-no').max = S.sayfalar.length;
     $('b-pdf').href = S.drive || '#';
@@ -139,6 +140,16 @@
       im.addEventListener('error', function () { if (im.src.indexOf('/k/') > -1) im.src = im.dataset.buyuk; });
     });
 
+    icindekiler();
+
+    gorunumSec(gorunum);
+    $('gor-q').value = sorgu || '';
+    ara(sorgu, true);
+    if (!sorgu) sekme('sayfalar');
+    git(sira);
+    dilUygula();
+  }
+  function icindekiler() {
     function foto(no) { // dergi sayfa numarasından fotoğraf sırasına
       var en = 1, fark = no - 1;
       S.sayfalar.forEach(function (x) { if (x.dergi && x.dergi <= no && no - x.dergi <= fark) { en = x.n; fark = no - x.dergi; } });
@@ -146,15 +157,35 @@
     }
     $('sk-icindekiler').innerHTML = S.makaleler.length ? '<ol>' + S.makaleler.map(function (m, i) {
       var ilk = parseInt(String(m.sayfa).split(/[,\-.]/)[0], 10);
-      return '<li><a' + (ilk ? ' data-n="' + foto(ilk) + '"' : '') + '>' + esc(m.baslik) + '</a><small>' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</small>' + (ilk ? '<button type="button" class="dinle-yazi" data-dinle="' + i + '" aria-label="Dinle: ' + esc(m.baslik) + '">Dinle</button>' : '') + '</li>';
+      return '<li><a' + (ilk ? ' data-n="' + foto(ilk) + '"' : '') + '>' + esc(cev ? cev.makaleler[i] : m.baslik) + '</a><small>' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</small>' + (ilk && !cev ? '<button type="button" class="dinle-yazi" data-dinle="' + i + '" aria-label="Dinle: ' + esc(m.baslik) + '">Dinle</button>' : '') + '</li>';
     }).join('') + '</ol>' : '<p class="gor-bos">Bu sayının içindekiler listesi yok.</p>';
-
-    gorunumSec(gorunum);
-    $('gor-q').value = sorgu || '';
-    ara(sorgu, true);
-    if (!sorgu) sekme('sayfalar');
-    git(sira);
   }
+
+  // ---------- metnin dili ----------
+  function dilUygula() {
+    var bu = S, en = metinDil === 'en';
+    $('b-dil').setAttribute('aria-pressed', en ? 'true' : 'false');
+    if (!en) return dilGoster(null);
+    kuyetaIngilizce().then(function (l) {
+      if (l.indexOf(bu.mag) < 0) return null;
+      return cevSoz[bu.mag] = cevSoz[bu.mag] || fetch('ceviri-en/' + bu.mag + '.json').then(function (r) { return r.json(); }).catch(function () { delete cevSoz[bu.mag]; return null; });
+    }).then(function (d) { if (S === bu && metinDil === 'en') dilGoster(d); });
+  }
+  function dilGoster(d) {
+    var degisti = cev !== d;
+    cev = d;
+    $('b-dinle').hidden = !!cev; // sesli okuma Türkçe metni okur
+    if (cev) kuyetaDinle.kapat();
+    if (!degisti) return metniYaz();
+    var acik = document.querySelector('.gor-sekmeler [aria-selected="true"]').dataset.sekme;
+    icindekiler();
+    if (q) { ara(q, true); sekme(acik); } else metniYaz();
+  }
+  $('b-dil').addEventListener('click', function () {
+    metinDil = metinDil === 'en' ? 'tr' : 'en';
+    if (metinDil === 'en' && gorunum === 'goruntu') gorunumSec(dar.matches ? 'metin' : 'yanyana'); // çeviri görünsün
+    durum(); dilUygula();
+  });
 
   // yalnız kutunun içini kaydır (scrollIntoView bütün sayfayı da kaydırıyor)
   function icineKaydir(kap, el, orta) {
@@ -196,6 +227,7 @@
     u.set('m', S.mag); u.set('s', sayfa().n);
     if (q) u.set('gq', q); else u.delete('gq');
     if (gorunum !== 'goruntu') u.set('g', gorunum); else u.delete('g');
+    if (metinDil !== SITE) u.set('md', metinDil); else u.delete('md');
     history.replaceState(null, '', location.pathname + '?' + u.toString());
     $('gor-arsiv-ara').href = 'arsiv.html' + (q ? '?q=' + encodeURIComponent(q) : '');
   }
@@ -203,14 +235,17 @@
   // ---------- metin görünümü ----------
   function metniYaz() {
     var p = sayfa();
-    var ic = p.metin.length ? p.metin.map(function (t) {
+    var metin = metni(p);
+    var ic = metin.length ? metin.map(function (t) {
       var h = t.indexOf('# ') === 0;
-      var x = vurgula(h ? t.slice(2) : t, sayfaKalibi(sayfa())).replace(/\[okunamadı\]/g, '<span class="okunamadi">[okunamadı]</span>');
+      var x = vurgula(h ? t.slice(2) : t, sayfaKalibi(sayfa())).replace(/\[(okunamadı|illegible)\]/g, '<span class="okunamadi">[$1]</span>');
       return h ? '<h3>' + x + '</h3>' : '<p>' + x + '</p>';
     }).join('') : '<p class="gor-bos">Bu sayfada okunabilir metin yok (fotoğraf ya da görsel ağırlıklı sayfa).</p>';
     $('gor-metin').innerHTML = '<div class="metin-ust"><span>Sayfa ' + p.n + (p.dergi ? ' · dergi sayfa ' + p.dergi : '') + ' · ' +
-      (p.duzeltildi ? 'fotoğraftan okunarak düzeltildi' : 'otomatik OCR, harf hataları olabilir') + '</span>' +
-      (p.metin.length ? '<button type="button" id="b-kopya">Metni kopyala</button>' : '') + '</div>' + ic;
+      (cev ? 'yapay zekâ ile İngilizceye çevrildi' : p.duzeltildi ? 'fotoğraftan okunarak düzeltildi' : 'otomatik OCR, harf hataları olabilir') + '</span>' +
+      (metin.length ? '<button type="button" id="b-kopya">Metni kopyala</button>' : '') + '</div>' +
+      (metinDil === 'en' && !cev ? '<p class="gor-bos">Bu sayının İngilizce çevirisi henüz hazır değil; Türkçe metin gösteriliyor.</p>' : '') + ic;
+    $('gor-metin').lang = cev ? 'en' : 'tr';
     $('gor-metin').scrollTop = 0;
     var m = $('gor-metin').querySelector('mark');
     if (m && gorunum !== 'goruntu') icineKaydir($('gor-metin'), m, true);
@@ -222,14 +257,14 @@
     if (!kutu.offsetParent) gorunumSec(dar.matches ? 'metin' : 'yanyana'); // okunan cümle görünsün
     return {
       sayi: S,
-      goster: function (i) { if (i !== sira) git(i); return kutu.querySelectorAll('.metin-ust ~ h3, .metin-ust ~ p'); },
+      goster: function (i) { if (i !== sira) git(i); return kutu.querySelectorAll('.metin-ust ~ h3, .metin-ust ~ p:not(.gor-bos)'); },
       kap: function () { return kutu; }
     };
   }
   $('b-dinle').addEventListener('click', function () { kuyetaDinle.sayfadan(dinleKaynagi(), sira); });
-  function sayfaMetni(p) { return p.metin.map(function (t) { return t.replace(/^# /, ''); }).join('\n\n'); }
+  function sayfaMetni(p) { return metni(p).map(function (t) { return t.replace(/^# /, ''); }).join('\n\n'); }
   function kaynak(p) {
-    return 'Kaynak: Kuşadası Yerel Tarih (KUYETA), ' + etiket() + (p ? ', sayfa ' + p.n : '') + '. ' + location.origin + location.pathname.replace(/[^/]*$/, '') +
+    return kuyetaCevir('Kaynak: ') + 'Kuşadası Yerel Tarih (KUYETA), ' + kuyetaCevir(etiket()) + (p ? ', ' + kuyetaCevir('sayfa ' + p.n) : '') + (cev ? ' (English translation)' : '') + '. ' + location.origin + location.pathname.replace(/[^/]*$/, '') +
       'arsiv.html?m=' + S.mag + (p ? '&s=' + p.n : '');
   }
   function indir(ad, metin) {
@@ -244,11 +279,11 @@
     navigator.clipboard.writeText(sayfaMetni(sayfa()) + '\n\n' + kaynak(sayfa())).then(function () { b.textContent = 'Kopyalandı'; }, function () { b.textContent = 'Kopyalanamadı'; });
   });
   $('i-sayfa-metin').addEventListener('click', function () {
-    indir('kuyeta-sayi-' + S.sayi + '-sayfa-' + sayfa().n + '.txt', sayfaMetni(sayfa()) + '\n\n' + kaynak(sayfa()) + '\n'); menuKapat();
+    indir('kuyeta-sayi-' + S.sayi + '-sayfa-' + sayfa().n + (cev ? '-en' : '') + '.txt', sayfaMetni(sayfa()) + '\n\n' + kaynak(sayfa()) + '\n'); menuKapat();
   });
   $('i-sayi-metin').addEventListener('click', function () {
-    indir('kuyeta-sayi-' + S.sayi + '.txt', etiket() + '\n\n' + S.sayfalar.map(function (p) {
-      return '--- Sayfa ' + p.n + ' ---\n\n' + sayfaMetni(p);
+    indir('kuyeta-sayi-' + S.sayi + (cev ? '-en' : '') + '.txt', kuyetaCevir(etiket()) + '\n\n' + S.sayfalar.map(function (p) {
+      return '--- ' + kuyetaCevir('Sayfa ' + p.n) + ' ---\n\n' + sayfaMetni(p);
     }).join('\n\n') + '\n\n' + kaynak() + '\n'); menuKapat();
   });
 
@@ -332,7 +367,7 @@
   var rz; addEventListener('resize', function () { clearTimeout(rz); rz = setTimeout(boyutla, 80); });
 
   // ---------- arama ----------
-  function sadeSayfa(p) { return p.metin.map(function (t) { return sade(t.replace(/^#+ /, '')); }); }
+  function sadeSayfa(p) { return metni(p).map(function (t) { return sade(t.replace(/^#+ /, '')); }); }
   function sayfaKalibi(p) { // bu sayfada işaretlenecek kalıplar; eşleşme yoksa null
     if (!c) return null;
     if (parcali) return c.parca;
@@ -356,7 +391,7 @@
     S.sayfalar.forEach(function (p, i) {
       var adet = 0, parca = '', kal = sayfaKalibi(p);
       if (!kal) return;
-      p.metin.forEach(function (t) {
+      metni(p).forEach(function (t) {
         t = t.replace(/^#+ /, '');
         var l = araliklar(sade(t), kal);
         if (l.length && !parca) { var bas = Math.max(0, l[0][0] - 60), son = Math.min(t.length, l[0][1] + 80); parca = (bas ? '…' : '') + t.slice(bas, son) + (son < t.length ? '…' : ''); }
@@ -378,7 +413,7 @@
     var bu = S;
     konumYukle().then(function () {
       if (S !== bu) return;
-      if (!ilk && satirlar.length && !sayfaEslesmesi(sira).length) {
+      if (!ilk && satirlar.length && !(cev ? sayfaKalibi(sayfa()) : sayfaEslesmesi(sira).length)) {
         var ilkI = +satirlar[0].match(/data-i="(\d+)"/)[1];
         git(ilkI, true);
       } else isaretle(!ilk);
@@ -517,7 +552,7 @@
     var kutu = document.createElement('div');
     kutu.id = 'gor-baski'; kutu.className = metin ? 'metin-baski' : '';
     kutu.innerHTML = sayfalar.map(function (p) {
-      return '<section>' + (metin ? '<h2>' + esc(etiket()) + ', sayfa ' + p.n + '</h2>' + p.metin.map(function (t) {
+      return '<section>' + (metin ? '<h2>' + esc(kuyetaCevir(etiket()) + ', ' + kuyetaCevir('sayfa ' + p.n)) + '</h2>' + metni(p).map(function (t) {
         return t.indexOf('# ') === 0 ? '<h3>' + esc(t.slice(2)) + '</h3>' : '<p>' + esc(t) + '</p>';
       }).join('') : '<img src="' + esc(p.img) + '" alt="">') +
         '<footer>' + esc(kaynak(p)) + '<br>' + esc(TELIF) + '</footer></section>';

@@ -1,0 +1,290 @@
+// Site dili: Türkçe (asıl) ve İngilizce. Her sayfanın <head> bölümünde, öbür betiklerden önce yüklenir.
+// Seçim tarayıcıda durur (localStorage kuyeta-dil); ?dil=en ya da ?dil=tr yalnız o sayfayı değiştirir.
+// Sayfalar Türkçe yazılır; İngilizcede bu dosya ekrana gelen yazıları SOZ (birebir) ve KALIP (sayılı, tarihli)
+// listelerinden çevirir. Listede olmayan yazı Türkçe kalır. Türkçe bir yazı değişirse buradaki karşılığı da değişmeli.
+// Dergi metinleri burada çevrilmez: onlar ceviri-en/<mag>.json dosyalarından gelir.
+(function () {
+  var ANAHTAR = 'kuyeta-dil', secim = 'tr';
+  try { if (localStorage.getItem(ANAHTAR) === 'en') secim = 'en'; } catch (e) {}
+  var adres = new URLSearchParams(location.search).get('dil');
+  var dil = adres === 'en' || adres === 'tr' ? adres : secim;
+  window.kuyetaDil = dil;
+  document.documentElement.lang = dil;
+
+  // Üst şeritteki dil tuşu (zaman.js yerleştirir)
+  window.kuyetaDilTusu = function () {
+    var b = document.createElement('button'), yeni = dil === 'en' ? 'tr' : 'en';
+    b.type = 'button'; b.className = 'dil-btn'; b.lang = yeni;
+    b.innerHTML = yeni === 'en' ? '<span class="uzun">English</span><span class="kisa" aria-hidden="true">EN</span>' : '<span class="uzun">Türkçe</span><span class="kisa" aria-hidden="true">TR</span>';
+    b.setAttribute('aria-label', yeni === 'en' ? 'English: view the site in English' : 'Türkçe: siteyi Türkçe göster');
+    b.title = yeni === 'en' ? 'View the site in English' : 'Siteyi Türkçe göster';
+    b.addEventListener('click', function () {
+      var u = new URLSearchParams(location.search), saklandi = false;
+      try { localStorage.setItem(ANAHTAR, yeni); saklandi = localStorage.getItem(ANAHTAR) === yeni; } catch (e) {}
+      u.delete('dil'); u.delete('md');
+      if (!saklandi) u.set('dil', yeni);
+      history.replaceState(null, '', location.pathname + (u.toString() ? '?' + u : '') + location.hash);
+      location.reload();
+    });
+    return b;
+  };
+  if (dil !== 'en') { window.kuyetaCevir = function (s) { return s; }; return; }
+
+  var AY = { 'Ocak': 'January', 'Şubat': 'February', 'Mart': 'March', 'Nisan': 'April', 'Mayıs': 'May', 'Haziran': 'June', 'Temmuz': 'July', 'Ağustos': 'August', 'Eylül': 'September', 'Ekim': 'October', 'Kasım': 'November', 'Aralık': 'December',
+    'Pazartesi': 'Monday', 'Salı': 'Tuesday', 'Çarşamba': 'Wednesday', 'Perşembe': 'Thursday', 'Cuma': 'Friday', 'Cumartesi': 'Saturday', 'Pazar': 'Sunday' };
+
+  var SOZ = {
+    // başlık, menü, altbilgi
+    'Kuşadası Yerel Tarih Araştırmaları Grubu': 'Kuşadası Local History Research Group',
+    'Kuşadası Yerel Tarih': 'Kuşadası Local History',
+    'Menü': 'Menu', 'Ana menü': 'Main menu', 'Güncel': 'News', 'Arşiv': 'Archive', 'Dergi arşivi': 'Magazine archive', 'Video arşivi': 'Video archive', 'Görsel arşiv': 'Picture archive',
+    'Önemli günler': 'Important days', 'Grubumuz': 'Our group', 'İletişim': 'Contact', 'Takvim': 'Calendar',
+    '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz. Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için:': '© 2003–2027 KUYETA and its authors. All rights reserved. Articles and images may not be copied or reproduced without permission. Short extracts may be copied if the source is given. For permission:',
+    '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. İzinsiz kopyalanamaz, çoğaltılamaz. Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: kuyeta@kuyeta.org': '© 2003–2027 KUYETA and its authors. All rights reserved. May not be copied or reproduced without permission. Short extracts may be copied if the source is given. For permission: kuyeta@kuyeta.org',
+    '© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur; kaynak gösterilmesi şartıyla kısmen kopyalanabilir; tamamı izinsiz çoğaltılamaz.': '© 2003–2027 KUYETA and its authors. All rights reserved. Texts and images are protected by Turkish Law No. 5846 on Intellectual and Artistic Works; short extracts may be copied if the source is given; the whole may not be reproduced without permission.',
+    'Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur. Yazıların yasal sorumluluğu yazarlarına aittir.': 'Texts and images are protected by Turkish Law No. 5846 on Intellectual and Artistic Works. Legal responsibility for the articles rests with their authors.',
+    'Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur.': 'Texts and images are protected by Turkish Law No. 5846 on Intellectual and Artistic Works.',
+    'Telif ve kullanım koşulları': 'Copyright and terms of use',
+    'Kopyaladığınız metnin sonuna kaynak satırı eklendi. Alıntı yaparken lütfen kaynağı silmeyin.': 'A source line was added to the end of the text you copied. Please keep it when you quote.',
+    'Görseller KUYETA arşivine aittir. Kullanmak için kuyeta@kuyeta.org adresinden izin isteyin ve kaynak gösterin.': 'The images belong to the KUYETA archive. To use them, ask for permission at kuyeta@kuyeta.org and give the source.',
+
+    // ana sayfa
+    "Kuşadası'nın yerel tarihi, tek arşivde": 'The local history of Kuşadası in one archive',
+    'Dergi makaleleri, videolar ve tarihte bugün: yazara, konuya, sayıya ya da yıla göre arayın.': 'Magazine articles, videos and this day in history: search by author, subject, issue or year.',
+    'Arşivde ara': 'Search the archive', 'Makale, yazar, konu, yer…': 'Article, author, subject, place…', 'Ara': 'Search', 'Arama': 'Search',
+    'Arşivde': 'The archive holds', 'özgün makale. Tam metni sitede olan ilk': 'original articles. The first', 'sayıda': 'issues, with full text on this site, contain', 'kelime, yaklaşık': 'words in about', 'cümle.': 'sentences.',
+    'Tam metni sitede olan ilk': 'The first',
+    'Tüm haberler →': 'All news →', 'Kuşadası ajandası': 'Kuşadası calendar', 'Takvim sayfası →': 'Calendar page →', 'Tüm görseller →': 'All pictures →', 'Son sayılar': 'Latest issues',
+    'Video kanalımız': 'Our video channel', 'Tüm videolar →': 'All videos →',
+
+    // haberler, görseller, videolar
+    'Haberler': 'News', 'Henüz haber yok.': 'No news yet.', 'Başlıksız haber': 'Untitled news', 'Haberler yüklenemedi. Sayfayı yenileyin.': 'The news could not be loaded. Please refresh the page.',
+    'Fotoğraflar': 'Photographs', 'Gravürler': 'Engravings', 'Haritalar': 'Maps', 'Panoramalar': 'Panoramas', 'Hazırlanıyor': 'In preparation', 'Yakında': 'Coming soon',
+    'Tarih bilinmiyor': 'Date unknown', 'Kaynak eklenecek': 'Source to be added', 'Adsız görsel': 'Untitled picture', 'Görseller yüklenemedi. Sayfayı yenileyin.': 'The pictures could not be loaded. Please refresh the page.',
+    'Görsel arşiv bölümleri': 'Picture archive sections', 'Bu bölüm hazırlanıyor.': 'This section is in preparation.', 'Büyük görsel': 'Large picture', 'Önceki görsel': 'Previous picture', 'Sonraki görsel': 'Next picture', '✕ Kapat': '✕ Close', 'Kaynağı aç': 'Open the source',
+    "YouTube'da aç": 'Open on YouTube', 'Video listesi yüklenemedi. Sayfayı yenileyin.': 'The video list could not be loaded. Please refresh the page.',
+    "KUYETA'nın söyleşi, belgesel ve eski televizyon kayıtları. Kapağa tıklayın, video bu sayfada oynar. Tüm videolar": 'KUYETA interviews, documentaries and old television recordings. Click a cover to play the video on this page. All videos are on our', 'YouTube kanalımızda': 'YouTube channel',
+    "Kuşadası'nın fotoğrafları, gravürleri, haritaları ve panoramaları. Büyütmek için görsele tıklayın.": 'Photographs, engravings, maps and panoramas of Kuşadası. Click a picture to enlarge it.',
+    'Akyar Koyu, Kısmet Oteli, havadan': 'Akyar Bay and the Kısmet Hotel from the air', 'Balıkçı barınağından Kuşadası': 'Kuşadası from the fishing harbour', "Çıfıt Tepesi'nden Kuşadası sahili": 'The Kuşadası shore from Çıfıt Tepesi',
+    'Kaleiçi Camii minaresinden Dağ Mahallesi': 'Dağ Mahallesi from the minaret of Kaleiçi Mosque', "Gazi Beğendi'den Kuşadası": 'Kuşadası from Gazi Beğendi', 'Kuşadası iskelesi, liman yapımı': 'Kuşadası pier, building the harbour', "1962'ler": 'around 1962',
+    "Kuşadası'nda bir kahvehane": 'A coffee house in Kuşadası', 'Kaleiçi Camii': 'Kaleiçi Mosque', 'Kuşadası hatırası, Küçükada': 'Souvenir of Kuşadası, Küçükada', 'Kuşadası Limanı': 'Kuşadası Harbour', 'Kuşadası sahili': 'The Kuşadası shore',
+    'Kuşadası gravürü': 'Engraving of Kuşadası', 'Kuşadası Körfezi, Richard Chandler': 'The Gulf of Kuşadası, Richard Chandler', 'Scalanova, renkli gravür': 'Scalanova, coloured engraving',
+    'Kuşadası kent merkezi tarihi ve kültürel yerler haritası': 'Map of historical and cultural places in Kuşadası town centre', 'Kuşadası ve çevresinin antik dönem haritası, Heinrich Kiepert': 'Map of Kuşadası and its surroundings in antiquity, Heinrich Kiepert',
+    'Kuşadası ilçesi tarihi ve kültürel yerler haritası': 'Map of historical and cultural places in Kuşadası district', 'Batı Anadolu jeolojik haritası, Alfred Philippson': 'Geological map of western Anatolia, Alfred Philippson', "Kese Dağı'ndan Kuşadası": 'Kuşadası from Kese Dağı',
+    'Kapaktaki yazıda "19??", dergi dizininde 1970 yazıyor; tarih kesinleşmedi.': 'The cover caption says "19??", the magazine index says 1970; the date is not certain.', "Kapaktaki yazıda 1967, dergi dizininde 1930'lu yıllar yazıyor; tarih kesinleşmedi.": 'The cover caption says 1967, the magazine index says the 1930s; the date is not certain.',
+    'Alt yazısı: "Veüe de Scalanova proche de Smyrne".': 'Caption: "Veüe de Scalanova proche de Smyrne".', 'Kaynak: Kuşadası Yerel Tarih Ajandası 2027': 'Source: Kuşadası Local History Diary 2027', 'Gün batımı': 'Sunset',
+
+    // dergi arşivi
+    'Arşiv bölümleri': 'Archive sections', "2003'ten bugüne": 'From 2003 to today:', 'Örn. Güvercinada, Atatürk, kale, balıkçı…': 'e.g. Güvercinada, Atatürk, kale, balıkçı…',
+    'bir kapağa tıklayın, sayı hemen altta açılır': 'click a cover and the issue opens just below',
+    'Süzgeçler': 'Filters', 'Yazar': 'Author', 'Ad yazın…': 'Type a name…', 'Yıl': 'Year', 'Tümü': 'All', 'Sayı aralığı': 'Issue range', 'En küçük sayı': 'Lowest issue', 'En büyük sayı': 'Highest issue', 'Süzgeçleri temizle': 'Clear filters',
+    'Makale bilgileri derginin içindekiler listesinden alınmıştır. "Sayıyı aç" sayının sitedeki sayfasını açar.': 'Article details come from the magazine\'s contents lists, in Turkish. "Open issue" opens the issue\'s page on this site.',
+    'Sonuçlar': 'Results', 'Makaleler yükleniyor…': 'Loading articles…', 'tüm arşiv, en yeni sayı önce': 'whole archive, newest issue first', 'Sonuç bulunamadı. Başka bir kelime deneyin ya da süzgeçleri temizleyin.': 'No results. Try another word or clear the filters.',
+    'Daha fazla göster': 'Show more', 'Makale listesi yüklenemedi. Sayfayı yenileyin.': 'The article list could not be loaded. Please refresh the page.', 'Tam metinler yüklenemedi. Sayfayı yenileyin.': 'The full texts could not be loaded. Please refresh the page.', 'Tam metinde aranıyor…': 'Searching the full text…', 'tam metinde sonuç yok': 'no results in the full text',
+
+    // görüntüleyici
+    'Dergi görüntüleyici': 'Magazine viewer', 'Sayı yükleniyor…': 'Loading issue…', 'Sayı yüklenemedi. Sayfayı yenileyin.': 'The issue could not be loaded. Please refresh the page.', 'Bu sayıda ara': 'Search this issue', 'Bu sayıda ara…': 'Search this issue…', 'Görüntüleyiciyi kapat, kapaklara dön': 'Close the viewer, back to the covers',
+    'Görüntüleyici araçları': 'Viewer tools', 'Kenar çubuğu': 'Sidebar', 'Sayfalar': 'Pages', 'Sayfa': 'Page', 'İlk sayfa': 'First page', 'Önceki sayfa (←)': 'Previous page (←)', 'Önceki sayfa': 'Previous page', 'Sonraki sayfa (→)': 'Next page (→)', 'Sonraki sayfa': 'Next page', 'Son sayfa': 'Last page',
+    'Yakınlaştırma': 'Zoom', 'Uzaklaştır (−)': 'Zoom out (−)', 'Uzaklaştır': 'Zoom out', 'Yakınlaştır (+)': 'Zoom in (+)', 'Yakınlaştır': 'Zoom in', 'Sayfayı sığdır (0)': 'Fit page (0)', 'Sığdır': 'Fit', 'Ene sığdır': 'Fit width', 'Ene': 'Width',
+    'Görünüm': 'View', 'Görüntü': 'Image', 'Yan yana': 'Side by side', 'Metin': 'Text', 'Dinle': 'Listen', 'Bu sayfadan başlayarak sesli oku': 'Read aloud in Turkish from this page', 'Dergi metnini İngilizce göster': 'Show the magazine text in English',
+    "Sayının PDF'ini aç (Google Drive)": 'Open the PDF of the issue (Google Drive)', 'Yazdır ▾': 'Print ▾', 'Bu sayfa': 'This page', 'Bu sayfanın metni': 'Text of this page', 'Bütün sayı': 'Whole issue', 'İndir ▾': 'Download ▾', 'Bu sayfa (JPG)': 'This page (JPG)', 'Bu sayfanın metni (TXT)': 'Text of this page (TXT)', 'Sayının bütün metni (TXT)': 'Full text of the issue (TXT)',
+    'Tam ekran': 'Full screen', 'Tam ekran (F)': 'Full screen (F)', 'İçindekiler': 'Contents', 'Üstteki kutuya bir kelime yazın. Bulunan yerler sayfa görüntüsünde de işaretlenir.': 'Type a word in the box above. Matches are also marked on the page image.',
+    'Sayfa görüntüsü. Fareyle sürükleyin, tekerlekle yakınlaştırın.': 'Page image. Drag with the mouse, zoom with the wheel.', 'Önceki eşleşme': 'Previous match', 'Sonraki eşleşme': 'Next match',
+    'Sürükleyerek gezin; görüntüye tıkladıktan sonra fare tekerleğiyle, telefonda iki parmakla yakınlaştırın; çift tıklayınca büyür. Klavye: ← → sayfa, + − yakınlaştır, 0 sığdır, F tam ekran. Metinler fotoğraftan okunarak düzeltilmiştir; okunamayan yerler [okunamadı] olarak gösterilir. Görüntüdeki işaretler otomatik okuma ile bulunur, birkaç kelime işaretlenmeyebilir.': 'Drag to move around; click the image and use the mouse wheel to zoom, or two fingers on a phone; double-click to enlarge. Keyboard: ← → page, + − zoom, 0 fit, F full screen. The Turkish texts were corrected against photographs of the pages; passages that could not be read are shown as [okunamadı], or [illegible] in the English translation. Marks on the image are found by automatic reading, so a few words may be missed.',
+    'Bütün arşivde ara': 'Search the whole archive', 'Bu sayının içindekiler listesi yok.': 'This issue has no contents list.', 'Bu sayfada okunabilir metin yok (fotoğraf ya da görsel ağırlıklı sayfa).': 'There is no readable text on this page (mostly photographs or images).',
+    'fotoğraftan okunarak düzeltildi': 'corrected against the photograph', 'otomatik OCR, harf hataları olabilir': 'automatic OCR, may contain errors', 'yapay zekâ ile İngilizceye çevrildi': 'translated into English with artificial intelligence', 'Metni kopyala': 'Copy text', 'Kopyalandı': 'Copied', 'Kopyalanamadı': 'Could not copy', 'Hazırlanıyor…': 'Preparing…', 'Okuma sayfası': 'Reading page',
+    'Bu sayının İngilizce çevirisi henüz hazır değil; Türkçe metin gösteriliyor.': 'This issue has not been translated into English yet; the Turkish text is shown.',
+
+    // okuma sayfası
+    'Sayı okuma': 'Reading an issue', '← İlk sayılar (dergi arşivi)': '← Magazine archive', 'Görüntüleyicide aç': 'Open in the viewer', "PDF'i aç": 'Open the PDF', '2009 sayıları →': '2009 issues →', 'Sayı bulunamadı': 'Issue not found', 'Dergi arşivine dön': 'Back to the magazine archive', 'Dergiyi oku (PDF)': 'Read the magazine (PDF)',
+    'Ön kapak:': 'Front cover:', 'Arka kapak:': 'Back cover:', 'Bu sayının içindekiler listesi henüz eklenmedi.': 'The contents list of this issue has not been added yet.',
+    'Bu sayının tam metni sırayla eklenecek. Şimdilik dergiyi aşağıdaki okuyucuda okuyabilirsiniz.': 'The full text of this issue will be added in turn. For now you can read the magazine in the reader below, in Turkish.', 'Bu sayının tam metni sırayla eklenecek. Şimdilik dergiyi PDF olarak okuyabilirsiniz.': 'The full text of this issue will be added in turn. For now you can read the magazine as a PDF, in Turkish.',
+    'Metinler basılı dergilerin fotoğraflarından çıkarılmıştır. Fotoğraftan okunarak düzeltilen sayfalar işaretlidir, diğerleri otomatik OCR\'dır ve sırayla düzeltilmektedir. Okunamayan yerler [okunamadı] olarak gösterilir.': 'The Turkish texts were transcribed from photographs of the printed magazines. Pages corrected against the photograph are marked; the others are automatic OCR and are being corrected in turn. Passages that could not be read are shown as [okunamadı].',
+    'Metin sayfa fotoğrafından okunarak düzeltildi.': 'The text was corrected against the page photograph.', 'Otomatik OCR metni; harf hataları olabilir.': 'Automatic OCR text; may contain errors.', 'Bu sayfada okunabilir metin bulunamadı (fotoğraf ya da görsel ağırlıklı sayfa).': 'There is no readable text on this page (mostly photographs or images).',
+    'Nasıl kaynak gösterilir:': 'How to cite:', 'izin gerekir': 'permission is required', 'Sayılar yüklenemedi. Sayfayı yenileyin.': 'The issues could not be loaded. Please refresh the page.',
+    'İlk sayılar': 'First issues', 'İlk sayılar, tam metin': 'First issues, full text', "2003'teki ilk bültenden 2008 Aralık'a kadar ilk 13 sayı. Her sayfanın fotoğrafı ve içindeki metin yan yana; aşağıdan bu sayfaların içinde geçen her kelimeyi arayabilirsiniz.": 'The first 13 issues, from the first bulletin in 2003 to December 2008. A photograph of each page is shown beside its text; below you can search every word on these pages.',
+    'Metinde ara': 'Search the text', 'Metinde ara: örn. Güvercinada, kuyu, Rosa, bando…': 'Search the text: e.g. Güvercinada, kuyu, Rosa, bando…', 'Sayılar yükleniyor…': 'Loading issues…', 'bir kelime yazın': 'type a word', 'İlk 60 sonuç gösteriliyor; aramayı daraltın.': 'Showing the first 60 results; narrow your search.',
+
+    // sesli okuma
+    'Sesli okuma': 'Read aloud', 'Önceki paragraf': 'Previous paragraph', 'Sonraki paragraf': 'Next paragraph', 'Hız': 'Speed', 'Ses': 'Voice', 'Duraklat': 'Pause', 'Sayının sonuna gelindi.': 'End of the issue.', 'Yazı bitti. Dinle tuşu sıradaki yazıyla sürdürür.': 'End of the article. Listen continues with the next one.', 'Bu sayfada okunacak metin yok. Dinle tuşu sonraki sayfadan sürdürür.': 'There is no text to read on this page. Listen continues from the next page.',
+    'Tarayıcı sesi başlatmadı. Dinle tuşuna bir kez daha basın.': 'The browser did not start the voice. Press Listen once more.', 'Ses okunamadı. Türkçe ses yüklü olmayabilir ya da internet bağlantısı gerekebilir. Dinle tuşuyla yeniden deneyin.': 'The text could not be read aloud. A Turkish voice may not be installed, or an internet connection may be needed. Try again with Listen.', 'Ses başlamadı. Dinle tuşuyla yeniden deneyin; olmazsa cihazda Türkçe ses yüklü olmayabilir.': 'The voice did not start. Try again with Listen; a Turkish voice may not be installed on this device.',
+
+    // üst şerit, görünüm
+    'Kuşadası saati': 'Time in Kuşadası', 'Sitenin okuyucu sayısı': 'Number of visitors to the site', 'okuyucu': 'visitors', 'Görünüm (renk teması) seçin': 'Choose a colour theme',
+    'Otomatik': 'Automatic', "Kuşadası'nda güneş doğunca gündüz, batınca gece": 'Day after sunrise in Kuşadası, night after sunset', 'Gündüz': 'Day', 'Açık, kâğıt rengi': 'Light, paper colour', 'Gece': 'Night', 'Yumuşak koyu, mavimsi': 'Soft dark, bluish', 'Gül': 'Rose', 'Yumuşak pembe': 'Soft pink', 'Gri': 'Grey', 'Softimage tonlarında yumuşak gri': 'Soft grey in Softimage tones', 'Saman': 'Straw', 'Yumuşak sarı': 'Soft yellow', 'Adaçayı': 'Sage', 'Yumuşak yeşil': 'Soft green',
+    'Yeni Ay': 'New moon', 'İlk Dördün': 'First quarter', 'Dolunay': 'Full moon', 'Son Dördün': 'Last quarter', 'Büyüyen hilal': 'Waxing crescent', 'Büyüyen şişkin ay': 'Waxing gibbous', 'Küçülen şişkin ay': 'Waning gibbous', 'Küçülen hilal': 'Waning crescent',
+
+    // ajanda
+    'Bugün': 'Today', 'Hafta': 'Week', 'Ay': 'Month', 'Önceki hafta': 'Previous week', 'Önceki ay': 'Previous month', 'Önceki yıl': 'Previous year', 'Sonraki hafta': 'Next week', 'Sonraki ay': 'Next month', 'Sonraki yıl': 'Next year',
+    'Pzt': 'Mon', 'Sal': 'Tue', 'Çar': 'Wed', 'Per': 'Thu', 'Cum': 'Fri', 'Cmt': 'Sat', 'Paz': 'Sun',
+    'Notum var': 'I have a note', 'Tarihte önemli gün': 'Important day in history', 'tarihte önemli gün': 'important day in history', 'Resmî tatil': 'Public holiday', 'Seçili gün': 'Selected day', 'Not': 'Note', 'Bu güne not yazın…': 'Write a note for this day…', 'Saat': 'Time', 'Ekle': 'Add', 'Sil': 'Delete',
+    'Notlar yalnız sizin tarayıcınızda saklanır; tarayıcı verileri temizlenmediği sürece kalır. Ara sıra yedek alın.': 'Notes are kept only in your browser and stay until its data is cleared. Make a backup now and then.', 'Notları yedekle': 'Back up notes', 'Yedekten yükle': 'Restore backup',
+    'Not kaydedilemedi: tarayıcı bu sitenin kayıt tutmasına izin vermiyor.': 'The note could not be saved: the browser does not let this site store data.', 'Yedeklenecek not yok.': 'There are no notes to back up.', 'Bu dosya bir ajanda yedeği değil.': 'This file is not a calendar backup.', 'Yedekteki notlar zaten burada.': 'The notes in the backup are already here.', 'Dosya okunamadı.': 'The file could not be read.',
+    'Günün fotoğrafı': 'Photograph of the day', 'Sizden gelenler': 'Sent in by you', 'İlk fotoğrafı siz gönderin': 'Send in the first photograph', 'Siz de gönderin': 'Send yours', 'Ayın fotoğrafı': 'Photograph of the month', 'Eski Kuşadası': 'Old Kuşadası', 'Kuşadası tarihinde bu gün': 'This day in Kuşadası history', 'Şu an': 'Now',
+    'Yılbaşı': "New Year's Day", '23 Nisan': '23 April', 'Ulusal Egemenlik ve Çocuk Bayramı': "National Sovereignty and Children's Day", '1 Mayıs': '1 May', 'Emek ve Dayanışma Günü': 'Labour and Solidarity Day', '19 Mayıs': '19 May', "Atatürk'ü Anma, Gençlik ve Spor Bayramı": 'Commemoration of Atatürk, Youth and Sports Day', '15 Temmuz': '15 July', 'Demokrasi ve Millî Birlik Günü': 'Democracy and National Unity Day',
+    'Zafer Bayramı': 'Victory Day', 'Arife': 'Eve', 'Cumhuriyet Bayramı arifesi (yarım gün)': 'Eve of Republic Day (half day)', 'Cumhuriyet Bayramı': 'Republic Day', 'Ramazan Bayramı': 'Ramadan Feast', 'Kurban Bayramı': 'Feast of the Sacrifice', 'Ramazan Bayramı arifesi (yarım gün)': 'Eve of the Ramadan Feast (half day)', 'Kurban Bayramı arifesi (yarım gün)': 'Eve of the Feast of the Sacrifice (half day)',
+
+    // telif sayfası
+    'Bu sitedeki dergi metinleri, makaleler, fotoğraflar, kapaklar, haritalar, dizinler ve videolar KUYETA (Kuşadası Yerel Tarih Araştırmaları Grubu) ile yazarlarına ve fotoğraf sahiplerine aittir. Tüm hakları saklıdır.': 'The magazine texts, articles, photographs, covers, maps, indexes and videos on this site belong to KUYETA (Kuşadası Local History Research Group), its authors and the owners of the photographs. All rights reserved.',
+    'Önemli:': 'Important:', "Yazarlarımızın ve KUYETA'nın yazıları, fotoğrafları ve görselleri": 'The articles, photographs and images of our authors and KUYETA', 'izinsiz kopyalanamaz, çoğaltılamaz, başka bir sitede, yayında veya sosyal medyada yayımlanamaz.': 'may not be copied, reproduced or published on another site, in print or on social media without permission.', 'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için': 'Short extracts may be copied if the source is given. For permission:',
+    'Yasal dayanak': 'Legal basis', "Sitedeki içerikler 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur. Eser sahipliğinden doğan haklar eserin yayımlanmasıyla birlikte kendiliğinden doğar; Türkiye'nin taraf olduğu Bern Sözleşmesi gereği bu koruma diğer ülkelerde de geçerlidir. Çeviriler de kanuna göre ayrı birer işlenme eser olarak korunur.": 'The content of this site is protected by Turkish Law No. 5846 on Intellectual and Artistic Works. The rights of authorship arise automatically when a work is published; under the Berne Convention, to which Türkiye is a party, this protection also applies in other countries. Translations are likewise protected by law as separate derivative works.',
+    'Neler serbest': 'What is allowed', 'Okumak, araştırmada kullanmak ve sayfa bağlantısını paylaşmak.': 'Reading, using in research and sharing links to pages.', 'Kaynak gösterilmesi şartıyla kısmen kopyalamak ve alıntı yapmak.': 'Copying short extracts and quoting, if the source is given.', 'Yazar, yazı başlığı, dergi sayısı ve sayfa adresi belirtildiği sürece yazılardan alıntı yapılabilir (FSEK madde 35). Alıntı, yazının amacını aşacak kadar uzun olmamalı ve yazının yerini tutmamalıdır.': 'Articles may be quoted as long as the author, article title, magazine issue and page address are given (Law No. 5846, article 35). A quotation must not be longer than its purpose requires and must not replace the article.', 'Kişisel kullanım için sayfa yazdırmak.': 'Printing pages for personal use.',
+    'Neler yazılı izin gerektirir': 'What needs written permission', 'Bir makalenin tamamını ya da büyük bölümünü başka bir sitede, kitapta, dergide veya sosyal medyada yayımlamak.': 'Publishing all or a large part of an article on another site, in a book or magazine, or on social media.', 'Fotoğrafları, kapakları ve haritaları kullanmak, kırpmak ya da üzerlerindeki kaynak bilgisini kaldırmak.': 'Using or cropping photographs, covers and maps, or removing the source information on them.', 'Metinleri başka dile çevirmek, özetleyip kendi eseriymiş gibi sunmak.': 'Translating the texts into another language, or summarising them and presenting them as your own work.', 'Her türlü ticari kullanım.': 'Any commercial use.', 'Siteden toplu metin veya görsel indirmek (otomatik tarama dahil) ve bu içerikleri yapay zekâ eğitiminde kullanmak.': 'Downloading texts or images from the site in bulk (including automated crawling) and using this content to train artificial intelligence.',
+    'Nasıl kaynak gösterilir': 'How to cite', 'Yazar, "Yazı başlığı",': 'Author, "Article title",', ', Sayı 14, Ağustos 2010, s. 5. KUYETA, kuyeta.org (erişim tarihi).': ', Issue 14, August 2010, p. 5. KUYETA, kuyeta.org (date of access).', 'Siteden metin kopyaladığınızda kaynak satırı kopyanın sonuna kendiliğinden eklenir. Lütfen bu satırı silmeyin.': 'When you copy text from the site, a source line is added to the end automatically. Please do not delete it.',
+    'İzin ve bildirim': 'Permission and reporting', 'İzin istekleri ve içeriğimizin izinsiz kullanıldığına dair bildirimler için': 'For permission requests and to report unauthorised use of our content, write to', 'adresine yazın. İzinsiz kullanımlarda önce kullanıcı uyarılır, sonuç alınamazsa yasal yollara başvurulur.': '. In cases of unauthorised use the user is warned first; if this has no effect, legal action is taken.', 'Yazıların içeriğinden doğan yasal sorumluluk yazarlarına aittir.': 'Legal responsibility for the content of the articles rests with their authors.'
+  };
+
+  // Saatli Maarif bandı (yalnız .maarif içinde kullanılır; yemek adları başka yerde kişi ya da yer adı olabilir)
+  var MAARIF = {
+    'Saatli Maarif': 'Almanac', 'Halk takviminde': 'Folk calendar', 'Halk takvimi': 'Folk calendar', 'Günün yemeği': 'Menu of the day', 'İsim önerisi': 'Name suggestions', 'Tarihler ve ezan vakitleri': 'Dates and prayer times', 'Kız:': 'Girl:', 'Erkek:': 'Boy:',
+    'İmsak': 'Dawn', 'Güneş': 'Sunrise', 'Öğle': 'Noon', 'İkindi': 'Afternoon', 'Akşam': 'Sunset', 'Yatsı': 'Night', 'Hicrî tarih': 'Hijri date', 'Hicrî tarih (Diyanet)': 'Hijri date (Diyanet)', 'Rumî tarih': 'Rumi (Ottoman) date', 'Ezan vakitleri, Kuşadası (Diyanet)': 'Prayer times, Kuşadası (Diyanet)',
+    'Saatli Maarif: tarihler, ezan vakitleri, halk takvimi, günün yemeği, isim önerisi': 'Almanac: dates, prayer times, folk calendar, menu of the day, name suggestions',
+    'Halk takvimi tarihleri yaygın halk takviminden ve Wikiderya fırtına takviminden alınmıştır; kaynağa göre bir iki gün oynayabilir.': 'Folk calendar dates come from the common folk calendar and the Wikiderya storm calendar; they may vary by a day or two between sources.',
+    'Zemheri fırtınası': 'Zemheri (midwinter) storm', 'Hamsin başlar (50 gün)': 'Hamsin begins (50 days)', 'Birinci cemre havaya düşer': 'First cemre: the air warms', 'İkinci cemre suya düşer': 'Second cemre: the water warms', 'Üçüncü cemre toprağa düşer': 'Third cemre: the earth warms', 'Kocakarı soğukları (berdelacûz) başlar': "The old woman's cold spell begins", 'Nevruz': 'Nowruz',
+    'Kozkavuran fırtınası': 'Kozkavuran (walnut-scorcher) storm', 'Çardak fırtınası': 'Arbour storm', 'Kırlangıç fırtınası': 'Swallow storm', 'Kuğu fırtınası': 'Swan storm', 'Çiçek fırtınası': 'Blossom storm', 'Hıdırellez, Hızır günleri başlar': 'Hıdırellez, the Hızır (summer) days begin', 'Filizkıran fırtınası': 'Shoot-breaker storm', 'Ülker fırtınası': 'Pleiades storm', 'Yılın en uzun günü': 'Longest day of the year', 'Gündönümü fırtınası': 'Solstice storm', 'Kızılerik fırtınası': 'Red plum storm', 'Yaprak fırtınası': 'Leaf storm', 'Çark dönümü fırtınası': 'Turning-wheel storm', 'Karaerik fırtınası': 'Black plum storm', 'Mercan fırtınası': 'Sea bream storm', 'Bıldırcın geçimi fırtınası': 'Quail passage storm', 'Çaylak fırtınası': 'Kite storm', 'Kestane karası fırtınası': 'Chestnut storm', 'Turna geçimi fırtınası': 'Crane passage storm', 'Kuş geçimi fırtınası': 'Bird passage storm', 'Bağbozumu fırtınası': 'Grape harvest storm', 'Balık fırtınası': 'Fish storm', 'Kasım günleri başlar': 'The Kasım (winter) days begin', 'Koç katımı fırtınası': 'Ram storm', 'Ülker dönümü fırtınası': 'Turning of the Pleiades storm', 'Karakış fırtınası': 'Deep winter storm', 'Yılın en uzun gecesi, gündönümü fırtınası': 'Longest night of the year, solstice storm', 'Zemheri (erbain) başlar (40 gün)': 'Zemheri (midwinter) begins (40 days)',
+    'Ezogelin çorbası': 'Ezogelin soup', 'Tarhana çorbası': 'Tarhana soup', 'Mercimek çorbası': 'Lentil soup', 'Yayla çorbası': 'Yoghurt soup', 'Paça çorbası': 'Trotter soup', 'Şehriye çorbası': 'Noodle soup', 'Toyga çorbası': 'Toyga soup', 'Domates çorbası': 'Tomato soup', 'Tavuk suyu çorba': 'Chicken broth', 'Sebze çorbası': 'Vegetable soup', 'Soğuk cacık': 'Chilled cacık', 'Ayran aşı': 'Cold yoghurt soup',
+    'Kuru fasulye': 'White beans', 'Etli nohut': 'Chickpeas with meat', 'Zeytinyağlı pırasa': 'Leeks in olive oil', 'Zeytinyağlı kereviz': 'Celeriac in olive oil', 'Lahana sarması': 'Cabbage rolls', 'Fırında hamsi': 'Baked anchovies', 'Karnabahar graten': 'Cauliflower gratin', 'Etli ıspanak': 'Spinach with meat', 'Ispanaklı börek': 'Spinach börek', 'Tavuklu pilav': 'Chicken pilaf', 'Fırında levrek': 'Baked sea bass',
+    'Pirinç pilavı': 'Rice pilaf', 'Bulgur pilavı': 'Bulgur pilaf', 'Turşu': 'Pickles', 'Roka salatası': 'Rocket salad', 'Cacık': 'Cacık', 'Havuç tarator': 'Carrot tarator', 'Ayva tatlısı': 'Quince dessert', 'Sütlaç': 'Rice pudding', 'İrmik helvası': 'Semolina helva', 'Portakal': 'Oranges', 'Kabak tatlısı': 'Pumpkin dessert',
+    'Zeytinyağlı enginar': 'Artichokes in olive oil', 'Taze bakla': 'Fresh broad beans', 'Kuzu tandır': 'Slow-roast lamb', 'Ebegümeci kavurma': 'Sautéed mallow', 'Arapsaçı': 'Wild fennel', 'Şevketibostan': 'Blessed thistle', 'Radika salatası ile köfte': 'Meatballs with dandelion salad', 'Kuşkonmaz': 'Asparagus', 'Zeytinyağlı börülce': 'Black-eyed peas in olive oil', 'Otlu börek': 'Wild herb börek', 'Fırında barbunya': 'Baked red mullet', 'Yeşil salata': 'Green salad', 'Turp otu salatası': 'Wild radish salad', 'Semizotu salatası': 'Purslane salad', 'Muhallebi': 'Milk pudding', 'Çilek': 'Strawberries', 'Revani': 'Revani', 'Erik': 'Plums',
+    'Zeytinyağlı taze fasulye': 'Green beans in olive oil', 'İmam bayıldı': 'İmam bayıldı', 'Karnıyarık': 'Aubergines stuffed with meat', 'Biber dolması': 'Stuffed peppers', 'Kabak çiçeği dolması': 'Stuffed courgette flowers', 'Barbunya pilaki': 'Borlotti beans in olive oil', 'Izgara sardalye': 'Grilled sardines', 'Bamya': 'Okra', 'Türlü': 'Mixed vegetable stew', 'Kabak mücver': 'Courgette fritters', 'Izgara köfte': 'Grilled meatballs', 'Çoban salatası': "Shepherd's salad", 'Piyaz': 'Bean salad', 'Karpuz': 'Watermelon', 'Kavun': 'Melon', 'İncir': 'Figs', 'Keşkül': 'Almond pudding', 'Üzüm': 'Grapes',
+    'Etli bamya': 'Okra with meat', 'Etli kuru fasulye': 'White beans with meat', 'Mantar sote': 'Sautéed mushrooms', 'Patlıcan musakka': 'Aubergine moussaka', 'Fırında palamut': 'Baked bonito', 'Ispanak yemeği': 'Spinach stew', 'Lahana dolması': 'Stuffed cabbage', 'Kabak yemeği': 'Courgette stew', 'Tavuk sote': 'Sautéed chicken', 'Mevsim salatası': 'Seasonal salad', 'Nar': 'Pomegranate', 'Aşure': "Noah's pudding"
+  };
+  var HAVA = { 'Açık': 'Clear', 'Az bulutlu': 'Mostly clear', 'Parçalı bulutlu': 'Partly cloudy', 'Kapalı': 'Overcast', 'Sisli': 'Fog', 'Kırağılı sis': 'Rime fog', 'Hafif çisenti': 'Light drizzle', 'Çisenti': 'Drizzle', 'Yoğun çisenti': 'Heavy drizzle', 'Donan çisenti': 'Freezing drizzle', 'Hafif yağmur': 'Light rain', 'Yağmurlu': 'Rain', 'Kuvvetli yağmur': 'Heavy rain', 'Donan yağmur': 'Freezing rain', 'Hafif kar': 'Light snow', 'Karlı': 'Snow', 'Yoğun kar': 'Heavy snow', 'Kar taneli': 'Snow grains', 'Sağanak': 'Showers', 'Kuvvetli sağanak': 'Heavy showers', 'Kar sağanağı': 'Snow showers', 'Gök gürültülü': 'Thunderstorm', 'Dolulu fırtına': 'Thunderstorm with hail', 'Dolu': 'Hail' };
+  var YON = { K: 'N', KD: 'NE', D: 'E', GD: 'SE', G: 'S', GB: 'SW', B: 'W', KB: 'NW' };
+
+  function say(n) { return n.replace(/\./g, ','); } // 1.970 → 1,970
+  function cogul(n, tek, cok) { return say(n) + ' ' + (n === '1' ? tek : cok); }
+  // Özel sayılar ve tarihler: "Ali Alkış Özel Sayısı 2013", "2026 Temmuz – Eylül", "28 Aralık 2026 Pazartesi"
+  var TARIH = new RegExp('^[\\d\\s.,:()–-]*(?:(?:' + Object.keys(AY).join('|') + ')[\\d\\s.,:()–-]*)+$');
+  function tarih(s) {
+    if (!TARIH.test(s)) return null;
+    s = s.replace(/^(\d{4}) (\D+)$/, '$2 $1');
+    return s.replace(/[A-Za-zÇĞİÖŞÜçğıöşü]+/g, function (w) { return AY[w]; });
+  }
+  var KALIP = [
+    [/^\d{1,3}(?:\.\d{3})+$/, function (m) { return say(m[0]); }],
+    [/^← (.+)$/, function (m) { return '← ' + c(m[1]); }],
+    [/^(.+) →$/, function (m) { return c(m[1]) + ' →'; }],
+    [/^(.+) kapağı$/, function (m) { return c(m[1]) + ' cover'; }],
+    [/^(.+) Özel Sayı(?:sı)?( \d{4})?$/, function (m) { return 'Special Issue: ' + m[1] + (m[2] ? ',' + m[2] : ''); }],
+    [/^(.+) Anısına( \d{4})?$/, function (m) { return 'In Memory of ' + m[1] + (m[2] ? ',' + m[2] : ''); }],
+    [/^Sayı ?([\d–-]*)$/, function (m) { return m[1] ? (/\D/.test(m[1]) ? 'Issues ' : 'Issue ') + m[1] : 'Issue'; }],
+    [/^s\. (.+)$/, function (m) { return 'p. ' + m[1]; }],
+    [/^(Sayı [\d–-]+), (.+)$/, function (m) { return c(m[1]) + ', ' + c(m[2]); }],
+    [/^(sayfa|Sayfa|fotoğraf|Fotoğraf|dergi sayfa) (\d+)$/, function (m) { return { sayfa: 'page', Sayfa: 'Page', 'fotoğraf': 'photograph', 'Fotoğraf': 'Photograph', 'dergi sayfa': 'magazine page' }[m[1]] + ' ' + m[2]; }],
+    [/^(\d+) sayfa$/, function (m) { return cogul(m[1], 'page', 'pages'); }],
+    [/^(\d+) kez$/, function (m) { return cogul(m[1], 'match', 'matches'); }],
+    [/^(\d+) işaret$/, function (m) { return cogul(m[1], 'mark', 'marks'); }],
+    [/^(\d+) not$/, function (m) { return cogul(m[1], 'note', 'notes'); }],
+    [/^(\d+) (fotoğraf|gravür|harita|panorama)$/, function (m) { var a = { 'fotoğraf': 'photograph', 'gravür': 'engraving', harita: 'map', panorama: 'panorama' }[m[2]]; return cogul(m[1], a, a + 's'); }],
+    [/^(Fotoğraflar|Gravürler|Haritalar|Panoramalar) \((\d+)\)$/, function (m) { return c(m[1]) + ' (' + m[2] + ')'; }],
+    [/^([\d.]+) makale$/, function (m) { return cogul(m[1], 'article', 'articles'); }],
+    [/^(\d+) sayı$/, function (m) { return cogul(m[1], 'issue', 'issues'); }],
+    [/^(\d+) sayı, (\d+) sayfa$/, function (m) { return m[1] + ' issues, ' + m[2] + ' pages'; }],
+    [/^(\d+) sayının tümü$/, function (m) { return 'All ' + m[1] + ' issues'; }],
+    [/^2003'ten bu yana$/, function () { return 'Since 2003'; }],
+    [/^İlk (\d+) sayı, tam metin$/, function (m) { return 'First ' + m[1] + ' issues, full text'; }],
+    [/^özgün makale\. Bir kelime yazın; başlıkta ya da yazar adında geçen makaleler hemen listelenir\. İlk (\d+) sayıda kelime metnin içinde de aranır\.$/, function (m) { return 'original articles. Type a word to list the articles with that word in the title or author name. In the first ' + m[1] + ' issues the full Turkish text is searched too.'; }],
+    [/^(\d{4} .+) – (\d{4} .+)$/, function (m) { var a = tarih(m[1]), b = tarih(m[2]); return a && b ? a + ' – ' + b : null; }],
+    [/^(Tam metni oku|Sayıyı aç)(?:, s\. (.+))?$/, function (m) { return (m[1] === 'Sayıyı aç' ? 'Open issue' : 'Read full text') + (m[2] ? ', p. ' + m[2] : ''); }],
+    [/^Daha fazla göster \(([\d.]+) kaldı\)$/, function (m) { return 'Show more (' + say(m[1]) + ' left)'; }],
+    [/^tam metinde ([\d.]+) sayfa$/, function (m) { return cogul(m[1], 'page', 'pages') + ' in the full text'; }],
+    [/^İlk (\d+) sayının tam metninde (?:([\d.]+) sayfada geçiyor|bulunamadı)$/, function (m) { return m[2] ? 'Found on ' + cogul(m[2], 'page', 'pages') + ' in the full Turkish text of the first ' + m[1] + ' issues' : 'Not found in the full Turkish text of the first ' + m[1] + ' issues'; }],
+    [/^(\d+) yerde geçiyor$/, function (m) { return 'Found in ' + cogul(m[1], 'place', 'places'); }],
+    [/^“(.+)” (\d+) sayfada, (\d+) kez geçiyor\.$/, function (m) { return '“' + m[1] + '”: ' + cogul(m[3], 'match', 'matches') + ' on ' + cogul(m[2], 'page', 'pages') + '.'; }],
+    [/^“(.+)” bu sayıda bulunamadı\.$/, function (m) { return '“' + m[1] + '” was not found in this issue.'; }],
+    [/^Bütün sayı \((\d+) sayfa\)$/, function (m) { return 'Whole issue (' + cogul(m[1], 'page', 'pages') + ')'; }],
+    [/^Dinle: (.+)$/, function (m) { return 'Listen: ' + m[1]; }],
+    [/^Oynat: (.+)$/, function (m) { return 'Play: ' + m[1]; }],
+    [/^(.+) dergi okuyucu$/, function (m) { return c(m[1]) + ' magazine reader'; }],
+    [/^Yazar, "Yazı başlığı", Kuşadası Yerel Tarih \(KUYETA\), (.+), s\. … , (\S+)\. Kısa alıntılar kaynak gösterilerek serbesttir; tamamını çoğaltmak için$/, function (m) { return 'Author, "Article title", Kuşadası Yerel Tarih (KUYETA), ' + c(m[1]) + ', p. … , ' + m[2] + '. Short quotations are free if the source is given; to reproduce the whole,'; }],
+    [/^(Kaynak: )?Kuşadası Yerel Tarih, Sayı (\d+) \(([^)]+)\), arka kapak(?:; (.+))?$/, function (m) { return (m[1] ? 'Source: ' : '') + 'Kuşadası Yerel Tarih, Issue ' + m[2] + ' (' + c(m[3]) + '), back cover' + (m[4] ? '; ' + m[4].replace(/ arşivi$/, ' archive').replace(/ koleksiyonu$/, ' collection') : ''); }],
+    [/^— Kaynak: |^Kaynak: /, function (m) { return m[0].replace('Kaynak', 'Source') + c(m.input.slice(m[0].length)); }],
+    [/^(.+) sayımız çıktı$/, function (m) { var t = tarih(m[1]); return t ? 'Our ' + t + ' issue is out' : null; }],
+    [/^Dergimizin ([\d -]+)\. sayısı çıktı\.( Yeni sayımızı edinmek için bizimle iletişime geçebilirsiniz\.)?$/, function (m) { return (/-/.test(m[1]) ? 'Issues ' : 'Issue ') + m[1] + ' of our magazine ' + (/-/.test(m[1]) ? 'are' : 'is') + ' out.' + (m[2] ? ' To get a copy, please contact us.' : ''); }],
+    [/^Görünüm: (.+)\. Değiştirmek için açın$/, function (m) { return 'Theme: ' + c(m[1]) + '. Open to change'; }],
+    [/^(.+), ayın %(\d+)'i aydınlık\. Gün doğumu ([\d.]+), gün batımı ([\d.]+)\. Ay takvimi için tıklayın\.$/, function (m) { return c(m[1]) + ', ' + m[2] + '% of the moon is lit. Sunrise ' + m[3] + ', sunset ' + m[4] + '. Click for the calendar.'; }],
+    [/^(Gün doğumu|Gün batımı) ([\d.]+)$/, function (m) { return (m[1] === 'Gün doğumu' ? 'Sunrise ' : 'Sunset ') + m[2]; }],
+    [/^(Yeni Ay|İlk Dördün|Dolunay|Son Dördün) ([\d.]+)$/, function (m) { return c(m[1]) + ' ' + m[2]; }],
+    [/^(Ramazan|Kurban) Bayramı (\d)\. gün$/, function (m) { return c(m[1] + ' Bayramı') + ', day ' + m[2]; }],
+    [/^Notu sil: (.+)$/, function (m) { return 'Delete note: ' + m[1]; }],
+    [/^Yedek dosyası indirildi: (.+)$/, function (m) { return 'Backup file downloaded: ' + m[1]; }],
+    [/^(\d+) not geri yüklendi\.$/, function (m) { return cogul(m[1], 'note', 'notes') + ' restored.'; }],
+    [/^(Bu cihazda ya da tarayıcıda Türkçe ses bulunamadı|Bu tarayıcı sesli okumayı desteklemiyor)/, function (m) { return m[1].indexOf('cihazda') > -1 ? 'No Turkish voice was found on this device or browser, so the text cannot be read aloud. Add a Turkish voice in the device settings and refresh the page.' : 'This browser does not support reading aloud. Try another browser.'; }],
+    [/^Kuşadası, (\d.+)$/, function (m) { return 'Kuşadası, ' + c(m[1]); }],
+    [/^hissedilen (.+)$/, function (m) { return 'feels like ' + m[1]; }],
+    [/^nem %(\d+)$/, function (m) { return 'humidity ' + m[1] + '%'; }],
+    [/^rüzgâr ([KDGB]{1,2}) (.+)$/, function (m) { return 'wind ' + YON[m[1]] + ' ' + m[2]; }],
+    [/^(.+?) (−?\d+° \/ −?\d+°)$/, function (m) { return HAVA[m[1]] ? HAVA[m[1]] + ' ' + m[2] : null; }]
+  ];
+  var MKALIP = [
+    [/^(Kasım|Hızır) (\d+)$/, function (m) { return m[1] + ' day ' + m[2]; }],
+    [/^Rumî (.+)$/, function (m) { return 'Rumi ' + m[1]; }],
+    [/^(Zemheri|Hamsin) (\d+)\. gün$/, function (m) { return m[1] + ', day ' + m[2]; }],
+    [/^Sıradaki (.+?): (.+)$/, function (m) { return 'Next, ' + tarih(m[1]) + ': ' + (MAARIF[m[2]] || m[2]); }]
+  ];
+  function kalipla(s, l) {
+    for (var i = 0; i < l.length; i++) { var m = l[i][0].exec(s), r = m && l[i][1](m); if (r != null) return r; }
+    return null;
+  }
+  function has(o, k) { return Object.prototype.hasOwnProperty.call(o, k); }
+  // Bilinmeyen yazıda null
+  function bul(s) {
+    if (has(SOZ, s)) return SOZ[s];
+    if (has(HAVA, s)) return HAVA[s];
+    var t = tarih(s);
+    if (t) return t;
+    if (s.indexOf(' · ') > -1) {
+      var degisti = false, p = s.split(' · ').map(function (x) { var y = bul(x); if (y != null) degisti = true; return y == null ? x : y; });
+      return degisti ? p.join(' · ') : null;
+    }
+    if ((t = kalipla(s, KALIP)) != null) return t;
+    if (s.indexOf(', ') > -1) { // hepsi biliniyorsa: "1 Ocak, Yılbaşı, 2 not"
+      var l = s.split(', ').map(bul);
+      if (l.every(function (x) { return x != null; })) return l.join(', ');
+    }
+    return null;
+  }
+  function c(s) { var r = bul(s); return r == null ? s : r; }
+  // Kenar boşluklarını ve baştaki/sondaki "·" işaretini koruyarak çevirir
+  function cevir(ham, maarif) {
+    var m = /^([\s·]*)([\s\S]*?)([\s·]*)$/.exec(ham);
+    if (!m[2] || !/[A-Za-zÇĞİÖŞÜçğıöşü]|\d\.\d{3}/.test(m[2])) return ham;
+    var s = m[2].replace(/\s+/g, ' '), r = null;
+    if (maarif) r = has(MAARIF, s) ? MAARIF[s] : kalipla(s, MKALIP); else r = bul(s);
+    if (r == null) return ham;
+    return (r[0] === '.' ? m[1].replace(/\s+$/, '') : m[1]) + r + m[3];
+  }
+  window.kuyetaCevir = function (s) { return cevir(s); };
+
+  // Kişilerin ve derginin kendi yazıları: olduğu gibi kalır
+  var ATLA = '.atif em,script,style,datalist,mark,.metin,#gor-metin>p:not(.gor-bos),#gor-metin>h3,.makale h2,.yazar-link,.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler li>a,.bul>span,.olaylar li,.h-not,.notlar li label,.video strong,.dil-btn';
+  var NITELIK = ['title', 'aria-label', 'placeholder', 'alt'];
+  function yaziyi(n) {
+    var e = n.parentElement;
+    if (!e || !n.data.trim() || e.closest(ATLA)) return;
+    var y = cevir(n.data, !!e.closest('.maarif'));
+    if (y !== n.data) n.data = y;
+  }
+  function niteligi(e, ad) {
+    var d = e.getAttribute(ad);
+    if (!d || e.closest('.dil-btn')) return;
+    var y = cevir(d, !!e.closest('.maarif'));
+    if (y !== d) e.setAttribute(ad, y);
+  }
+  function agac(n) {
+    if (n.nodeType === 3) return yaziyi(n);
+    if (n.nodeType !== 1) return;
+    NITELIK.forEach(function (a) { niteligi(n, a); });
+    var g = document.createTreeWalker(n, NodeFilter.SHOW_ELEMENT | NodeFilter.SHOW_TEXT), x, l = [];
+    while ((x = g.nextNode())) l.push(x);
+    l.forEach(function (y) { if (y.nodeType === 3) yaziyi(y); else NITELIK.forEach(function (a) { if (y.hasAttribute(a)) niteligi(y, a); }); });
+  }
+  new MutationObserver(function (l) {
+    l.forEach(function (d) {
+      if (d.type === 'characterData') yaziyi(d.target);
+      else if (d.type === 'attributes') niteligi(d.target, d.attributeName);
+      else d.addedNodes.forEach(agac);
+    });
+  }).observe(document.documentElement, { childList: true, subtree: true, characterData: true, attributes: true, attributeFilter: NITELIK });
+})();

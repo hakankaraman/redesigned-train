@@ -199,6 +199,7 @@
     mb.innerHTML = '<div class="ic"><div class="maarif" aria-label="Saatli Maarif: tarihler, ezan vakitleri, halk takvimi, günün yemeği, isim önerisi"></div></div>';
     serit.insertAdjacentElement('afterend', mb);
     var btn = serit.querySelector('.tema-btn');
+    if (window.kuyetaDilTusu) serit.querySelector('.ic').appendChild(window.kuyetaDilTusu()); // sağ üst köşe
     temaDugme(btn);
     temaSecici(serit.querySelector('.ic'), btn);
 
@@ -246,7 +247,7 @@
       if (!j || typeof j.value !== 'number') return;
       try { sessionStorage.setItem('kuyeta-sayildi', '1'); } catch (e) {}
       el.innerHTML = '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M2 12s3.6-6.5 10-6.5S22 12 22 12s-3.6 6.5-10 6.5S2 12 2 12z" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="2.8" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>' +
-        '<span>' + j.value.toLocaleString('tr-TR') + '<span class="sayac-ad"> okuyucu</span></span>';
+        '<span>' + j.value.toLocaleString(window.kuyetaDil === 'en' ? 'en-GB' : 'tr-TR') + '<span class="sayac-ad"> okuyucu</span></span>';
       el.hidden = false;
     }).catch(function () {});
   }
@@ -397,6 +398,8 @@
   }
   var GONDER = 'mailto:kuyeta@kuyeta.org?subject=' + encodeURIComponent('Günün fotoğrafı') + '&body=' +
     encodeURIComponent('Fotoğrafı bu e-postaya ekleyin.\n\nAdım:\nFotoğrafın yeri ve tarihi:\n\nFotoğraf bana ait, adımla birlikte sitede yayımlanmasına izin veriyorum.');
+  if (window.kuyetaDil === 'en') GONDER = 'mailto:kuyeta@kuyeta.org?subject=' + encodeURIComponent('Photograph of the day') + '&body=' +
+    encodeURIComponent('Please attach the photograph to this e-mail.\n\nMy name:\nPlace and date of the photograph:\n\nThe photograph is mine and I agree to its publication on the site with my name.');
   function takvim(kutu) {
     var simdi = yerel(Date.now()), yil = simdi.getUTCFullYear(), ay = simdi.getUTCMonth(), secili = simdi.getUTCDate(), hava = {}, gorsel = null, gorunum = 'ay';
     kutu.innerHTML = '<div class="ay-bas"><div class="ay-gez"><button type="button" class="geri">‹</button>' +

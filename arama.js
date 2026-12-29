@@ -79,7 +79,7 @@
         '<div class="makale-bilgi">' +
         '<span class="makale-ust">' + esc([m.yil, m.donem].filter(Boolean).join(' ')) +
         (m.sayi ? ' · Sayı ' + esc(m.sayi) : '') + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</span>' +
-        '<h2>' + vurgula(m.baslik, hamKel) + '</h2>' +
+        '<h2>' + vurgula(m._en || m.baslik, hamKel) + '</h2>' +
         (m.yazar ? '<button type="button" class="yazar-link" data-yazar="' + esc(m.yazar) + '">' + vurgula(m.yazar, hamKel) + '</button>' : '') +
         '</div>' +
         '<div class="makale-dugme"><a href="' + url + '">' + (yerel ? 'Tam metni oku' : 'Sayıyı aç') + (m.sayfa ? ', s. ' + esc(m.sayfa.split(',')[0]) : '') + '</a></div>' +
@@ -109,10 +109,16 @@
     if (b) { yazar.value = b.dataset.yazar; ciz(true); urlGuncelle(); window.scrollTo({ top: $('arama-form').offsetTop - 10, behavior: 'smooth' }); }
   });
 
-  fetch('makaleler.json').then(function (r) { return r.json(); }).then(function (d) {
+  // İngilizce sitede makale adları İngilizce görünür; arama iki dilde de bulur
+  Promise.all([
+    fetch('makaleler.json').then(function (r) { return r.json(); }),
+    window.kuyetaDil === 'en' ? window.kuyetaAdlar('basliklar.json') : {}
+  ]).then(function (iki) {
+    var d = iki[0], en = iki[1];
     veriler = d.makaleler.map(function (m) {
+      m._en = en[m.baslik];
       m._yazar = norm(m.yazar);
-      m._ara = norm([m.baslik, m.yazar, m.yil, m.donem, m.sayi].join(' '));
+      m._ara = norm([m.baslik, m._en, m.yazar, m.yil, m.donem, m.sayi].join(' '));
       return m;
     });
     var yillar = Array.from(new Set(veriler.map(function (m) { return m.yil; }).filter(Boolean))).sort().reverse();
@@ -190,6 +196,9 @@
         '<strong>Sayı ' + esc(s.sayi) + '</strong><span>' + esc(s.donem + ' ' + s.yil) + '</span></a>';
     }).join('');
     window.kuyetaSeciliKapak();
+    if (window.kuyetaDil === 'en') window.kuyetaIngilizce().then(function (l) { // çevirisi olan sayılar işaretlenir
+      l.forEach(function (m) { var a = kapaklar.querySelector('[data-mag="' + m + '"]'); if (a) a.insertAdjacentHTML('beforeend', '<em class="en-var">In English</em>'); });
+    });
     sayfalar = [];
     d.sayilar.forEach(function (s) {
       s.sayfalar.forEach(function (p) {

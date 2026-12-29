@@ -25,6 +25,7 @@ html[data-bolum="dergi"] [data-bolum]:not([data-bolum="dergi"]),
 html[data-bolum="video"] [data-bolum]:not([data-bolum="video"]),
 html[data-bolum="gorsel"] [data-bolum]:not([data-bolum="gorsel"]){display:none}
 @media (max-width:640px){.arsiv-bas,.arsiv-bolum{padding-left:18px;padding-right:18px}.arsiv-bas .gorsel-sekme{flex-wrap:nowrap;gap:6px}.arsiv-bas .gorsel-sekme a{flex:1 1 auto;justify-content:center;padding:0 6px;font-size:14px;white-space:nowrap}}
+@media (max-width:640px){html[lang="en"] .arsiv-bas .gorsel-sekme a{padding:0 3px;font-size:13px}}
 
 /* Menüde Arşiv: altında Dergi arşivi, Video arşivi, Görsel arşiv */
 .alt-menu{position:relative}

@@ -135,7 +135,7 @@
     'Editör': 'Editor',
     'Redaksiyon': 'Copy-editing',
     'Hukuk Danışmanı': 'Legal Adviser',
-    'Tercüme': 'Translation',
+    'İnternet Düzenleme': 'Internet Editing', 'Web sitesi': 'Website', 'Mizanpaj - Grafik': 'Layout and Graphic Design',
     'Dağıtım Pazarlama': 'Distribution and Marketing',
     'Baskı': 'Printing',
     'Kuşadası Belediyesi': 'Kuşadası Municipality',

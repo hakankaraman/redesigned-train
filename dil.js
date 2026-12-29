@@ -260,9 +260,32 @@
   // Kişilerin ve derginin kendi yazıları: olduğu gibi kalır
   var ATLA = '.atif em,script,style,datalist,mark,.metin,#gor-metin>p:not(.gor-bos),#gor-metin>h3,.makale h2,.yazar-link,.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler li>a,.bul>span,.olaylar li,.h-not,.notlar li label,.video strong,.dil-btn';
   var NITELIK = ['title', 'aria-label', 'placeholder', 'alt'];
+  // Makale, video ve olay adları: karşılıkları ceviri-en/ içindeki listelerden, gerektiğinde yüklenir
+  var LISTE = [['.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler:not([data-asil]) li>a', 'basliklar.json'], ['.video strong,.olaylar li', 'adlar.json']], yuklenen = {};
+  window.kuyetaAdlar = function (dosya) {
+    return yuklenen[dosya] = yuklenen[dosya] || fetch('ceviri-en/' + dosya).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
+  };
+  function adi(n, e) {
+    LISTE.forEach(function (x) {
+      if (!e.closest(x[0])) return;
+      if (e.closest('.olaylar b')) { // "27 Ağustos 1922", "MÖ 27 Ağustos 479"
+        var g = n.data.trim(), mo = /^MÖ /.test(g), y = tarih(g.replace(/^MÖ /, ''));
+        if (y) n.data = y + (mo ? ' BC' : '');
+        return;
+      }
+      window.kuyetaAdlar(x[1]).then(function (d) {
+        var k = n.data.trim(), l = d.olay ? (e.closest('.olaylar') ? d.olay : d.video) : d;
+        if (!has(l, k)) return;
+        n.data = n.data.replace(k, function () { return l[k]; });
+        var kap = e.closest('li,.video'), b = kap && kap.querySelector('[data-dinle],.oynat');
+        if (b) b.setAttribute('aria-label', (b.matches('.oynat') ? 'Play: ' : 'Listen: ') + l[k]);
+      });
+    });
+  }
   function yaziyi(n) {
     var e = n.parentElement;
-    if (!e || !n.data.trim() || e.closest(ATLA)) return;
+    if (!e || !n.data.trim()) return;
+    if (e.closest(ATLA)) return adi(n, e);
     var y = cevir(n.data, !!e.closest('.maarif'));
     if (y !== n.data) n.data = y;
   }

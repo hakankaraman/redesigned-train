@@ -155,6 +155,8 @@
       S.sayfalar.forEach(function (x) { if (x.dergi && x.dergi <= no && no - x.dergi <= fark) { en = x.n; fark = no - x.dergi; } });
       return Math.min(S.sayfalar.length, en + fark);
     }
+    // İngilizce sitede metin Türkçeye çevrilmişse yazı adları da Türkçe kalır
+    $('sk-icindekiler').toggleAttribute('data-asil', metinDil !== 'en');
     $('sk-icindekiler').innerHTML = S.makaleler.length ? '<ol>' + S.makaleler.map(function (m, i) {
       var ilk = parseInt(String(m.sayfa).split(/[,\-.]/)[0], 10);
       return '<li><a' + (ilk ? ' data-n="' + foto(ilk) + '"' : '') + '>' + esc(cev ? cev.makaleler[i] : m.baslik) + '</a><small>' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</small>' + (ilk && !cev ? '<button type="button" class="dinle-yazi" data-dinle="' + i + '" aria-label="Dinle: ' + esc(m.baslik) + '">Dinle</button>' : '') + '</li>';
@@ -176,7 +178,7 @@
     cev = d;
     $('b-dinle').hidden = !!cev; // sesli okuma Türkçe metni okur
     if (cev) kuyetaDinle.kapat();
-    if (!degisti) return metniYaz();
+    if (!degisti) { icindekiler(); return metniYaz(); }
     var acik = document.querySelector('.gor-sekmeler [aria-selected="true"]').dataset.sekme;
     icindekiler();
     if (q) { ara(q, true); sekme(acik); } else metniYaz();

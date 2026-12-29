@@ -313,3 +313,14 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
   .ay-izgara.g-yil{grid-template-columns:repeat(2,minmax(0,1fr))}
   .ay-izgara.g-hafta{grid-auto-rows:auto}
 }
+
+/* Dil tuşu: üst şeridin sağ ucu */
+.dil-btn{flex:0 0 auto;min-height:34px;padding:0 14px;border:1px solid var(--dugme);border-radius:99px;background:var(--dugme);color:#fff;font:500 14px 'Poppins',system-ui,sans-serif;cursor:pointer}
+.dil-btn:hover{border-color:var(--vurgu)}
+.dil-btn .kisa{display:none}
+.zaman-serit .ic:has(.dil-btn){gap:12px}
+@media (max-width:640px){
+  .dil-btn{min-height:32px;padding:0 12px}
+  .dil-btn .uzun{display:none}.dil-btn .kisa{display:inline}
+}
+.kapak .en-var{font-style:normal;font-size:12px;font-weight:500;color:var(--vurgu)}

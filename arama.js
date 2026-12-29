@@ -190,6 +190,9 @@
         '<strong>Sayı ' + esc(s.sayi) + '</strong><span>' + esc(s.donem + ' ' + s.yil) + '</span></a>';
     }).join('');
     window.kuyetaSeciliKapak();
+    if (window.kuyetaDil === 'en') window.kuyetaIngilizce().then(function (l) { // çevirisi olan sayılar işaretlenir
+      l.forEach(function (m) { var a = kapaklar.querySelector('[data-mag="' + m + '"]'); if (a) a.insertAdjacentHTML('beforeend', '<em class="en-var">In English</em>'); });
+    });
     sayfalar = [];
     d.sayilar.forEach(function (s) {
       s.sayfalar.forEach(function (p) {

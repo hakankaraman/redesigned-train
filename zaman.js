@@ -431,7 +431,7 @@
     function ilkGun(y, a) { return (new Date(Date.UTC(y, a, 1)).getUTCDay() + 6) % 7; }
     function gunSayisi(y, a) { return new Date(Date.UTC(y, a + 1, 0)).getUTCDate(); }
     function ciz() {
-      var izgara = kutu.querySelector('.ay-izgara'), notlar = notOku();
+      var izgara = kutu.querySelector('.ay-izgara'), notlar = olayYeri ? {} : notOku();
       izgara.className = 'ay-izgara g-' + gorunum;
       kutu.querySelectorAll('.gorunum button').forEach(function (b) { b.setAttribute('aria-pressed', b.dataset.v === gorunum); });
       var ad = { hafta: 'hafta', ay: 'ay', yil: 'yıl' }[gorunum];
@@ -607,6 +607,8 @@
     kutu.querySelector('.geri').addEventListener('click', function () { kaydir(-1); });
     kutu.querySelector('.ileri').addEventListener('click', function () { kaydir(1); });
     kutu.querySelector('.bugune').addEventListener('click', function () { var s = yerel(Date.now()); git(s.getUTCFullYear(), s.getUTCMonth(), s.getUTCDate()); });
+    // Önemli günler sayfasında not tutulmaz (hakan, 30 Ara 2026); ana sayfadaki notlar ve kayıtlı veriler durur
+    if (olayYeri) [kutu.querySelector('.notlar'), kutu.querySelector('.yedek'), kutu.querySelector('.ay-lejant .l-not').parentNode].forEach(function (x) { x.remove(); });
     ciz(); havaYukle(); olayYukle(ciz);
     anlikHava(gunCiz);
   }

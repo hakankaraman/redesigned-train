@@ -340,19 +340,19 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 .gun-olay ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;font-size:18px;line-height:1.55;color:var(--metin2)}
 .gun-olay li b{display:block;color:var(--metin)}
 @media (min-width:901px){
-  .resim-sol{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:auto auto auto auto 1fr;gap:12px 32px}
-  .resim-sol .gun-resim{grid-column:1;grid-row:1 / span 5}
+  .resim-sol{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;gap:12px 32px}
+  .resim-sol .gun-resim{grid-column:1;grid-row:1 / span 4}
   .resim-sol .ay-bas{grid-column:2;grid-row:1;flex-wrap:wrap}
   .resim-sol .ay-bas .ay-gez,.resim-sol .ay-bas .ay-sec{flex:1 1 100%;justify-content:space-between}
   .resim-sol .ay-izgara{grid-column:2;grid-row:2}
   .resim-sol .ay-lejant{grid-column:2;grid-row:3}
   .resim-sol .ay-gun{grid-column:2;grid-row:4}
-  .resim-sol .yedek{grid-column:2;grid-row:5}
   .resim-sol .g-ay{gap:4px}
   .resim-sol .ay-izgara.g-yil{grid-template-columns:repeat(2,minmax(0,1fr))}
   .resim-sol .y-ay{padding:6px}
   .resim-sol .ay-izgara .gn{font-size:12px;letter-spacing:0}
   .resim-sol .ay-izgara .gun{padding:4px 5px}
 }
-@media (max-width:900px){.resim-sol .gun-resim{order:1}.resim-sol .gun-olay{order:0}.resim-sol .yedek{order:2}}
+/* Telefon: önce günün ve ayın fotoğrafı, sonra takvim, seçili gün ve olayı */
+@media (max-width:900px){.resim-sol .gun-resim{display:contents}.resim-sol .foto-kart,.resim-sol .foto-kart+.foto-kart{order:-1}.resim-sol .gun-olay{order:1}}
 @media (max-width:640px){.gun-olay .olaylar{padding:16px}.gun-olay ul{font-size:16px}}

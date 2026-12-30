@@ -355,9 +355,10 @@ header a>span:first-child{font-size:24px!important}
 .grup-sayfa h1{font-size:40px;line-height:1.1}
 .grup-sayfa h2{margin-top:24px;padding-top:28px;border-top:1px solid var(--cizgi);font-size:28px;scroll-margin-top:12px}
 .grup-sayfa h3{font-size:20px}
-.grup-sayfa ul{padding-left:20px;columns:2;column-gap:32px}
+.grup-sayfa ul{padding-left:20px}
+.grup-sayfa #destekleyenler~ul{columns:2;column-gap:32px}
 .grup-sayfa li{break-inside:avoid;padding:2px 0}
 .kunye div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 20px;padding:10px 0;border-top:1px solid var(--cizgi-ince)}
 .kunye dt{color:var(--soluk)}
 .kunye dd{margin:0}
-@media (max-width:640px){.grup-sayfa{padding:28px 18px 48px}.grup-sayfa ul{columns:1}.kunye div{grid-template-columns:1fr}}
+@media (max-width:640px){.grup-sayfa{padding:28px 18px 48px}.grup-sayfa #destekleyenler~ul{columns:1}.kunye div{grid-template-columns:1fr}}

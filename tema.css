@@ -302,7 +302,7 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 .y-gunler .notlu{background:var(--dugme);color:#fff}
 .y-gunler .bugun{box-shadow:0 0 0 1.5px var(--vurgu)}
 .yedek{display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--soluk)}
-.yedek p{margin:0;text-align:left!important}
+.yedek p{margin:0}
 .yedek p:empty{display:none}
 .yedek .n-bilgi{color:var(--metin)}
 .yedek div{display:flex;flex-wrap:wrap;gap:8px}

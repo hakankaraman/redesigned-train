@@ -356,3 +356,11 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 /* Telefon: önce günün ve ayın fotoğrafı, sonra takvim, seçili gün ve olayı */
 @media (max-width:900px){.resim-sol .gun-resim{display:contents}.resim-sol .foto-kart,.resim-sol .foto-kart+.foto-kart{order:-1}.resim-sol .gun-olay{order:1}}
 @media (max-width:640px){.gun-olay .olaylar{padding:16px}.gun-olay ul{font-size:16px}}
+
+/* Kuyeta işareti (çift kuş): üstte KUYETA yazısının solunda. Maske olduğu için rengi görünüme uyar */
+header a[href="index.html"]{position:relative;padding-left:80px;justify-content:center}
+header a[href="index.html"]::before{content:"";position:absolute;left:0;top:50%;width:66px;aspect-ratio:360/171;transform:translateY(-50%);background:currentColor;-webkit-mask:url(logo/kuyeta-isaret.png) center/contain no-repeat;mask:url(logo/kuyeta-isaret.png) center/contain no-repeat}
+@media (max-width:640px){
+  header a[href="index.html"]{padding-left:60px}
+  header a[href="index.html"]::before{width:50px}
+}

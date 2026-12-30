@@ -2,20 +2,20 @@
 <html lang="tr">
 <head>
 <meta charset="utf-8">
+<script src="dil.js?v=20261230e"></script>
 <script src="arsiv.js"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Arşiv · Kuyeta org test sayfası</title>
+<title>Arşiv · KUYETA</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;1,400&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="site.css?v=20261223zoa">
-<link rel="stylesheet" href="goruntule.css?v=20261223zoa">
-<link rel="stylesheet" href="tema.css?v=20261223zoa">
-<script src="zaman.js?v=20261223zoa"></script>
-<script src="site.js?v=20261223zoa" defer></script>
+<link rel="stylesheet" href="site.css?v=20261230e">
+<link rel="stylesheet" href="goruntule.css?v=20261230e">
+<link rel="stylesheet" href="tema.css?v=20261230i">
+<script src="zaman.js?v=20261230i"></script>
+<script src="site.js?v=20261230e" defer></script>
 </head>
 <body>
-<div class="test-bandi">Test sayfasıdır · içerikler örnektir</div>
 <div style="width: 100%; background: var(--zemin); color: var(--metin); font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 16px; line-height: 1.5">
 
 <header style="border-bottom: 1px solid var(--cizgi); background: var(--yuzey)">
@@ -26,15 +26,22 @@
 </a>
 <button type="button" class="menu-btn" aria-controls="ana-menu" aria-expanded="false"><span aria-hidden="true"></span>Menü</button>
 <nav id="ana-menu" aria-label="Ana menü" style="display: flex; flex-wrap: wrap; gap: 4px 20px; font-weight: 500; font-size: 16px">
+<details class="alt-menu"><summary>Biz Kimiz?</summary>
+<div>
+<a href="grubumuz.html#tarihce">Tarihçe</a>
+<a href="grubumuz.html#misyonumuz">Misyonumuz</a>
+<a href="grubumuz.html#vizyonumuz">Vizyonumuz</a>
+<a href="grubumuz.html#ilkelerimiz">Temel Çalışma İlkelerimiz</a>
+</div></details>
 <a href="guncel.html" style="text-decoration: none; padding: 10px 0">Güncel</a>
 <details class="alt-menu"><summary>Arşiv</summary>
 <div>
 <a href="arsiv.html#dergi" data-bolum-link="dergi">Dergi arşivi</a>
 <a href="arsiv.html#video" data-bolum-link="video">Video arşivi</a>
 <a href="arsiv.html#gorsel" data-bolum-link="gorsel">Görsel arşiv</a>
+<a href="sesli.html">Sesli yazılar</a>
 </div></details>
 <a href="takvim.html" style="text-decoration: none; padding: 10px 0">Önemli günler</a>
-<a href="index.html#grup" style="text-decoration: none; padding: 10px 0">Grubumuz</a>
 <a href="index.html#iletisim" style="text-decoration: none; padding: 10px 0">İletişim</a>
 </nav>
 </div>
@@ -46,6 +53,7 @@
 <a href="arsiv.html#dergi" data-bolum-link="dergi">Dergi arşivi</a>
 <a href="arsiv.html#video" data-bolum-link="video">Video arşivi</a>
 <a href="arsiv.html#gorsel" data-bolum-link="gorsel">Görsel arşiv</a>
+<a href="sesli.html">Sesli yazılar</a>
 </nav>
 </div>
 
@@ -65,7 +73,8 @@
 <div style="max-width: 1200px; margin: 0 auto; padding: 40px 32px 0; display: flex; flex-direction: column; gap: 28px">
 <div style="display: flex; flex-direction: column; gap: 8px">
 <h1 style="margin: 0; font-family: 'Source Serif 4', Georgia, serif; font-size: 40px; line-height: 1.1">Dergi arşivi</h1>
-<p style="margin: 0; color: var(--metin2); font-size: 20px">2003'ten bugüne <span id="toplam">…</span> makale. Bir kelime yazın; başlıkta ya da yazar adında geçen makaleler hemen listelenir. İlk 84 sayıda kelime metnin içinde de aranır.</p>
+<p style="margin: 0; color: var(--metin2); font-size: 20px">2003'ten bugüne <span id="toplam">…</span> özgün makale. Bir kelime yazın; başlıkta ya da yazar adında geçen makaleler hemen listelenir. İlk 142 sayıda kelime metnin içinde de aranır.</p>
+<p class="metin-sayac" style="margin: 0; color: var(--metin2); font-size: 16px">Tam metni sitede olan ilk <strong data-say="sayi">142</strong> sayıda <strong data-say="kelime">1.808.178</strong> kelime, yaklaşık <strong data-say="cumle">134.100</strong> cümle.</p>
 </div>
 
 <form id="arama-form" role="search" style="display: flex; flex-wrap: wrap; gap: 12px">
@@ -75,7 +84,7 @@
 </form>
 
 <section id="ilk-sayilar" aria-labelledby="ilk-baslik" class="ilk-bolum">
-<div class="ilk-ust"><h2 id="ilk-baslik">İlk 84 sayı, tam metin</h2><span>2003 Şubat – 2015 Haziran · bir kapağa tıklayın, sayı hemen altta açılır</span></div>
+<div class="ilk-ust"><h2 id="ilk-baslik">İlk 142 sayı, tam metin</h2><span>2003 Şubat – 2025 Ocak - Şubat - Mart · bir kapağa tıklayın, sayı hemen altta açılır</span></div>
 <div id="ilk-kapaklar" class="ilk-kapaklar"></div>
 </section>
 </div>
@@ -115,6 +124,8 @@
     <button type="button" data-gorunum="yanyana" aria-pressed="false">Yan yana</button>
     <button type="button" data-gorunum="metin" aria-pressed="false">Metin</button>
   </div>
+  <button type="button" id="b-dil" aria-pressed="false" title="Dergi metnini İngilizce göster"><span lang="en">English</span></button>
+  <button type="button" id="b-dinle" title="Bu sayfadan başlayarak sesli oku">Dinle</button>
   <div class="gor-grup gor-sag">
     <a id="b-pdf" class="gor-dugme" target="_blank" rel="noopener" title="Sayının PDF'ini aç (Google Drive)">PDF</a>
     <div class="gor-indir">
@@ -187,7 +198,7 @@
 </aside>
 
 <section aria-label="Sonuçlar" style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
-<div id="ozet" aria-live="polite" style="color: var(--soluk); font-size: 14px">Makaleler yükleniyor…</div>
+<div id="ozet" aria-live="polite" style="color: var(--soluk); font-size: 14px"><span id="mak-say">Makaleler yükleniyor…</span><span id="tam-say"></span></div>
 <div id="sonuclar" style="display: flex; flex-direction: column; gap: 14px"></div>
 <button type="button" id="daha" hidden style="align-self: center; min-height: 48px; padding: 0 24px; border-radius: 6px; border: 2px solid var(--metin); background: transparent; color: var(--metin); font-weight: 500; font-size: 16px">Daha fazla göster</button>
 <div id="ilk-bulunan" aria-live="polite"></div>
@@ -196,7 +207,9 @@
 </div><!-- dergi bölümü -->
 </div>
 </div>
-<script src="goruntule.js?v=20261223zoa"></script>
-<script src="arama.js?v=20261223zoa"></script>
+<script src="dinle.js?v=20261230d"></script>
+<script src="ses.js?v=20261230e"></script>
+<script src="goruntule.js?v=20261230e"></script>
+<script src="arama.js?v=20261230d"></script>
 </body>
 </html>

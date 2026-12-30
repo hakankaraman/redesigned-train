@@ -3,9 +3,12 @@
 
 metinler/<mag>.json dosyalarını ilk-sayilar.json'a (mag sırasıyla) ekler ya da
 günceller; arşiv sayfasındaki "İlk N sayı" yazılarını ve tarih aralığını
-sayı adedine göre yeniler. Her yayından önce çalıştırılır.
+sayı adedine göre, ana sayfa ile arşivdeki makale, kelime ve cümle sayılarını
+metinlere göre (metin_say.py) yeniler. Her yayından önce çalıştırılır.
 """
 import glob, json, os, re
+
+from metin_say import say
 
 KOK = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 yol = lambda *p: os.path.join(KOK, *p)
@@ -46,6 +49,13 @@ degistir('sayi-ozet.js', [
     (r'if \(m >= 3 && m <= 15\) return;.*', f'if ([{mags}].indexOf(m) >= 0) return; // tam metni olan sayılar: okuyucu (ilk-sayilar.js), scripts/yayinla.py yazar'),
     (r'if \(\[[\d,]*\]\.indexOf\(m\) >= 0\) return;.*', f'if ([{mags}].indexOf(m) >= 0) return; // tam metni olan sayılar: okuyucu (ilk-sayilar.js), scripts/yayinla.py yazar'),
 ])
+binlik = lambda x: f'{x:,}'.replace(',', '.')
+kelime, cumle = say(veri['sayilar'])
+makale = len(json.load(open(yol('makaleler.json'), encoding='utf-8'))['makaleler'])
+sayac = {'makale': binlik(makale), 'sayi': n, 'kelime': binlik(kelime), 'cumle': binlik(round(cumle, -2))}
+for dosya in ('index.html', 'arsiv.html'):
+    degistir(dosya, [(rf'(data-say="{ad}">)[^<]*', rf'\g<1>{deger}') for ad, deger in sayac.items()])
+print(f"{sayac['makale']} makale, {sayac['kelime']} kelime, yaklaşık {sayac['cumle']} cümle")
 print(f'{n} sayı yayında: {aralik}')
 
 # Görüntüleyici: küçük resimler (ilk-sayilar/<mag>/k/<n>.jpg) ve kelime konumları (konumlar/<mag>.json)

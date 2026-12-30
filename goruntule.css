@@ -88,6 +88,7 @@
 .gor.tam{position:fixed;inset:0;z-index:60;max-width:none;background:var(--zemin);padding:12px;overflow:auto}
 .gor.tam .gor-govde{height:auto;flex:1}
 
+@media (max-width:1400px){#b-tam span{display:none}}
 /* Telefon ve tablet: kenar çubuğu açılır pencere, yan yana yok */
 @media (max-width:820px){
   .gor{padding:10px 10px 16px}

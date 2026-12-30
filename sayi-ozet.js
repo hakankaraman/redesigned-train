@@ -9,7 +9,7 @@ function kapakYazi(s) {
 window.kapakYazi = kapakYazi;
 (function () {
   var p = new URLSearchParams(location.search), m = parseInt(p.get('m'), 10);
-  if ([3,4,5,6,7,8,9,10,11,12,13,14,15,21,22,23,24,25,27,28,29,30,31,32,33,34,35,36,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93].indexOf(m) >= 0) return; // tam metni olan sayılar: okuyucu (ilk-sayilar.js), scripts/yayinla.py yazar
+  if ([3,4,5,6,7,8,9,10,11,12,13,14,15,21,22,23,24,25,27,28,29,30,31,32,33,34,35,36,38,39,40,41,42,43,44,45,46,47,48,49,50,51,52,53,54,55,56,57,58,59,60,61,62,63,64,65,66,67,68,69,70,71,72,73,74,75,76,77,78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105,106,107,108,109,110,111,112,113,114,115,116,117,118,119,120,121,122,123,124,125,126,127,128,129,130,131,132,133,134,135,136,137,138,139,141,142,143,144,145,146,147,148,149,151,152,155].indexOf(m) >= 0) return; // tam metni olan sayılar: okuyucu (ilk-sayilar.js), scripts/yayinla.py yazar
   window.sayiOzet = true;
   var $ = function (id) { return document.getElementById(id); };
   function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
@@ -24,7 +24,7 @@ window.kapakYazi = kapakYazi;
       var hepsi = v[0].sayilar.slice().sort(sira);
       var s = hepsi.filter(function (x) { return x.mag === m; })[0];
       if (!s) { $('baslik').innerHTML = '<h1 style="margin:0;font-size:40px;line-height:1.1">Sayı bulunamadı</h1><p><a href="arsiv.html">Dergi arşivine dön</a></p>'; return; }
-      document.title = ad(s) + ' · ' + tarih(s) + ' · Kuyeta org test sayfası';
+      document.title = ad(s) + ' · ' + tarih(s) + ' · KUYETA';
       var i = hepsi.indexOf(s), onceki = hepsi[i - 1], sonraki = hepsi[i + 1];
       $('geri').innerHTML = '← Dergi arşivi'; $('geri').href = 'arsiv.html';
       $('baslik').innerHTML = '<h1 style="margin:0;font-size:40px;line-height:1.1">' + esc(ad(s)) + '</h1>' +

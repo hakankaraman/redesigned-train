@@ -66,13 +66,15 @@
     var h = '';
     if (f) {
       h += '<figure><a href="' + esc(f.baglanti || 'arsiv.html#gorsel') + '"><img src="' + esc(f.img) + '" alt="' + esc(f.baslik || 'Kuşadası') + '"></a>' +
-        '<figcaption><strong>' + esc(f.baslik || 'Kuşadası') + (f.tarih ? ', ' + esc(f.tarih) : '') + '</strong>' +
-        (f.kaynak ? esc(f.kaynak) + '. ' : '') + 'Gününüz için arşivimizden seçildi; o gün çekilmiş değildir.</figcaption></figure>';
+        '<figcaption><strong><span>' + esc(f.baslik || 'Kuşadası') + '</span>' + (f.tarih ? ', ' + esc(f.tarih) : '') + '</strong>' +
+        (f.kaynak ? '<span>' + esc(f.kaynak) + '</span>' : '') + '<span>Gününüz için arşivimizden seçildi; o gün çekilmiş değildir.</span></figcaption></figure>';
     }
     h += '<div class="dg-yazi"><h2>' + t[0] + '</h2><p>' + t[1] + '</p>';
     if (s) {
+      // İngilizcede dil.js olayı ceviri-en/adlar.json'dan birebir metinle bulur; sona nokta eklenmez
+      var metin = window.kuyetaDil === 'en' ? s.olay.m : s.olay.m.replace(/\s*\.?\s*$/, '.');
       h += '<div class="dg-olay"><h3>' + (s.uzaklik === 0 ? 'Kuşadası tarihinde sizin gününüz' : 'Kuşadası tarihinde gününüze yakın bir olay') + '</h3>' +
-        '<strong>' + esc(s.olay.t) + '</strong><p>' + esc(s.olay.m.replace(/\s*\.?\s*$/, '.')) + '</p><p class="fark">' + farkYazi(s.olay.yil, y) + '</p></div>';
+        '<ul class="olaylar"><li><b>' + esc(s.olay.t) + '</b><span>' + esc(metin) + '</span></li></ul><p class="fark">' + farkYazi(s.olay.yil, y) + '</p></div>';
     }
     return h + '<a href="takvim.html">Kuşadası takvimindeki bütün önemli günler →</a></div>';
   }

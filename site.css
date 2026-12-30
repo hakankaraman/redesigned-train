@@ -155,9 +155,12 @@ html[data-bolum="gorsel"] [data-bolum]:not([data-bolum="gorsel"]){display:none}
 .sayi-yumpu{width:100%;height:80vh;min-height:480px;border:1px solid var(--cizgi);border-radius:8px;background:var(--kart)}
 @media (max-width:640px){.sayi-kapak{width:180px}}
 
-/* Telefon: iki yana yaslı (blok) metin, daha sıkı dikey boşluklar */
+/* Bütün sitede düz yazı iki yana yaslı (blok); başlıklar, ad listeleri ve kısa etiketler soldan hizalı */
+body p,.metin,main>ul>li,.telif-kutu,.telif-not,footer#iletisim>div:last-child{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+
+/* Telefon: daha sıkı dikey boşluklar */
 @media (max-width:640px){
-  body p,.metin{text-align:justify;hyphens:auto;-webkit-hyphens:auto;line-height:1.5!important}
+  body p,.metin{line-height:1.5!important}
   p[style*="font-size: 18px"],p[style*="font-size:18px"]{font-size:16px!important}
   section[style*="padding: 64px"]{padding-top:24px!important;padding-bottom:24px!important}
   [style*="padding: 56px 32px"]{padding-top:28px!important;padding-bottom:28px!important}
@@ -282,7 +285,7 @@ body .telif-not strong,footer .telif-vurgu{font-weight:600;color:inherit}
 .haber img{width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:4px;background:var(--yer);margin-bottom:4px}
 .haber time{font-size:14px;color:var(--soluk)}
 .haber h3{margin:0;font-size:16px!important;font-weight:500;line-height:1.35}
-.haber p{margin:0;font-size:14px;color:var(--metin2);text-align:left!important}
+.haber p{margin:0;font-size:14px;color:var(--metin2)}
 .gorsel-bolumler{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
 .gorsel-bolum{display:flex;flex-direction:column;gap:6px;text-decoration:none;color:var(--metin)}
 .gorsel-bolum img,.gorsel-bolum .bos-kapak{display:block;width:100%;aspect-ratio:3/2;object-fit:cover;border-radius:6px;background:var(--yer);border:1px solid var(--cizgi)}
@@ -358,7 +361,7 @@ header a>span:first-child{font-size:24px!important}
 .grup-sayfa ul{padding-left:20px}
 .grup-sayfa #destekleyenler~ul{columns:2;column-gap:32px}
 .grup-sayfa li{break-inside:avoid;padding:2px 0}
-.grup-sayfa p,.grup-sayfa li,.grup-sayfa dd{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
+.grup-sayfa dd{text-align:justify;hyphens:auto;-webkit-hyphens:auto}
 .grup-sayfa #destekleyenler~ul li{text-align:left;hyphens:manual;-webkit-hyphens:manual}
 .kunye div{display:grid;grid-template-columns:200px minmax(0,1fr);gap:4px 20px;padding:10px 0;border-top:1px solid var(--cizgi-ince)}
 .kunye dt{color:var(--soluk)}

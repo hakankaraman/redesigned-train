@@ -2,24 +2,26 @@
 document.addEventListener('DOMContentLoaded', function () {
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('ana-menu');
-  var alt = nav && nav.querySelector('.alt-menu');
-  if (alt) {
-    // Bilgisayarda açılan Arşiv menüsü: dışarı tıklayınca ya da Esc ile kapanır
-    var telefon = function () { return btn && getComputedStyle(btn).display !== 'none'; };
-    document.addEventListener('click', function (e) { if (!alt.contains(e.target) && !telefon()) alt.open = false; });
+  var altlar = nav ? [].slice.call(nav.querySelectorAll('.alt-menu')) : [];
+  // Bilgisayarda açılan menüler (Biz Kimiz?, Arşiv): biri açılınca öbürü, dışarı tıklayınca ya da Esc ile hepsi kapanır
+  var telefon = function () { return btn && getComputedStyle(btn).display !== 'none'; };
+  if (altlar.length) document.addEventListener('click', function (e) {
+    if (!telefon()) altlar.forEach(function (alt) { if (!alt.contains(e.target)) alt.open = false; });
+  });
+  altlar.forEach(function (alt) {
     alt.addEventListener('keydown', function (e) {
       if (e.key === 'Escape' && alt.open && !telefon()) { alt.open = false; alt.querySelector('summary').focus(); }
     });
-  }
+  });
   if (btn && nav) {
     btn.addEventListener('click', function () {
       var acik = nav.classList.toggle('acik');
       btn.setAttribute('aria-expanded', acik ? 'true' : 'false');
-      if (alt) alt.open = acik; // telefonda Arşiv'in altındakiler menüyle birlikte görünür
+      altlar.forEach(function (alt) { alt.open = acik; }); // telefonda alt başlıklar menüyle birlikte görünür
     });
     nav.querySelectorAll('a').forEach(function (a) {
       a.addEventListener('click', function () {
-        if (alt) alt.open = false;
+        altlar.forEach(function (alt) { alt.open = false; });
         nav.classList.remove('acik');
         btn.setAttribute('aria-expanded', 'false');
       });

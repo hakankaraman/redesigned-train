@@ -414,7 +414,10 @@
       '<div class="ay-gun-bilgi"></div></section>' +
       '<div class="yedek"><p>Notlar yalnız sizin tarayıcınızda saklanır; tarayıcı verileri temizlenmediği sürece kalır. Ara sıra yedek alın.</p>' +
       '<div><button type="button" class="y-indir">Notları yedekle</button><button type="button" class="y-yukle">Yedekten yükle</button>' +
-      '<input type="file" accept=".json,application/json" hidden></div><p class="n-bilgi" role="status"></p></div><div class="foto-kartlar"></div>';
+      '<input type="file" accept=".json,application/json" hidden></div><p class="n-bilgi" role="status"></p></div>' +
+      '<div class="gun-resim"><section class="gun-olay" aria-label="Kuşadası tarihinde bu gün" hidden></section><div class="foto-kartlar"></div></div>';
+    // Önemli günler sayfasında (.resim-sol) günün olayı da resimlerin yanında, büyük durur
+    var olayYeri = kutu.closest('.resim-sol') ? kutu.querySelector('.gun-olay') : null;
     var form = kutu.querySelector('.notlar form'), liste = kutu.querySelector('.notlar ul'), bilgi = kutu.querySelector('.n-bilgi'), dosya = kutu.querySelector('.yedek input');
     var KAYIT_YOK = 'Not kaydedilemedi: tarayıcı bu sitenin kayıt tutmasına izin vermiyor.';
     function tarih(y, a, g) { return y + '-' + iki(a + 1) + '-' + iki(g); }
@@ -490,12 +493,14 @@
       var bugunMu = g === s.getUTCDate() && ay === s.getUTCMonth() && yil === s.getUTCFullYear();
       kutu.querySelector('.ay-gun-bas').innerHTML = '<h4>' + g + ' ' + AYLAR[ay] + ' ' + yil + ' ' + GUNLER[new Date(Date.UTC(yil, ay, g)).getUTCDay()] + '</h4>' +
         (b.tt ? '<p class="t-ad">' + b.tt[1] + '</p>' : '');
+      var olay = b.o ? '<div class="olaylar"><h5>Kuşadası tarihinde bu gün</h5><ul>' + b.o.map(function (x) {
+        return '<li><b>' + esc(x.t) + '</b> ' + esc(x.m) + '</li>'; }).join('') + '</ul></div>' : '';
       kutu.querySelector('.ay-gun-bilgi').innerHTML =
         '<p class="gok">' + aySvg(b.d, 18, '') + '<span>' + (b.e ? b.e.ad + ' ' + saatYaz(b.e.t) : evreAdi(b.d)) + '</span><span>Gün doğumu ' + saatYaz(b.gs.dogus) + '</span><span>Gün batımı ' + saatYaz(b.gs.batis) + '</span>' +
         (!bugunMu && b.h ? '<span>' + kucukHava(b.h.k) + (HAVA_AD[b.h.k] || '') + ' ' + derece(b.h.mx) + ' / ' + derece(b.h.mn) + '</span>' : '') + '</p>' +
         (bugunMu && anlikYazi() ? '<dl>' + anlikYazi() + '</dl>' : '') +
-        (b.o ? '<div class="olaylar"><h5>Kuşadası tarihinde bu gün</h5><ul>' + b.o.map(function (x) {
-          return '<li><b>' + esc(x.t) + '</b> ' + esc(x.m) + '</li>'; }).join('') + '</ul></div>' : '');
+        (olayYeri ? '' : olay);
+      if (olayYeri) { olayYeri.hidden = !olay; olayYeri.innerHTML = olay; }
     }
     function notCiz() {
       var l = notOku()[tarihS(secili)] || [];

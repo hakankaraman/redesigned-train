@@ -324,3 +324,43 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
   .dil-btn .uzun{display:none}.dil-btn .kisa{display:inline}
 }
 .kapak .en-var{font-style:normal;font-size:12px;font-weight:500;color:var(--vurgu)}
+
+/* Önemli günler sayfası (takvim.html): günün resmi, olayı ve ayın resmi solda büyük; takvim sağda dar sütunda.
+   Ana sayfadaki takvimde .gun-resim yok sayılır, düzen eskisi gibidir */
+.gun-resim{display:contents}
+.resim-sol .gun-resim{display:flex;flex-direction:column;gap:24px;min-width:0}
+.resim-sol .foto-kartlar{display:contents}
+.resim-sol .foto-kart{order:1}
+.resim-sol .gun-olay{order:2}
+.resim-sol .foto-kart+.foto-kart{order:3}
+.resim-sol .foto-kart h4{font-size:20px}
+.resim-sol .foto-kart img,.resim-sol .foto-bos{aspect-ratio:3/2}
+.gun-olay .olaylar{background:var(--yuzey);border:1px solid var(--cizgi);border-left:4px solid var(--vurgu);border-radius:10px;padding:20px 24px}
+.gun-olay h5{margin:0 0 10px;font-size:16px;color:var(--vurgu)}
+.gun-olay ul{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:14px;font-size:18px;line-height:1.55;color:var(--metin2)}
+.gun-olay li b{display:block;color:var(--metin)}
+@media (min-width:901px){
+  .resim-sol{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);grid-template-rows:auto auto auto 1fr;gap:12px 32px}
+  .resim-sol .gun-resim{grid-column:1;grid-row:1 / span 4}
+  .resim-sol .ay-bas{grid-column:2;grid-row:1;flex-wrap:wrap}
+  .resim-sol .ay-bas .ay-gez,.resim-sol .ay-bas .ay-sec{flex:1 1 100%;justify-content:space-between}
+  .resim-sol .ay-izgara{grid-column:2;grid-row:2}
+  .resim-sol .ay-lejant{grid-column:2;grid-row:3}
+  .resim-sol .ay-gun{grid-column:2;grid-row:4}
+  .resim-sol .g-ay{gap:4px}
+  .resim-sol .ay-izgara.g-yil{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .resim-sol .y-ay{padding:6px}
+  .resim-sol .ay-izgara .gn{font-size:12px;letter-spacing:0}
+  .resim-sol .ay-izgara .gun{padding:4px 5px}
+}
+/* Telefon: önce günün ve ayın fotoğrafı, sonra takvim, seçili gün ve olayı */
+@media (max-width:900px){.resim-sol .gun-resim{display:contents}.resim-sol .foto-kart,.resim-sol .foto-kart+.foto-kart{order:-1}.resim-sol .gun-olay{order:1}}
+@media (max-width:640px){.gun-olay .olaylar{padding:16px}.gun-olay ul{font-size:16px}}
+
+/* Kuyeta işareti (çift kuş): üstte KUYETA yazısının solunda. Maske olduğu için rengi görünüme uyar */
+header a[href="index.html"]{position:relative;padding-left:80px;justify-content:center}
+header a[href="index.html"]::before{content:"";position:absolute;left:0;top:50%;width:66px;aspect-ratio:360/171;transform:translateY(-50%);background:currentColor;-webkit-mask:url(logo/kuyeta-isaret.png) center/contain no-repeat;mask:url(logo/kuyeta-isaret.png) center/contain no-repeat}
+@media (max-width:640px){
+  header a[href="index.html"]{padding-left:60px}
+  header a[href="index.html"]::before{width:50px}
+}

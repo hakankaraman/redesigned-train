@@ -367,3 +367,14 @@ header a>span:first-child{font-size:24px!important}
 .kunye dt{color:var(--soluk)}
 .kunye dd{margin:0}
 @media (max-width:640px){.grup-sayfa{padding:28px 18px 48px}.grup-sayfa #destekleyenler~ul{columns:1}.kunye div{grid-template-columns:1fr}}
+
+/* Sesli yazılar (sesli.html, ses.js) */
+.sesli-liste{display:flex;flex-direction:column;gap:16px}
+.sesli{border:1px solid var(--cizgi);border-radius:8px;background:var(--kart);padding:16px 20px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:16px}
+.sesli.secili{border-color:var(--vurgu)}
+.sesli h2{margin:0;font-family:'Source Serif 4',Georgia,serif;font-size:22px;line-height:1.25}
+.sesli p{margin:0;font-size:14px;color:var(--soluk)}
+.sesli audio{width:100%;height:44px}
+.sesli-bag{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px}
+.sesli-bag a{padding:6px 0}
+.sesli-kaynak{border-top:1px solid var(--cizgi);padding-top:20px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--metin2)}

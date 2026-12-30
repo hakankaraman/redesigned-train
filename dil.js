@@ -208,6 +208,12 @@
     'Rıza Saraç Ailesi': 'The Rıza Saraç Family',
     'Grubumuz, künye ve destekleyenler': 'Our group, imprint and supporters',
 
+    // sesli yazılar
+    'Sesli yazılar': 'Audio articles', 'Dergiden seçilmiş yazıları dinleyin. Dosyaları telefonunuza indirip internetsiz de dinleyebilirsiniz.': 'Listen to selected articles from the magazine, read in Turkish. You can also download the files and listen offline.',
+    'Yazılar yükleniyor…': 'Loading articles…', 'Dergide oku': 'Read in the magazine', 'Ses listesi yüklenemedi. Sayfayı yenileyin.': 'The audio list could not be loaded. Please refresh the page.',
+    'Sesin kaynağı': 'About the voice', 'Yazıları bilgisayar sesi okur; özel adlarda ve sayılarda söyleyiş hataları olabilir. Doğrusu için dergideki metne bakın.': 'The articles are read by a computer voice; names and numbers may be mispronounced. Please check the magazine text.',
+    'Ses:': 'Voice:', '. Ses kayıtları:': '. Recordings:', '. Ses dosyaları ticari amaçla kullanılamaz. Yazıların telif hakkı yazarlarına ve KUYETA\'ya aittir.': '. The audio files may not be used commercially. The articles are the copyright of their authors and KUYETA.',
+
     // telif sayfası
     'Bu sitedeki dergi metinleri, makaleler, fotoğraflar, kapaklar, haritalar, dizinler ve videolar KUYETA (Kuşadası Yerel Tarih Araştırmaları Grubu) ile yazarlarına ve fotoğraf sahiplerine aittir. Tüm hakları saklıdır.': 'The magazine texts, articles, photographs, covers, maps, indexes and videos on this site belong to KUYETA (Kuşadası Local History Research Group), its authors and the owners of the photographs. All rights reserved.',
     'Önemli:': 'Important:', "Yazarlarımızın ve KUYETA'nın yazıları, fotoğrafları ve görselleri": 'The articles, photographs and images of our authors and KUYETA', 'izinsiz kopyalanamaz, çoğaltılamaz, başka bir sitede, yayında veya sosyal medyada yayımlanamaz.': 'may not be copied, reproduced or published on another site, in print or on social media without permission.', 'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için': 'Short extracts may be copied if the source is given. For permission:',
@@ -278,6 +284,7 @@
     [/^“(.+)” (\d+) sayfada, (\d+) kez geçiyor\.$/, function (m) { return '“' + m[1] + '”: ' + cogul(m[3], 'match', 'matches') + ' on ' + cogul(m[2], 'page', 'pages') + '.'; }],
     [/^“(.+)” bu sayıda bulunamadı\.$/, function (m) { return '“' + m[1] + '” was not found in this issue.'; }],
     [/^Bütün sayı \((\d+) sayfa\)$/, function (m) { return 'Whole issue (' + cogul(m[1], 'page', 'pages') + ')'; }],
+    [/^İndir \((\d+),(\d) MB\)$/, function (m) { return 'Download (' + m[1] + '.' + m[2] + ' MB)'; }],
     [/^Dinle: (.+)$/, function (m) { return 'Listen: ' + m[1]; }],
     [/^Oynat: (.+)$/, function (m) { return 'Play: ' + m[1]; }],
     [/^(.+) dergi okuyucu$/, function (m) { return c(m[1]) + ' magazine reader'; }],
@@ -342,10 +349,10 @@
   window.kuyetaCevir = function (s) { return cevir(s); };
 
   // Kişilerin ve derginin kendi yazıları: olduğu gibi kalır
-  var ATLA = '.atif em,script,style,datalist,mark,.metin,#gor-metin>p:not(.gor-bos),#gor-metin>h3,.makale h2,.yazar-link,.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler li>a,.bul>span,.olaylar li,.h-not,.notlar li label,.video strong,.dil-btn';
+  var ATLA = '.sesli h2,.sesli p>span:first-child,.atif em,script,style,datalist,mark,.metin,#gor-metin>p:not(.gor-bos),#gor-metin>h3,.makale h2,.yazar-link,.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler li>a,.bul>span,.olaylar li,.h-not,.notlar li label,.video strong,.dil-btn';
   var NITELIK = ['title', 'aria-label', 'placeholder', 'alt'];
   // Makale, video ve olay adları: karşılıkları ceviri-en/ içindeki listelerden, gerektiğinde yüklenir
-  var LISTE = [['.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler:not([data-asil]) li>a', 'basliklar.json'], ['.video strong,.olaylar li', 'adlar.json']], yuklenen = {};
+  var LISTE = [['.sesli h2,.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler:not([data-asil]) li>a', 'basliklar.json'], ['.video strong,.olaylar li', 'adlar.json']], yuklenen = {};
   window.kuyetaAdlar = function (dosya) {
     return yuklenen[dosya] = yuklenen[dosya] || fetch('ceviri-en/' + dosya).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
   };

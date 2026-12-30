@@ -154,6 +154,7 @@
       var hedef = ilk ? ' href="#s' + foto(ilk) + '"' : '';
       return '<li><a' + hedef + '>' + esc(m.baslik) + '</a> <span style="color:var(--soluk)">· ' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</span>' + (ilk ? ' <button type="button" class="dinle-yazi" data-dinle="' + mi + '" aria-label="Dinle: ' + esc(m.baslik) + '">Dinle</button>' : '') + '</li>';
     }).join('') + '</ol></section>' : '';
+    if (window.kuyetaSes) kuyetaSes.isaretle($('icindekiler'), s);
     $('icindekiler').insertAdjacentHTML('beforeend', '<p class="atif"><strong>Nasıl kaynak gösterilir:</strong> Yazar, "Yazı başlığı", ' + esc(window.kuyetaKaynak) + ', s. … , ' + esc(location.href.split(/[?#]/)[0]) + '?m=' + esc(s.mag) + '. Kısa alıntılar kaynak gösterilerek serbesttir; tamamını çoğaltmak için <a href="telif.html">izin gerekir</a>.</p>');
     $('sayfa-nav').innerHTML = s.sayfalar.map(function (x) { return '<a href="#s' + x.n + '" aria-label="Fotoğraf ' + x.n + '">' + x.n + '</a>'; }).join('');
     $('sayfalar').innerHTML = s.sayfalar.map(function (x) {

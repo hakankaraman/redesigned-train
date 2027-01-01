@@ -74,3 +74,7 @@ if eksik and shutil.which('tesseract'):
     subprocess.run([sys.executable, yol('scripts', 'kelime_konumlari.py')] + eksik, check=True)
 elif eksik:
     print('UYARI: tesseract yok, kelime konumları eksik:', ' '.join(eksik))
+
+# Sayı okuma sayfası için sayı sayı dosyalar (sayi-metin/)
+from sayilari_bol import bol
+print(f'sayi-metin/: {bol()} sayı ayrı dosyaya yazıldı')

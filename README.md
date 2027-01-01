@@ -15,3 +15,4 @@ Kuyeta web sitesinin test sürümü (düz HTML). GitHub Pages ile yayınlanır.
 - ilk-sayilar.html / sayi.html / ilk-sayilar.js: ilk 13 sayının (2003 Sayı 1-2, 2008 Sayı 3-13) sayfa fotoğrafları ve OCR ile çıkarılmış tam metni
 - ilk-sayilar.json + ilk-sayilar/: bu sayıların verisi ve sayfa görselleri (kaynak: kuyeta.org'daki Google Drive PDF'leri)
 - ceviri-en/: sayıların İngilizce çevirisi (scripts/ceviri_kur.py üretir ve Türkçesiyle karşılaştırır); sayi.html?m=<mag>&dil=en ile okunur
+- sayi-metin/: ilk-sayilar.json'un sayı sayı bölünmüşü (<mag>.json) ve künye dizini (dizin.json). sayi.html yalnız bunları yükler, böylece her sayfa küçük kalır ve Google metni okuyabilir (Google bir dosyanın ilk 15 MB'ını okur). scripts/sayilari_bol.py yazar; yayinla.py sonunda ve yayında çalışır. Tam metin arama ilk-sayilar.json'u kullanmaya devam eder

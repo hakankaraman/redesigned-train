@@ -28,6 +28,8 @@ jobs:
         run: python3 scripts/videolari_cek.py videolar.json
       - name: Görsel arşivi ve haberleri listele
         run: python3 scripts/icerik_listele.py
+      - name: Sayı metinlerini sayı sayı dosyalara böl
+        run: python3 scripts/sayilari_bol.py
       - name: Önemli günler listesini sayfaya yaz
         run: python3 scripts/onemli_gunler_sayfa.py
       - name: Site haritasını yaz (kuyeta.org adresleriyle)

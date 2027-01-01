@@ -91,7 +91,7 @@
     setTimeout(function () { scrollTo(0, gor.getBoundingClientRect().top + scrollY - 4); gor.focus({ preventScroll: true }); }, 0);
   }
   function kapat() {
-    gor.hidden = true; S = null; kuyetaDinle.kapat(); seciliKapak();
+    gor.hidden = true; S = null; seciliKapak();
     document.title = baslik0;
   }
   function seciliKapak() {
@@ -159,9 +159,8 @@
     $('sk-icindekiler').toggleAttribute('data-asil', metinDil !== 'en');
     $('sk-icindekiler').innerHTML = S.makaleler.length ? '<ol>' + S.makaleler.map(function (m, i) {
       var ilk = parseInt(String(m.sayfa).split(/[,\-.]/)[0], 10);
-      return '<li><a' + (ilk ? ' data-n="' + foto(ilk) + '"' : '') + '>' + esc(cev ? cev.makaleler[i] : m.baslik) + '</a><small>' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</small>' + (ilk && !cev ? '<button type="button" class="dinle-yazi" data-dinle="' + i + '" aria-label="Dinle: ' + esc(m.baslik) + '">Dinle</button>' : '') + '</li>';
+      return '<li><a' + (ilk ? ' data-n="' + foto(ilk) + '"' : '') + '>' + esc(cev ? cev.makaleler[i] : m.baslik) + '</a><small>' + esc(m.yazar) + (m.sayfa ? ' · s. ' + esc(m.sayfa) : '') + '</small></li>';
     }).join('') + '</ol>' : '<p class="gor-bos">Bu sayının içindekiler listesi yok.</p>';
-    if (window.kuyetaSes && !cev) kuyetaSes.isaretle($('sk-icindekiler'), S);
   }
 
   // ---------- metnin dili ----------
@@ -177,8 +176,6 @@
   function dilGoster(d) {
     var degisti = cev !== d;
     cev = d;
-    $('b-dinle').hidden = !!cev; // sesli okuma Türkçe metni okur
-    if (cev) kuyetaDinle.kapat();
     if (!degisti) { icindekiler(); return metniYaz(); }
     var acik = document.querySelector('.gor-sekmeler [aria-selected="true"]').dataset.sekme;
     icindekiler();
@@ -252,19 +249,7 @@
     $('gor-metin').scrollTop = 0;
     var m = $('gor-metin').querySelector('mark');
     if (m && gorunum !== 'goruntu') icineKaydir($('gor-metin'), m, true);
-    kuyetaDinle.yenilendi(S, sira);
   }
-  // ---------- sesli okuma (dinle.js) ----------
-  function dinleKaynagi() {
-    var kutu = $('gor-metin');
-    if (!kutu.offsetParent) gorunumSec(dar.matches ? 'metin' : 'yanyana'); // okunan cümle görünsün
-    return {
-      sayi: S,
-      goster: function (i) { if (i !== sira) git(i); return kutu.querySelectorAll('.metin-ust ~ h3, .metin-ust ~ p:not(.gor-bos)'); },
-      kap: function () { return kutu; }
-    };
-  }
-  $('b-dinle').addEventListener('click', function () { kuyetaDinle.sayfadan(dinleKaynagi(), sira); });
   function sayfaMetni(p) { return metni(p).map(function (t) { return t.replace(/^# /, ''); }).join('\n\n'); }
   function kaynak(p) {
     return kuyetaCevir('Kaynak: ') + 'Kuşadası Yerel Tarih (KUYETA), ' + kuyetaCevir(etiket()) + (p ? ', ' + kuyetaCevir('sayfa ' + p.n) : '') + (cev ? ' (English translation)' : '') + '. ' + location.origin + location.pathname.replace(/[^/]*$/, '') +
@@ -510,8 +495,6 @@
   if (dar.matches) yanAc(false);
   $('b-yan').addEventListener('click', function () { yanAc($('gor-yan').hidden); });
   $('gor-yan').addEventListener('click', function (e) {
-    var d = e.target.closest('[data-dinle]');
-    if (d) { if (dar.matches) yanAc(false); kuyetaDinle.yazidan(dinleKaynagi(), +d.dataset.dinle); return; }
     var t = e.target.closest('[data-i],[data-n]');
     if (!t) return;
     if (t.dataset.n) git(+t.dataset.n - 1); else git(+t.dataset.i, t.classList.contains('gor-bul'));

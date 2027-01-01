@@ -29,7 +29,6 @@ SAYFALAR = [
     ("onemli-gunler.html", "onemli-gunler.html", "0.8"),
     ("arsiv.html", "arsiv.html", "0.9"),
     ("ilk-sayilar.html", "ilk-sayilar.html", "0.6"),
-    ("sesli.html", "sesli.html", "0.6"),
     ("grubumuz.html", "grubumuz.html", "0.6"),
     ("telif.html", "telif.html", "0.3"),
 ]

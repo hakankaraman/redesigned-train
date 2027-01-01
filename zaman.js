@@ -501,7 +501,8 @@
         '<p class="gok">' + aySvg(b.d, 18, '') + '<span>' + (b.e ? b.e.ad + ' ' + saatYaz(b.e.t) : evreAdi(b.d)) + '</span><span>Gün doğumu ' + saatYaz(b.gs.dogus) + '</span><span>Gün batımı ' + saatYaz(b.gs.batis) + '</span>' +
         (!bugunMu && b.h ? '<span>' + kucukHava(b.h.k) + (HAVA_AD[b.h.k] || '') + ' ' + derece(b.h.mx) + ' / ' + derece(b.h.mn) + '</span>' : '') + '</p>' +
         (bugunMu && anlikYazi() ? '<dl>' + anlikYazi() + '</dl>' : '') +
-        (olayYeri ? '' : olay);
+        (olayYeri ? '' : olay) +
+        '<p class="dg-link"><a href="' + KOK + 'dogum-gunu.html">Doğum gününüzde Kuşadası →</a></p>';
       if (olayYeri) { olayYeri.hidden = !olay; olayYeri.innerHTML = olay; }
     }
     function notCiz() {

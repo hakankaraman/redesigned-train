@@ -35,6 +35,22 @@
     'Pazartesi': 'Monday', 'Salı': 'Tuesday', 'Çarşamba': 'Wednesday', 'Perşembe': 'Thursday', 'Cuma': 'Friday', 'Cumartesi': 'Saturday', 'Pazar': 'Sunday' };
 
   var SOZ = {
+    // doğum günü sayfası
+    'Doğum gününde Kuşadası': 'Kuşadası on your birthday', 'Doğum gününüzde Kuşadası': 'Kuşadası on your birthday',
+    'Doğum tarihinizi yazın; o günlerde Kuşadası tarihinde ne olduğunu ve gününüz için arşivimizden seçtiğimiz fotoğrafı görün.': 'Enter your date of birth to see what happened in Kuşadası around that day, with a photograph chosen for you from our archive.',
+    'Gün': 'Day', 'Seçin': 'Select', 'Günümü göster': 'Show my day', 'Doğum günü tebriği': 'Birthday greeting',
+    'Yazdığınız tarih kaydedilmez ve hiçbir yere gönderilmez.': 'The date you enter is not saved or sent anywhere.',
+    'Gün, ay ve yılı yazın.': 'Enter the day, month and year.', 'Yılı dört haneli yazın, örneğin 1975.': 'Enter the year with four digits, for example 1975.',
+    'Böyle bir tarih yok, günü ve ayı kontrol edin.': 'There is no such date. Check the day and month.', 'Bu tarih henüz gelmedi, yılı kontrol edin.': 'This date has not come yet. Check the year.',
+    'Kayıtlar yüklenemedi, biraz sonra yeniden deneyin.': 'The records could not be loaded. Please try again in a little while.',
+    'Gününüz için arşivimizden seçildi; o gün çekilmiş değildir.': 'Chosen from our archive for your day; it was not taken on that date.',
+    'Doğum gününüz kutlu olsun!': 'Happy birthday!', 'İyi ki doğdunuz!': 'Glad you were born!', 'Hoş geldin bebek!': 'Welcome, baby!',
+    'Bugün doğdu; Kuşadası’ndan sağlıklı, mutlu bir ömür dileriz.': 'Born today. Kuşadası wishes you a long, healthy and happy life.',
+    'Kuşadası’ndan sağlıklı, mutlu yıllar dileriz.': 'Kuşadası wishes you many healthy, happy years.',
+    'Doğum gününüz yarın. Şimdiden kutlar, Kuşadası’ndan sağlıklı, mutlu yıllar dileriz.': 'Your birthday is tomorrow. Kuşadası wishes you many healthy, happy years.',
+    'Kuşadası tarihinde sizin gününüz': 'Your day in the history of Kuşadası', 'Kuşadası tarihinde gününüze yakın bir olay': 'An event close to your day in the history of Kuşadası',
+    'Sizin doğduğunuz yıl.': 'The year you were born.', 'Kuşadası takvimindeki bütün önemli günler': 'All important days in the Kuşadası calendar',
+
     // başlık, menü, altbilgi
     'Kuşadası Yerel Tarih Araştırmaları Grubu': 'Kuşadası Local History Research Group',
     'Kuşadası Yerel Tarih': 'Kuşadası Local History',
@@ -255,6 +271,10 @@
     return s.replace(/[A-Za-zÇĞİÖŞÜçğıöşü]+/g, function (w) { return AY[w]; });
   }
   var KALIP = [
+    [/^Bugün (\d+) yaşındasınız\. (.+)$/, function (m) { return 'You are ' + m[1] + ' today. ' + c(m[2]); }],
+    [/^Doğum gününüze (\d+) gün var\. Şimdiden kutlar, (.+)$/, function (m) { return m[1] + ' days until your birthday. ' + c(m[2]); }],
+    [/^Siz doğmadan (\d+) yıl önce\.$/, function (m) { return cogul(m[1], 'year', 'years') + ' before you were born.'; }],
+    [/^Siz (\d+) yaşınızdayken\.$/, function (m) { return 'When you were ' + m[1] + '.'; }],
     [/^\d{1,3}(?:\.\d{3})+$/, function (m) { return say(m[0]); }],
     [/^← (.+)$/, function (m) { return '← ' + c(m[1]); }],
     [/^(.+) →$/, function (m) { return c(m[1]) + ' →'; }],

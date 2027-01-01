@@ -54,7 +54,8 @@
     'Arşivde ara': 'Search the archive', 'Makale, yazar, konu, yer…': 'Article, author, subject, place…', 'Ara': 'Search', 'Arama': 'Search',
     'Arşivde': 'The archive holds', 'özgün makale. Tam metni sitede olan ilk': 'original articles. The first', 'sayıda': 'issues, with full text on this site, contain', 'kelime, yaklaşık': 'words in about', 'cümle.': 'sentences.',
     'Tam metni sitede olan ilk': 'The first',
-    'Tüm haberler →': 'All news →', 'Kuşadası ajandası': 'Kuşadası calendar', 'Takvim sayfası →': 'Calendar page →', 'Tüm görseller →': 'All pictures →', 'Son sayılar': 'Latest issues',
+    'Tüm haberler →': 'All news →', 'Kuşadası ajandası': 'Kuşadası calendar', 'Takvim sayfası →': 'Calendar page →', 'Önemli günler sayfası →': 'Important days page →', 'Kuşadası tarihinde önemli günler': 'Important days in Kuşadası history', 'Yıl boyunca önemli günler': 'Important days through the year',
+    'Kuşadası yerel tarihinde bugün ve yıl boyunca hangi gün ne oldu. Takvimde bir güne basınca o günün olayları açılır; yılın bütün önemli günleri aşağıda ay ay sıralı.': 'What happened on which day in Kuşadası local history, today and all year round. Tap a day in the calendar to see its events; all the important days of the year are listed below, month by month.', 'Tüm görseller →': 'All pictures →', 'Son sayılar': 'Latest issues',
     'Video kanalımız': 'Our video channel', 'Tüm videolar →': 'All videos →',
 
     // haberler, görseller, videolar

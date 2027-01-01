@@ -189,7 +189,7 @@
     var serit = document.createElement('div');
     serit.className = 'zaman-serit';
     serit.innerHTML = '<div class="ic"><span class="tarih"></span><span class="saat" aria-label="Kuşadası saati"></span>' +
-      '<a class="ay" href="' + KOK + 'takvim.html"></a>' +
+      '<a class="ay" href="' + KOK + 'onemli-gunler.html"></a>' +
       '<span class="sayac" title="Sitenin okuyucu sayısı" hidden></span>' +
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');

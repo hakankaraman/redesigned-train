@@ -1,4 +1,5 @@
 // Telefonda menüyü aç / kapat
+var KUYETA_KOK = (document.currentScript && document.currentScript.src || '').replace(/site\.js[^\/]*$/, '');
 document.addEventListener('DOMContentLoaded', function () {
   var btn = document.querySelector('.menu-btn');
   var nav = document.getElementById('ana-menu');
@@ -57,7 +58,7 @@ document.addEventListener('DOMContentLoaded', function () {
     if (document.querySelector('footer') || document.querySelector('.telif-not')) return;
     var f = document.createElement('footer');
     f.className = 'telif-not';
-    f.innerHTML = '<strong>© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz. Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a></strong> Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur. <a href="telif.html">Telif ve kullanım koşulları</a>';
+    f.innerHTML = '<strong>© 2003–2027 KUYETA ve yazarları. Tüm hakları saklıdır. Yazılar ve görseller izinsiz kopyalanamaz, çoğaltılamaz. Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a></strong> Metin ve görseller 5846 sayılı Fikir ve Sanat Eserleri Kanunu ile korunur. <a href="' + KUYETA_KOK + 'telif.html">Telif ve kullanım koşulları</a>';
     document.body.appendChild(f);
   }
 
@@ -94,12 +95,12 @@ document.addEventListener('DOMContentLoaded', function () {
     k.setAttribute('role', 'note');
     k.innerHTML = '<strong>Telif uyarısı:</strong> Bu dergideki yazılar, fotoğraflar ve görseller yazarlarımızın ve KUYETA\'nın telif hakkı altındadır. ' +
       '<strong>İzinsiz kopyalanamaz, çoğaltılamaz, başka bir yerde yayımlanamaz.</strong> ' +
-      'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a> · <a href="telif.html">Koşullar</a>';
+      'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a> · <a href="' + KUYETA_KOK + 'telif.html">Koşullar</a>';
     if (window.kuyetaDil === 'en') {
       k.lang = 'en';
       k.innerHTML = '<strong>Copyright notice:</strong> The articles, photographs and images in this magazine are the copyright of our authors and KUYETA. ' +
         '<strong>They may not be copied, reproduced or published elsewhere without permission.</strong> ' +
-        'Short extracts may be copied if the source is given. For permission: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a> · <a href="telif.html">Terms</a>';
+        'Short extracts may be copied if the source is given. For permission: <a href="mailto:kuyeta@kuyeta.org">kuyeta@kuyeta.org</a> · <a href="' + KUYETA_KOK + 'telif.html">Terms</a>';
     }
     main.insertBefore(k, main.firstChild);
   }

@@ -28,8 +28,19 @@ jobs:
         run: python3 scripts/videolari_cek.py videolar.json
       - name: Görsel arşivi ve haberleri listele
         run: python3 scripts/icerik_listele.py
+      - name: Sayı metinlerini sayı sayı dosyalara böl
+        run: python3 scripts/sayilari_bol.py
+      - name: Önemli günler listesini sayfaya yaz
+        run: python3 scripts/onemli_gunler_sayfa.py
+      - name: Site haritasını yaz (kuyeta.org adresleriyle)
+        run: python3 scripts/site_haritasi.py --taban https://kuyeta.org/
       - name: Setup Pages
+        id: pages
         uses: actions/configure-pages@v5
+      # Test adresinde (github.io) sayfalar Google'a kapalı kalır; site kuyeta.org'da yayınlanınca açılır
+      - name: Sayfaları Google'a aç (yalnız kuyeta.org'da)
+        if: steps.pages.outputs.host == 'kuyeta.org' || steps.pages.outputs.host == 'www.kuyeta.org'
+        run: python3 scripts/site_haritasi.py --taban https://kuyeta.org/ --dizine-ac
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

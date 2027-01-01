@@ -24,7 +24,20 @@
   function etiket(s) { return 'Sayı ' + s.sayi + ' · ' + s.donem + ' ' + s.yil; }
 
   if (window.sayiOzet && !$('kapaklar')) return;
-  fetch('ilk-sayilar.json').then(function (r) { return r.json(); }).then(function (d) {
+  var json = function (r) { if (!r.ok) throw new Error(r.status); return r.json(); };
+  // Kapak listesi ve tam metin arama bütün sayıları ister (ilk-sayilar.json). Okuyucu yalnız açılan sayıyı
+  // ve künye dizinini yükler (sayi-metin/, scripts/sayilari_bol.py): dosya küçük kalır, Google metni okur.
+  function okuyucuVerisi() {
+    var m0 = +new URLSearchParams(location.search).get('m');
+    return fetch('sayi-metin/dizin.json').then(json).then(function (d) {
+      var x = d.sayilar.filter(function (y) { return y.mag === m0; })[0] || d.sayilar[0];
+      return fetch('sayi-metin/' + x.mag + '.json').then(json).then(function (tam) {
+        d.sayilar[d.sayilar.indexOf(x)] = tam;
+        return d;
+      });
+    });
+  }
+  ($('kapaklar') ? fetch('ilk-sayilar.json').then(json) : okuyucuVerisi()).then(function (d) {
     if ($('kapaklar')) return liste(d.sayilar);
     // İngilizce çeviri (scripts/ceviri_kur.py üretir): ceviri-en/liste.json çevrilmiş sayılar, ceviri-en/<mag>.json metin
     var u = new URLSearchParams(location.search), m = u.get('m') || d.sayilar[0].mag;

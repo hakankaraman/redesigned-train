@@ -189,7 +189,7 @@
     var serit = document.createElement('div');
     serit.className = 'zaman-serit';
     serit.innerHTML = '<div class="ic"><span class="tarih"></span><span class="saat" aria-label="Kuşadası saati"></span>' +
-      '<a class="ay" href="' + KOK + 'takvim.html"></a>' +
+      '<a class="ay" href="' + KOK + 'onemli-gunler.html"></a>' +
       '<span class="sayac" title="Sitenin okuyucu sayısı" hidden></span>' +
       '<button type="button" class="tema-btn"></button></div>';
     var bant = document.querySelector('.test-bandi');
@@ -400,6 +400,8 @@
     encodeURIComponent('Fotoğrafı bu e-postaya ekleyin.\n\nAdım:\nFotoğrafın yeri ve tarihi:\n\nFotoğraf bana ait, adımla birlikte sitede yayımlanmasına izin veriyorum.');
   if (window.kuyetaDil === 'en') GONDER = 'mailto:kuyeta@kuyeta.org?subject=' + encodeURIComponent('Photograph of the day') + '&body=' +
     encodeURIComponent('Please attach the photograph to this e-mail.\n\nMy name:\nPlace and date of the photograph:\n\nThe photograph is mine and I agree to its publication on the site with my name.');
+  // gunler/<gün>-<ay>.html adreslerindeki ay adları (scripts/onemli_gunler_sayfa.py ile aynı)
+  var AY_ADRES = ['ocak', 'subat', 'mart', 'nisan', 'mayis', 'haziran', 'temmuz', 'agustos', 'eylul', 'ekim', 'kasim', 'aralik'];
   function takvim(kutu) {
     var simdi = yerel(Date.now()), yil = simdi.getUTCFullYear(), ay = simdi.getUTCMonth(), secili = simdi.getUTCDate(), hava = {}, gorsel = null, gorunum = 'ay';
     kutu.innerHTML = '<div class="ay-bas"><div class="ay-gez"><button type="button" class="geri">‹</button>' +
@@ -494,7 +496,7 @@
       kutu.querySelector('.ay-gun-bas').innerHTML = '<h4>' + g + ' ' + AYLAR[ay] + ' ' + yil + ' ' + GUNLER[new Date(Date.UTC(yil, ay, g)).getUTCDay()] + '</h4>' +
         (b.tt ? '<p class="t-ad">' + b.tt[1] + '</p>' : '');
       var olay = b.o ? '<div class="olaylar"><h5>Kuşadası tarihinde bu gün</h5><ul>' + b.o.map(function (x) {
-        return '<li><b>' + esc(x.t) + '</b> ' + esc(x.m) + '</li>'; }).join('') + '</ul></div>' : '';
+        return '<li><b>' + esc(x.t) + '</b> ' + esc(x.m) + '</li>'; }).join('') + '</ul><p style="margin:12px 0 0"><a href="' + KOK + 'gunler/' + g + '-' + AY_ADRES[ay] + '.html">Bu günün sayfası →</a></p></div>' : '';
       kutu.querySelector('.ay-gun-bilgi').innerHTML =
         '<p class="gok">' + aySvg(b.d, 18, '') + '<span>' + (b.e ? b.e.ad + ' ' + saatYaz(b.e.t) : evreAdi(b.d)) + '</span><span>Gün doğumu ' + saatYaz(b.gs.dogus) + '</span><span>Gün batımı ' + saatYaz(b.gs.batis) + '</span>' +
         (!bugunMu && b.h ? '<span>' + kucukHava(b.h.k) + (HAVA_AD[b.h.k] || '') + ' ' + derece(b.h.mx) + ' / ' + derece(b.h.mn) + '</span>' : '') + '</p>' +

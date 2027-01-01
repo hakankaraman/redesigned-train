@@ -89,7 +89,7 @@
     'Dergi görüntüleyici': 'Magazine viewer', 'Sayı yükleniyor…': 'Loading issue…', 'Sayı yüklenemedi. Sayfayı yenileyin.': 'The issue could not be loaded. Please refresh the page.', 'Bu sayıda ara': 'Search this issue', 'Bu sayıda ara…': 'Search this issue…', 'Görüntüleyiciyi kapat, kapaklara dön': 'Close the viewer, back to the covers',
     'Görüntüleyici araçları': 'Viewer tools', 'Kenar çubuğu': 'Sidebar', 'Sayfalar': 'Pages', 'Sayfa': 'Page', 'İlk sayfa': 'First page', 'Önceki sayfa (←)': 'Previous page (←)', 'Önceki sayfa': 'Previous page', 'Sonraki sayfa (→)': 'Next page (→)', 'Sonraki sayfa': 'Next page', 'Son sayfa': 'Last page',
     'Yakınlaştırma': 'Zoom', 'Uzaklaştır (−)': 'Zoom out (−)', 'Uzaklaştır': 'Zoom out', 'Yakınlaştır (+)': 'Zoom in (+)', 'Yakınlaştır': 'Zoom in', 'Sayfayı sığdır (0)': 'Fit page (0)', 'Sığdır': 'Fit', 'Ene sığdır': 'Fit width', 'Ene': 'Width',
-    'Görünüm': 'View', 'Görüntü': 'Image', 'Yan yana': 'Side by side', 'Metin': 'Text', 'Dinle': 'Listen', 'Bu sayfadan başlayarak sesli oku': 'Read aloud in Turkish from this page', 'Dergi metnini İngilizce göster': 'Show the magazine text in English',
+    'Görünüm': 'View', 'Görüntü': 'Image', 'Yan yana': 'Side by side', 'Metin': 'Text', 'Dergi metnini İngilizce göster': 'Show the magazine text in English',
     "Sayının PDF'ini aç (Google Drive)": 'Open the PDF of the issue (Google Drive)', 'Yazdır ▾': 'Print ▾', 'Bu sayfa': 'This page', 'Bu sayfanın metni': 'Text of this page', 'Bütün sayı': 'Whole issue', 'İndir ▾': 'Download ▾', 'Bu sayfa (JPG)': 'This page (JPG)', 'Bu sayfanın metni (TXT)': 'Text of this page (TXT)', 'Sayının bütün metni (TXT)': 'Full text of the issue (TXT)',
     'Tam ekran': 'Full screen', 'Tam ekran (F)': 'Full screen (F)', 'İçindekiler': 'Contents', 'Üstteki kutuya bir kelime yazın. Bulunan yerler sayfa görüntüsünde de işaretlenir.': 'Type a word in the box above. Matches are also marked on the page image.',
     'Sayfa görüntüsü. Fareyle sürükleyin, tekerlekle yakınlaştırın.': 'Page image. Drag with the mouse, zoom with the wheel.', 'Önceki eşleşme': 'Previous match', 'Sonraki eşleşme': 'Next match',
@@ -107,10 +107,6 @@
     'Nasıl kaynak gösterilir:': 'How to cite:', 'izin gerekir': 'permission is required', 'Sayılar yüklenemedi. Sayfayı yenileyin.': 'The issues could not be loaded. Please refresh the page.',
     'İlk sayılar': 'First issues', 'İlk sayılar, tam metin': 'First issues, full text', "2003'teki ilk bültenden 2008 Aralık'a kadar ilk 13 sayı. Her sayfanın fotoğrafı ve içindeki metin yan yana; aşağıdan bu sayfaların içinde geçen her kelimeyi arayabilirsiniz.": 'The first 13 issues, from the first bulletin in 2003 to December 2008. A photograph of each page is shown beside its text; below you can search every word on these pages.',
     'Metinde ara': 'Search the text', 'Metinde ara: örn. Güvercinada, kuyu, Rosa, bando…': 'Search the text: e.g. Güvercinada, kuyu, Rosa, bando…', 'Sayılar yükleniyor…': 'Loading issues…', 'bir kelime yazın': 'type a word', 'İlk 60 sonuç gösteriliyor; aramayı daraltın.': 'Showing the first 60 results; narrow your search.',
-
-    // sesli okuma
-    'Sesli okuma': 'Read aloud', 'Önceki paragraf': 'Previous paragraph', 'Sonraki paragraf': 'Next paragraph', 'Hız': 'Speed', 'Ses': 'Voice', 'Duraklat': 'Pause', 'Sayının sonuna gelindi.': 'End of the issue.', 'Yazı bitti. Dinle tuşu sıradaki yazıyla sürdürür.': 'End of the article. Listen continues with the next one.', 'Bu sayfada okunacak metin yok. Dinle tuşu sonraki sayfadan sürdürür.': 'There is no text to read on this page. Listen continues from the next page.',
-    'Tarayıcı sesi başlatmadı. Dinle tuşuna bir kez daha basın.': 'The browser did not start the voice. Press Listen once more.', 'Ses okunamadı. Türkçe ses yüklü olmayabilir ya da internet bağlantısı gerekebilir. Dinle tuşuyla yeniden deneyin.': 'The text could not be read aloud. A Turkish voice may not be installed, or an internet connection may be needed. Try again with Listen.', 'Ses başlamadı. Dinle tuşuyla yeniden deneyin; olmazsa cihazda Türkçe ses yüklü olmayabilir.': 'The voice did not start. Try again with Listen; a Turkish voice may not be installed on this device.',
 
     // üst şerit, görünüm
     'Kuşadası saati': 'Time in Kuşadası', 'Sitenin okuyucu sayısı': 'Number of visitors to the site', 'okuyucu': 'visitors', 'Görünüm (renk teması) seçin': 'Choose a colour theme',
@@ -211,12 +207,6 @@
     'Rıza Saraç Ailesi': 'The Rıza Saraç Family',
     'Grubumuz, künye ve destekleyenler': 'Our group, imprint and supporters',
 
-    // sesli yazılar
-    'Sesli yazılar': 'Audio articles', 'Dergiden seçilmiş yazıları dinleyin. Dosyaları telefonunuza indirip internetsiz de dinleyebilirsiniz.': 'Listen to selected articles from the magazine, read in Turkish. You can also download the files and listen offline.',
-    'Yazılar yükleniyor…': 'Loading articles…', 'Dergide oku': 'Read in the magazine', 'Ses listesi yüklenemedi. Sayfayı yenileyin.': 'The audio list could not be loaded. Please refresh the page.',
-    'Sesin kaynağı': 'About the voice', 'Yazıları bilgisayar sesi okur; özel adlarda ve sayılarda söyleyiş hataları olabilir. Doğrusu için dergideki metne bakın.': 'The articles are read by a computer voice; names and numbers may be mispronounced. Please check the magazine text.',
-    'Ses:': 'Voice:', '. Ses kayıtları:': '. Recordings:', '. Ses dosyaları ticari amaçla kullanılamaz. Yazıların telif hakkı yazarlarına ve KUYETA\'ya aittir.': '. The audio files may not be used commercially. The articles are the copyright of their authors and KUYETA.',
-
     // telif sayfası
     'Bu sitedeki dergi metinleri, makaleler, fotoğraflar, kapaklar, haritalar, dizinler ve videolar KUYETA (Kuşadası Yerel Tarih Araştırmaları Grubu) ile yazarlarına ve fotoğraf sahiplerine aittir. Tüm hakları saklıdır.': 'The magazine texts, articles, photographs, covers, maps, indexes and videos on this site belong to KUYETA (Kuşadası Local History Research Group), its authors and the owners of the photographs. All rights reserved.',
     'Önemli:': 'Important:', "Yazarlarımızın ve KUYETA'nın yazıları, fotoğrafları ve görselleri": 'The articles, photographs and images of our authors and KUYETA', 'izinsiz kopyalanamaz, çoğaltılamaz, başka bir sitede, yayında veya sosyal medyada yayımlanamaz.': 'may not be copied, reproduced or published on another site, in print or on social media without permission.', 'Kaynak gösterilmesi şartıyla kısmen kopyalanabilir. İzin için': 'Short extracts may be copied if the source is given. For permission:',
@@ -288,7 +278,6 @@
     [/^“(.+)” bu sayıda bulunamadı\.$/, function (m) { return '“' + m[1] + '” was not found in this issue.'; }],
     [/^Bütün sayı \((\d+) sayfa\)$/, function (m) { return 'Whole issue (' + cogul(m[1], 'page', 'pages') + ')'; }],
     [/^İndir \((\d+),(\d) MB\)$/, function (m) { return 'Download (' + m[1] + '.' + m[2] + ' MB)'; }],
-    [/^Dinle: (.+)$/, function (m) { return 'Listen: ' + m[1]; }],
     [/^Oynat: (.+)$/, function (m) { return 'Play: ' + m[1]; }],
     [/^(.+) dergi okuyucu$/, function (m) { return c(m[1]) + ' magazine reader'; }],
     [/^Yazar, "Yazı başlığı", Kuşadası Yerel Tarih \(KUYETA\), (.+), s\. … , (\S+)\. Kısa alıntılar kaynak gösterilerek serbesttir; tamamını çoğaltmak için$/, function (m) { return 'Author, "Article title", Kuşadası Yerel Tarih (KUYETA), ' + c(m[1]) + ', p. … , ' + m[2] + '. Short quotations are free if the source is given; to reproduce the whole,'; }],
@@ -304,7 +293,6 @@
     [/^Notu sil: (.+)$/, function (m) { return 'Delete note: ' + m[1]; }],
     [/^Yedek dosyası indirildi: (.+)$/, function (m) { return 'Backup file downloaded: ' + m[1]; }],
     [/^(\d+) not geri yüklendi\.$/, function (m) { return cogul(m[1], 'note', 'notes') + ' restored.'; }],
-    [/^(Bu cihazda ya da tarayıcıda Türkçe ses bulunamadı|Bu tarayıcı sesli okumayı desteklemiyor)/, function (m) { return m[1].indexOf('cihazda') > -1 ? 'No Turkish voice was found on this device or browser, so the text cannot be read aloud. Add a Turkish voice in the device settings and refresh the page.' : 'This browser does not support reading aloud. Try another browser.'; }],
     [/^Kuşadası, (\d.+)$/, function (m) { return 'Kuşadası, ' + c(m[1]); }],
     [/^hissedilen (.+)$/, function (m) { return 'feels like ' + m[1]; }],
     [/^nem %(\d+)$/, function (m) { return 'humidity ' + m[1] + '%'; }],
@@ -352,10 +340,10 @@
   window.kuyetaCevir = function (s) { return cevir(s); };
 
   // Kişilerin ve derginin kendi yazıları: olduğu gibi kalır
-  var ATLA = '.sesli h2,.sesli p>span:first-child,.atif em,script,style,datalist,mark,.metin,#gor-metin>p:not(.gor-bos),#gor-metin>h3,.makale h2,.yazar-link,.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler li>a,.bul>span,.olaylar li,.h-not,.notlar li label,.video strong,.dil-btn';
+  var ATLA = '.atif em,script,style,datalist,mark,.metin,#gor-metin>p:not(.gor-bos),#gor-metin>h3,.makale h2,.yazar-link,.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler li>a,.bul>span,.olaylar li,.h-not,.notlar li label,.video strong,.dil-btn';
   var NITELIK = ['title', 'aria-label', 'placeholder', 'alt'];
   // Makale, video ve olay adları: karşılıkları ceviri-en/ içindeki listelerden, gerektiğinde yüklenir
-  var LISTE = [['.sesli h2,.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler:not([data-asil]) li>a', 'basliklar.json'], ['.video strong,.olaylar li', 'adlar.json']], yuklenen = {};
+  var LISTE = [['.icindekiler li>a,.icindekiler li>span:first-child,#sk-icindekiler:not([data-asil]) li>a', 'basliklar.json'], ['.video strong,.olaylar li', 'adlar.json']], yuklenen = {};
   window.kuyetaAdlar = function (dosya) {
     return yuklenen[dosya] = yuklenen[dosya] || fetch(KOK + 'ceviri-en/' + dosya).then(function (r) { return r.ok ? r.json() : {}; }).catch(function () { return {}; });
   };
@@ -371,8 +359,8 @@
         var k = n.data.trim(), l = d.olay ? (e.closest('.olaylar') ? d.olay : d.video) : d;
         if (!has(l, k)) return;
         n.data = n.data.replace(k, function () { return l[k]; });
-        var kap = e.closest('li,.video'), b = kap && kap.querySelector('[data-dinle],.oynat');
-        if (b) b.setAttribute('aria-label', (b.matches('.oynat') ? 'Play: ' : 'Listen: ') + l[k]);
+        var kap = e.closest('.video'), b = kap && kap.querySelector('.oynat');
+        if (b) b.setAttribute('aria-label', 'Play: ' + l[k]);
       });
     });
   }

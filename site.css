@@ -333,25 +333,6 @@ header a>span:first-child{font-size:24px!important}
 .ana-sayfa .giris .giris-baslik{font-size:24px!important;line-height:1.3!important}
 .ana-sayfa h2{font-size:20px!important}
 
-/* Sesli okuma (dinle.js): alttaki çubuk ve okunan cümle */
-.okunan{background:rgba(255,190,0,.34);border-radius:2px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
-.dinle{position:fixed;left:0;right:0;bottom:0;z-index:70;background:var(--yuzey);border-top:1px solid var(--cizgi2);box-shadow:0 -4px 16px rgba(0,0,0,.14);color:var(--metin);padding:8px 16px calc(8px + env(safe-area-inset-bottom))}
-.dinle-ic{max-width:900px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:8px 10px;font-size:14px}
-.dinle button,.dinle select{font:inherit;font-size:14px;color:var(--metin);min-width:40px;height:40px;padding:0 12px;border:1px solid var(--cizgi2);border-radius:6px;background:var(--kart);cursor:pointer}
-.dinle select{padding:0 6px;max-width:150px}
-.dinle button:hover{border-color:var(--vurgu)}
-.dinle button:disabled{opacity:.4;cursor:default}
-.dinle .dinle-cal{min-width:96px;background:var(--dugme);border-color:var(--dugme);color:#fff;font-weight:500}
-.dinle label{display:flex;align-items:center;gap:6px;color:var(--soluk)}
-.dinle label[hidden]{display:none}
-.dinle-yer{color:var(--soluk);margin:0 6px}
-.dinle-not{max-width:900px;margin:8px auto 0;font-size:14px;text-align:center}
-.dinle-not:empty{display:none}
-.dinle-acik{padding-bottom:110px}
-.dinle-yazi{font:inherit;font-size:14px;color:var(--link);background:none;border:0;padding:4px 6px;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
-@media (max-width:640px){.dinle{padding-left:8px;padding-right:8px}.dinle-yer{display:none}.dinle-ic{gap:8px 6px}}
-@media print{.dinle{display:none}}
-
 /* Grubumuz sayfası: tanıtım, künye, destekleyenler */
 .grup-sayfa{max-width:760px;margin:0 auto;padding:40px 32px 64px;display:flex;flex-direction:column;gap:20px;line-height:1.6}
 .grup-sayfa h1,.grup-sayfa h2,.grup-sayfa h3,.grup-sayfa p,.grup-sayfa ul,.kunye{margin:0}
@@ -367,14 +348,3 @@ header a>span:first-child{font-size:24px!important}
 .kunye dt{color:var(--soluk)}
 .kunye dd{margin:0}
 @media (max-width:640px){.grup-sayfa{padding:28px 18px 48px}.grup-sayfa #destekleyenler~ul{columns:1}.kunye div{grid-template-columns:1fr}}
-
-/* Sesli yazılar (sesli.html, ses.js) */
-.sesli-liste{display:flex;flex-direction:column;gap:16px}
-.sesli{border:1px solid var(--cizgi);border-radius:8px;background:var(--kart);padding:16px 20px;display:flex;flex-direction:column;gap:8px;scroll-margin-top:16px}
-.sesli.secili{border-color:var(--vurgu)}
-.sesli h2{margin:0;font-family:'Source Serif 4',Georgia,serif;font-size:22px;line-height:1.25}
-.sesli p{margin:0;font-size:14px;color:var(--soluk)}
-.sesli audio{width:100%;height:44px}
-.sesli-bag{display:flex;flex-wrap:wrap;gap:4px 20px;font-size:14px}
-.sesli-bag a{padding:6px 0}
-.sesli-kaynak{border-top:1px solid var(--cizgi);padding-top:20px;display:flex;flex-direction:column;gap:8px;font-size:14px;color:var(--metin2)}

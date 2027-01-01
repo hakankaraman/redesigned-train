@@ -140,7 +140,7 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
   .zaman-serit .tema-ad,.zaman-serit .ay span{display:none}
   .zaman-serit .tema-btn{padding:0 10px;min-height:32px}
   header [style*="max-width: 1200px"]{flex-wrap:nowrap!important;align-items:center!important}
-  header a[href="index.html"]{flex:1 1 0;min-width:0}
+  header a[href$="index.html"]{flex:1 1 0;min-width:0}
   header nav.acik{flex-basis:100%}
   header [style*="max-width: 1200px"]:has(nav.acik){flex-wrap:wrap!important}
 }
@@ -358,9 +358,9 @@ html[data-tema="gece"]{--tatil-zemin:#4A3B37;--tatil:#F1A47E;--evre-zemin:#3A465
 @media (max-width:640px){.gun-olay .olaylar{padding:16px}.gun-olay ul{font-size:16px}}
 
 /* Kuyeta işareti (çift kuş): üstte KUYETA yazısının solunda. Maske olduğu için rengi görünüme uyar */
-header a[href="index.html"]{position:relative;padding-left:80px;justify-content:center}
-header a[href="index.html"]::before{content:"";position:absolute;left:0;top:50%;width:66px;aspect-ratio:360/171;transform:translateY(-50%);background:currentColor;-webkit-mask:url(logo/kuyeta-isaret.png) center/contain no-repeat;mask:url(logo/kuyeta-isaret.png) center/contain no-repeat}
+header a[href$="index.html"]{position:relative;padding-left:80px;justify-content:center}
+header a[href$="index.html"]::before{content:"";position:absolute;left:0;top:50%;width:66px;aspect-ratio:360/171;transform:translateY(-50%);background:currentColor;-webkit-mask:url(logo/kuyeta-isaret.png) center/contain no-repeat;mask:url(logo/kuyeta-isaret.png) center/contain no-repeat}
 @media (max-width:640px){
-  header a[href="index.html"]{padding-left:60px}
-  header a[href="index.html"]::before{width:50px}
+  header a[href$="index.html"]{padding-left:60px}
+  header a[href$="index.html"]::before{width:50px}
 }
